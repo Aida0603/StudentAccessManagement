@@ -71,12 +71,6 @@ public class VisualAuditTests(AppServerFixture app)
 [Collection(AppCollection.Name)]
 public class ContrastTests(AppServerFixture app)
 {
-    private static readonly string[] HoverTargets =
-    [
-        ".btn-primary", ".btn-secondary", ".btn-ghost", ".btn-danger-ghost", ".nav-link:not([aria-current])",
-        ".nav-link[aria-current]", "a.page-link", ".shortcut", ".icon-btn", ".user-chip", ".sort-link", "a.person-name", ".auth-switch a"
-    ];
-
     private static async Task AuditAsync(IPage page, string label, List<string> failures, string scope = "body")
     {
         foreach (var issue in await page.ContrastIssuesAsync(scope))
@@ -85,18 +79,40 @@ public class ContrastTests(AppServerFixture app)
         }
     }
 
+    /// <summary>
+    /// Hovers EVERY visible interactive element on the page and measures its contrast in the hover state,
+    /// then tabs through the page and checks that each focused element has a visible outline and readable text.
+    /// </summary>
     private static async Task AuditHoverAsync(IPage page, string label, List<string> failures)
     {
-        foreach (var selector in HoverTargets)
+        var targets = page.Locator("main a, main button, main summary, .topbar a, .topbar summary, .topbar button, .sidebar a")
+            .Filter(new LocatorFilterOptions { Visible = true });
+        var count = await targets.CountAsync();
+        for (var i = 0; i < count; i++)
         {
-            var target = page.Locator(selector).Filter(new LocatorFilterOptions { Visible = true }).First;
-            if (await target.CountAsync() == 0) continue;
-            await target.HoverAsync();
-            await page.WaitForTimeoutAsync(220); // let the colour transition finish
+            var target = targets.Nth(i);
+            if (await target.EvaluateAsync<bool>("e => e.disabled || e.getAttribute('aria-disabled') === 'true'")) continue;
+            await target.HoverAsync(new LocatorHoverOptions { Force = true });
+            await page.WaitForTimeoutAsync(180); // colour transitions take 160 ms
             await target.EvaluateAsync("e => e.setAttribute('data-audit', '')");
-            await AuditAsync(page, $"{label} hover {selector}", failures, "[data-audit]");
+            await AuditAsync(page, $"{label} hover #{i}", failures, "[data-audit]");
             await target.EvaluateAsync("e => e.removeAttribute('data-audit')");
-            await page.Mouse.MoveAsync(0, 0);
+        }
+
+        await page.Mouse.MoveAsync(0, 0);
+        await page.EvaluateAsync("() => document.activeElement && document.activeElement.blur()");
+        for (var i = 0; i < 30; i++)
+        {
+            await page.Keyboard.PressAsync("Tab");
+            var focus = await page.EvaluateAsync<string>("""
+                () => { const e = document.activeElement; if (!e || e === document.body) return 'none';
+                        const s = getComputedStyle(e); e.setAttribute('data-audit', '');
+                        return (s.outlineStyle !== 'none' && parseFloat(s.outlineWidth) > 0) || s.boxShadow !== 'none' ? 'ok' : 'no-outline:' + e.outerHTML.slice(0, 80); }
+                """);
+            if (focus == "none") break;
+            if (focus.StartsWith("no-outline")) failures.Add($"{label} focus #{i}: {focus}");
+            await AuditAsync(page, $"{label} focus #{i}", failures, "[data-audit]");
+            await page.EvaluateAsync("() => document.querySelectorAll('[data-audit]').forEach(e => e.removeAttribute('data-audit'))");
         }
     }
 

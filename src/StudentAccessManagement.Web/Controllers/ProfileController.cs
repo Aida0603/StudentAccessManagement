@@ -29,6 +29,13 @@ public class ProfileController(
     }
 
     /// <summary>
+    /// A failed save re-renders the form at /Profile/Edit; a GET there (for example after
+    /// switching the language) simply returns to the profile page instead of a 404.
+    /// </summary>
+    [HttpGet]
+    public IActionResult Edit() => RedirectToAction(nameof(Index));
+
+    /// <summary>
     /// Binds ONLY EditProfileViewModel (first and last name). Extra posted fields
     /// such as Email, Role or LockoutEnd are ignored, so overposting is impossible.
     /// </summary>

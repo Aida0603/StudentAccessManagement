@@ -181,15 +181,17 @@ public class AccountController(
             return RedirectToLocal(model.ReturnUrl);
         }
 
+        // One message for "unknown e-mail", "wrong password" and "locked out". Only existing accounts can be
+        // locked, so a separate lockout message would reveal which e-mail addresses are registered.
         if (result.IsLockedOut)
         {
             logger.LogWarning("Sign-in refused: account is locked out");
-            ModelState.AddModelError(string.Empty, localizer["Account.Login.LockedOut"]);
-            return View(model);
+        }
+        else
+        {
+            logger.LogInformation("Failed sign-in attempt");
         }
 
-        // Same message for "unknown e-mail" and "wrong password": do not reveal which accounts exist.
-        logger.LogInformation("Failed sign-in attempt");
         ModelState.AddModelError(string.Empty, localizer["Account.Login.Invalid"]);
         return View(model);
     }

@@ -80,10 +80,7 @@
     <value>Your role</value>
   </data>
   <data name="Account.Login.Invalid" xml:space="preserve">
-    <value>Invalid email or password.</value>
-  </data>
-  <data name="Account.Login.LockedOut" xml:space="preserve">
-    <value>Too many failed attempts: the account is temporarily locked. Try again in 15 minutes.</value>
+    <value>Sign-in failed: wrong email or password. After several failed attempts, sign-in is blocked for 15 minutes.</value>
   </data>
   <data name="Account.Register.EmailTaken" xml:space="preserve">
     <value>This email address is already registered.</value>

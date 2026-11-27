@@ -80,10 +80,7 @@
     <value>Сіздің рөліңіз</value>
   </data>
   <data name="Account.Login.Invalid" xml:space="preserve">
-    <value>Электрондық пошта немесе құпиясөз қате.</value>
-  </data>
-  <data name="Account.Login.LockedOut" xml:space="preserve">
-    <value>Сәтсіз әрекеттер тым көп болғандықтан, аккаунт уақытша бұғатталды. 15 минуттан кейін қайталап көріңіз.</value>
+    <value>Кіру мүмкін болмады: электрондық пошта немесе құпиясөз қате. Бірнеше сәтсіз әрекеттен кейін кіру 15 минутқа бұғатталады.</value>
   </data>
   <data name="Account.Register.EmailTaken" xml:space="preserve">
     <value>Бұл электрондық пошта бұрыннан тіркелген.</value>

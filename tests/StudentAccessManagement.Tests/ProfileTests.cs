@@ -59,6 +59,24 @@ public class ProfileTests(TestWebApplicationFactory factory) : IClassFixture<Tes
         Assert.Equal(HttpStatusCode.Redirect, (await client.GetAsync("/Admin")).StatusCode);
     }
 
+    [Fact(DisplayName = "GET /Profile/Edit (e.g. after a language switch on a failed save) returns to the profile instead of 404")]
+    public async Task ProfileEditGet_RedirectsToProfile()
+    {
+        var (client, _, _) = await StudentAsync();
+
+        var failed = await client.PostFormAsync("/Profile/Edit", new { FirstName = "", LastName = "" }, tokenPage: "/Profile");
+        Assert.Equal(HttpStatusCode.OK, failed.StatusCode);
+        var returnUrl = PageText.Parse(await failed.Content.ReadAsStringAsync()).QuerySelector("form[action='/Settings/SetLanguage'] input[name=returnUrl]")!.GetAttribute("value");
+        Assert.Equal("/Profile/Edit", returnUrl);
+
+        var switched = await client.PostFormAsync("/Settings/SetLanguage", new { culture = "en-US", returnUrl }, tokenPage: "/Profile");
+        Assert.Equal("/Profile/Edit", switched.LocationPath());
+        var edit = await client.GetAsync("/Profile/Edit");
+        Assert.Equal(HttpStatusCode.Redirect, edit.StatusCode);
+        Assert.Equal("/Profile", edit.LocationPath());
+        Assert.Contains("My profile", await client.GetHtmlAsync("/Profile"));
+    }
+
     [Fact(DisplayName = "Profile edit validates the names on the server")]
     public async Task ProfileEdit_Validates()
     {

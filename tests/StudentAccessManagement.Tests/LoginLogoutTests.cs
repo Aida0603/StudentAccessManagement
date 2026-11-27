@@ -74,8 +74,35 @@ public class LoginLogoutTests(TestWebApplicationFactory factory) : IClassFixture
 
         var correct = await client.LoginAsync(email, StrongPassword);
         Assert.Equal(HttpStatusCode.OK, correct.StatusCode);
-        Assert.Equal(Texts.Get("Account.Login.LockedOut"), ModelError(await correct.Content.ReadAsStringAsync()));
+        Assert.Equal(Texts.Get("Account.Login.Invalid"), ModelError(await correct.Content.ReadAsStringAsync()));
         Assert.Equal(HttpStatusCode.Redirect, (await client.GetAsync("/Dashboard")).StatusCode);
+    }
+
+    [Fact(DisplayName = "14b A locked account and an unknown e-mail produce the same response (no enumeration via lockout)")]
+    public async Task Lockout_DoesNotRevealAccounts()
+    {
+        var existing = await CreateStudentAsync();
+        var unknown = UniqueEmail("unknown");
+
+        async Task<string?> SixthAttemptAsync(string email)
+        {
+            var client = factory.CreateBrowserClient();
+            HttpResponseMessage? last = null;
+            for (var i = 0; i < 6; i++)
+            {
+                last = await client.LoginAsync(email, "Wrong#Password1");
+            }
+
+            Assert.Equal(HttpStatusCode.OK, last!.StatusCode);
+            return ModelError(await last.Content.ReadAsStringAsync());
+        }
+
+        var lockedMessage = await SixthAttemptAsync(existing);
+        var unknownMessage = await SixthAttemptAsync(unknown);
+
+        Assert.NotNull((await factory.FindUserByEmailAsync(existing))!.LockoutEnd); // really locked
+        Assert.Equal(unknownMessage, lockedMessage);
+        Assert.Equal(Texts.Get("Account.Login.Invalid"), lockedMessage);
     }
 
     [Fact(DisplayName = "24 POST logout with a token signs the user out")]

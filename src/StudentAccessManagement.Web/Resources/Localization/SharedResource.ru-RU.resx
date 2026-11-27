@@ -80,10 +80,7 @@
     <value>Ваша роль</value>
   </data>
   <data name="Account.Login.Invalid" xml:space="preserve">
-    <value>Неверная электронная почта или пароль.</value>
-  </data>
-  <data name="Account.Login.LockedOut" xml:space="preserve">
-    <value>Слишком много неудачных попыток: учётная запись временно заблокирована. Повторите попытку через 15 минут.</value>
+    <value>Не удалось войти: неверная электронная почта или пароль. После нескольких неудачных попыток вход блокируется на 15 минут.</value>
   </data>
   <data name="Account.Register.EmailTaken" xml:space="preserve">
     <value>Этот адрес электронной почты уже зарегистрирован.</value>

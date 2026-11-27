@@ -122,6 +122,7 @@ The SQLite file (`src/StudentAccessManagement.Web/StudentAccessManagement.db`) i
 
 - `UserManager.CreateAsync(user, password)` stores a PBKDF2 password hash (Identity V3 format); plain-text passwords are never stored or logged.
 - `SignInManager.PasswordSignInAsync(..., lockoutOnFailure: true)` signs users in; five wrong passwords lock the account for 15 minutes.
+- Wrong e-mail, wrong password and a locked account all produce the **same** message, so the login form never reveals which e-mail addresses are registered.
 - The authentication cookie `StudentAccess.Auth` is `HttpOnly`, `SameSite=Lax`, and `Secure` outside Development; sliding expiration of 8 hours.
 - `LoginPath = /Account/Login`, `AccessDeniedPath = /Account/AccessDenied`.
 - `ReturnUrl` is accepted only when `Url.IsLocalUrl` is true (open-redirect protection).
@@ -263,8 +264,8 @@ the sun/moon button switches Light / Dark / System (stored in `localStorage`).
 
 ```bash
 dotnet test                                         # both test projects
-dotnet test tests/StudentAccessManagement.Tests     # 118 integration tests (~6 s)
-dotnet test tests/StudentAccessManagement.E2ETests  # 21 browser tests + 1 gated screenshot test (~5 min)
+dotnet test tests/StudentAccessManagement.Tests     # 123 integration tests (~7 s)
+dotnet test tests/StudentAccessManagement.E2ETests  # 26 browser tests + 1 gated screenshot test (~6 min)
 ```
 
 - Integration tests host the app in memory with `WebApplicationFactory`, in the production-like `Testing`
@@ -322,7 +323,7 @@ Each one is taken only after assertions confirm the scenario really happened.
 
 ## Security features
 
-- Identity password hashing (PBKDF2); strong password policy; unique e-mail; lockout after 5 failures.
+- Identity password hashing (PBKDF2); strong password policy; unique e-mail; lockout after 5 failures without revealing which accounts exist.
 - Server-side authorization with `[Authorize]` / `[Authorize(Roles = "Admin")]`; target role re-checked before deletion.
 - CSRF protection: `[ValidateAntiForgeryToken]` on every POST action plus a global `AutoValidateAntiforgeryTokenAttribute`; antiforgery cookie `HttpOnly`, `SameSite=Strict`.
 - Auth cookie `HttpOnly`, `SameSite=Lax`, `Secure` outside Development; security stamp re-validated every minute.

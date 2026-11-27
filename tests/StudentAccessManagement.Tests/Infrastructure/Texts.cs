@@ -88,6 +88,13 @@ public static class PageText
                     parts.Add(value);
                 }
             }
+
+            // Client-side validation messages (data-val-required, data-val-email, ...), shown by jQuery Validation.
+            // Parameters such as data-val-length-max or data-val-equalto-other are not text and are skipped.
+            foreach (var attribute in element.Attributes.Where(a => System.Text.RegularExpressions.Regex.IsMatch(a.Name, "^data-val-[a-z]+$")))
+            {
+                parts.Add(attribute.Value);
+            }
         }
 
         parts.Add(document.Body?.TextContent ?? string.Empty);

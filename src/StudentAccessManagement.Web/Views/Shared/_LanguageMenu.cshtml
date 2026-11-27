@@ -1,6 +1,10 @@
 @{
     var current = CultureConfig.Current;
-    var returnUrl = $"{Context.Request.PathBase}{Context.Request.Path}{Context.Request.QueryString}";
+    // On error pages the request was re-executed as /Error/{code}; return to the URL the user really requested.
+    var reExecute = Context.Features.Get<Microsoft.AspNetCore.Diagnostics.IStatusCodeReExecuteFeature>();
+    var returnUrl = reExecute is not null
+        ? $"{reExecute.OriginalPathBase}{reExecute.OriginalPath}{reExecute.OriginalQueryString}"
+        : $"{Context.Request.PathBase}{Context.Request.Path}{Context.Request.QueryString}";
 }
 <details class="menu" data-menu>
     <summary class="icon-btn menu-trigger" aria-label="@L["A11y.ChangeLanguage"]" title="@L["A11y.ChangeLanguage"]">

@@ -79,7 +79,9 @@
                 }
                 else
                 {
-                    <a class="btn btn-ghost btn-sm hide-xs" asp-controller="Account" asp-action="Login">@L["Nav.Login"]</a>
+                    <a class="btn btn-ghost btn-sm topbar-login" asp-controller="Account" asp-action="Login" aria-label="@L["Nav.Login"]" title="@L["Nav.Login"]">
+                        <icon name="login" /><span class="hide-xs">@L["Nav.Login"]</span>
+                    </a>
                     <a class="btn btn-primary btn-sm" asp-controller="Account" asp-action="Register">@L["Nav.Register"]</a>
                 }
             </div>

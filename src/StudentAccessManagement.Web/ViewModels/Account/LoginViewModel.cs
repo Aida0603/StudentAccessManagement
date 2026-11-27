@@ -15,6 +15,9 @@ public class LoginViewModel
     [Display(Name = "Field.Password", Prompt = "Placeholder.LoginPassword")]
     public string Password { get; set; } = string.Empty;
 
+    // MVC adds an implicit [Required] to every non-nullable value type, with an English message.
+    // Declaring it explicitly makes the (client-side) message localized like all others.
+    [Required(ErrorMessage = "Validation.Required")]
     [Display(Name = "Field.RememberMe")]
     public bool RememberMe { get; set; }
 

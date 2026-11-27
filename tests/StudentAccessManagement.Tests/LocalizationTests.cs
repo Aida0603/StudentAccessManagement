@@ -150,6 +150,19 @@ public class ResourceCompletenessTests
 /// <summary>Scenario 34 (HTTP part): language switching and a full audit of rendered pages in all three languages.</summary>
 public class LocalizationTests(TestWebApplicationFactory factory) : IClassFixture<TestWebApplicationFactory>
 {
+    [Theory(DisplayName = "Client-side validation messages (data-val-*) are rendered in the page language")]
+    [InlineData("kk-KZ")]
+    [InlineData("ru-RU")]
+    [InlineData("en-US")]
+    public async Task ClientValidationMessages_AreLocalized(string culture)
+    {
+        var document = PageText.Parse(await factory.CreateBrowserClient().GetHtmlAsync($"/Account/Register?culture={culture}"));
+        var required = document.QuerySelector("#Email")!.GetAttribute("data-val-required");
+        Assert.Equal(Texts.Get("Validation.Required", culture, Texts.Get("Field.Email", culture)), required);
+        Assert.Equal(Texts.Get("Validation.Email", culture), document.QuerySelector("#Email")!.GetAttribute("data-val-email"));
+        Assert.Equal(Texts.Get("Validation.PasswordsDoNotMatch", culture), document.QuerySelector("#ConfirmPassword")!.GetAttribute("data-val-equalto"));
+    }
+
     [Fact(DisplayName = "Kazakh is the default language")]
     public async Task DefaultLanguage_IsKazakh()
     {
@@ -350,6 +363,9 @@ public class LocalizationAuditTests(LocalizationAuditFixture fixture) : IClassFi
         var badCurrent = await client.PostFormAsync("/Profile/ChangePassword",
             new { CurrentPassword = "Wrong#Pass1", NewPassword = "Valid#Pass2026", ConfirmNewPassword = "Valid#Pass2026" });
         AssertFullyLocalized(culture, "POST /Profile/ChangePassword (wrong current)", await badCurrent.Content.ReadAsStringAsync());
+
+        var invalidProfile = await client.PostFormAsync("/Profile/Edit", new { FirstName = "", LastName = "" }, tokenPage: "/Profile");
+        AssertFullyLocalized(culture, "POST /Profile/Edit (invalid)", await invalidProfile.Content.ReadAsStringAsync());
 
         var profile = await client.PostFormAsync("/Profile/Edit", new { FirstName = "Zarina", LastName = "Bekova" }, tokenPage: "/Profile");
         Assert.Equal(HttpStatusCode.Redirect, profile.StatusCode);

@@ -88,10 +88,8 @@ sequenceDiagram
         S-->>A: Succeeded (+ Set-Cookie StudentAccess.Auth)
         A->>M: LastLoginAt = now, UpdateAsync
         A-->>U: 302 LocalRedirect(ReturnUrl) or /Dashboard
-    else locked out
-        A-->>U: 200 form + lockout message
-    else wrong e-mail or password
-        A-->>U: 200 form + one generic message
+    else wrong e-mail, wrong password or locked out
+        A-->>U: 200 form + the same generic message (lockout is only logged)
     end
     U->>A: POST /Account/Logout (token)
     A->>S: SignOutAsync()
@@ -206,7 +204,7 @@ that changes roles.
 
 - `RequestLocalizationOptions`: supported cultures `kk-KZ` (default), `ru-RU`, `en-US`; providers: query string, then
   the `.AspNetCore.Culture` cookie (the browser's `Accept-Language` is deliberately ignored so Kazakh stays the default).
-- One `SharedResource` with three `.resx` files (325 keys). There is no neutral `.resx`, so a missing translation would
+- One `SharedResource` with three `.resx` files (324 keys). There is no neutral `.resx`, so a missing translation would
   appear as its key — the tests look for that.
 - Data Annotations, model-binding messages and Identity errors use the same resources.
 - Plural forms use `{key}.One/.Few/.Many`, chosen per language (`LocalizerExtensions.Plural`).
