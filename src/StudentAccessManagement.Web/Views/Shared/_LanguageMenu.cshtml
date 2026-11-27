@@ -1,0 +1,29 @@
+@{
+    var current = CultureConfig.Current;
+    var returnUrl = $"{Context.Request.PathBase}{Context.Request.Path}{Context.Request.QueryString}";
+}
+<details class="menu" data-menu>
+    <summary class="icon-btn menu-trigger" aria-label="@L["A11y.ChangeLanguage"]" title="@L["A11y.ChangeLanguage"]">
+        <icon name="globe" />
+        <span class="menu-trigger-text">@current.ShortName</span>
+    </summary>
+    <div class="menu-panel">
+        <p class="menu-label">@L["Settings.Language"]</p>
+        <form method="post" asp-controller="Settings" asp-action="SetLanguage" class="menu-form">
+            <input type="hidden" name="returnUrl" value="@returnUrl" />
+            @foreach (var language in CultureConfig.Languages)
+            {
+                var isCurrent = language.Culture == current.Culture;
+                <button type="submit" name="culture" value="@language.Culture" class="menu-item"
+                        lang="@language.HtmlLang" aria-current="@(isCurrent ? "true" : null)" data-culture="@language.Culture">
+                    <span class="menu-item-code" aria-hidden="true">@language.ShortName</span>
+                    <span>@language.NativeName</span>
+                    @if (isCurrent)
+                    {
+                        <icon name="check" class="menu-check" />
+                    }
+                </button>
+            }
+        </form>
+    </div>
+</details>

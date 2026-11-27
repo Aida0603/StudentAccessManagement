@@ -1,0 +1,86 @@
+@model RolesViewModel
+@{
+    ViewData["Title"] = L["Roles.Title"];
+}
+<partial name="_PageHeader" model="@(new PageHeaderModel(L["Roles.Title"], L["Roles.Subtitle"], L["Nav.Section.Administration"], RoleNames.Admin))" />
+
+<div class="grid grid-2">
+    <article class="card role-card role-card-admin" data-testid="role-admin">
+        <header class="role-card-head">
+            <span class="feature-icon"><icon name="shield" /></span>
+            <div>
+                <h2 class="card-title">@L.RoleLabel(RoleNames.Admin)</h2>
+                <p class="text-muted text-sm"><code>@RoleNames.Admin</code></p>
+            </div>
+            <p class="role-count"><strong>@Model.AdminCount.ToString("N0")</strong><span>@L.Plural("Count.Users", Model.AdminCount)</span></p>
+        </header>
+        <p>@L["Roles.Admin.Text"]</p>
+        <ul class="perm-list">
+            <li class="is-yes"><icon name="check" /><span>@L["Perm.Directory"]</span></li>
+            <li class="is-yes"><icon name="check" /><span>@L["Perm.DeleteStudent"]</span></li>
+            <li class="is-yes"><icon name="check" /><span>@L["Perm.AdminDashboard"]</span></li>
+            <li class="is-yes"><icon name="check" /><span>@L["Perm.Roles"]</span></li>
+        </ul>
+    </article>
+
+    <article class="card role-card" data-testid="role-student">
+        <header class="role-card-head">
+            <span class="feature-icon"><icon name="cap" /></span>
+            <div>
+                <h2 class="card-title">@L.RoleLabel(RoleNames.Student)</h2>
+                <p class="text-muted text-sm"><code>@RoleNames.Student</code></p>
+            </div>
+            <p class="role-count"><strong>@Model.StudentCount.ToString("N0")</strong><span>@L.Plural("Count.Users", Model.StudentCount)</span></p>
+        </header>
+        <p>@L["Roles.Student.Text"]</p>
+        <ul class="perm-list">
+            <li class="is-yes"><icon name="check" /><span>@L["Perm.Directory"]</span></li>
+            <li class="is-yes"><icon name="check" /><span>@L["Perm.Profile"]</span></li>
+            <li class="is-no"><icon name="x" /><span>@L["Perm.DeleteStudent"]</span></li>
+            <li class="is-no"><icon name="x" /><span>@L["Perm.AdminDashboard"]</span></li>
+        </ul>
+    </article>
+</div>
+
+<article class="card" aria-labelledby="matrix-title">
+    <header class="card-header">
+        <div>
+            <h2 class="card-title" id="matrix-title"><icon name="grid" />@L["Roles.Matrix.Title"]</h2>
+            <p class="text-muted text-sm">@L["Roles.Matrix.Text"]</p>
+        </div>
+    </header>
+    <div class="table-wrap">
+        <table class="table matrix" data-testid="permission-matrix">
+            <thead>
+                <tr>
+                    <th scope="col">@L["Roles.Matrix.Resource"]</th>
+                    <th scope="col" class="cell-center">@L["Role.Guest"]</th>
+                    <th scope="col" class="cell-center">@L["Role.Student"]</th>
+                    <th scope="col" class="cell-center">@L["Role.Admin"]</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var row in Model.Permissions)
+                {
+                    <tr>
+                        <th scope="row">@L[row.ResourceKey]</th>
+                        @foreach (var allowed in new[] { row.Guest, row.Student, row.Admin })
+                        {
+                            <td class="cell-center">
+                                @if (allowed)
+                                {
+                                    <span class="matrix-mark is-yes" title="@L["Roles.Allowed"]"><icon name="check" /><span class="sr-only">@L["Roles.Allowed"]</span></span>
+                                }
+                                else
+                                {
+                                    <span class="matrix-mark is-no" title="@L["Roles.Denied"]"><icon name="x" /><span class="sr-only">@L["Roles.Denied"]</span></span>
+                                }
+                            </td>
+                        }
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+    <p class="form-note"><icon name="info" />@L["Roles.AssignmentNote"]</p>
+</article>

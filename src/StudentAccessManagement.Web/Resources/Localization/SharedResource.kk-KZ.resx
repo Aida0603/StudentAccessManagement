@@ -1,0 +1,1012 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated translation file for culture kk-KZ. Keys are shared by all three cultures. -->
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="A11y.Breadcrumbs" xml:space="preserve">
+    <value>Навигация жолы</value>
+  </data>
+  <data name="A11y.ChangeLanguage" xml:space="preserve">
+    <value>Тілді өзгерту</value>
+  </data>
+  <data name="A11y.ChangeTheme" xml:space="preserve">
+    <value>Тақырыпты өзгерту</value>
+  </data>
+  <data name="A11y.CloseSidebar" xml:space="preserve">
+    <value>Мәзірді жабу</value>
+  </data>
+  <data name="A11y.CollapseSidebar" xml:space="preserve">
+    <value>Бүйірлік панельді жию</value>
+  </data>
+  <data name="A11y.ExpandSidebar" xml:space="preserve">
+    <value>Бүйірлік панельді жаю</value>
+  </data>
+  <data name="A11y.OpenSidebar" xml:space="preserve">
+    <value>Мәзірді ашу</value>
+  </data>
+  <data name="A11y.SidebarNavigation" xml:space="preserve">
+    <value>Негізгі навигация</value>
+  </data>
+  <data name="A11y.SkipToContent" xml:space="preserve">
+    <value>Негізгі мазмұнға өту</value>
+  </data>
+  <data name="A11y.UserMenu" xml:space="preserve">
+    <value>Пайдаланушы мәзірі</value>
+  </data>
+  <data name="AccessDenied.Requested" xml:space="preserve">
+    <value>Сұралған мекенжай</value>
+  </data>
+  <data name="AccessDenied.Required" xml:space="preserve">
+    <value>Қажетті рөл</value>
+  </data>
+  <data name="AccessDenied.Text" xml:space="preserve">
+    <value>Сіздің ағымдағы рөліңіз ({0}) бұл ресурсты ашуға рұқсат бермейді. Сұраныс серверде тексеріліп, қабылданбады.</value>
+  </data>
+  <data name="AccessDenied.Title" xml:space="preserve">
+    <value>Қол жеткізу шектелген</value>
+  </data>
+  <data name="AccessDenied.YourRole" xml:space="preserve">
+    <value>Сіздің рөліңіз</value>
+  </data>
+  <data name="Account.Login.Invalid" xml:space="preserve">
+    <value>Электрондық пошта немесе құпиясөз қате.</value>
+  </data>
+  <data name="Account.Login.LockedOut" xml:space="preserve">
+    <value>Сәтсіз әрекеттер тым көп болғандықтан, аккаунт уақытша бұғатталды. 15 минуттан кейін қайталап көріңіз.</value>
+  </data>
+  <data name="Account.Register.EmailTaken" xml:space="preserve">
+    <value>Бұл электрондық пошта бұрыннан тіркелген.</value>
+  </data>
+  <data name="Account.Register.Failed" xml:space="preserve">
+    <value>Тіркелу аяқталмады. Кейінірек қайталап көріңіз.</value>
+  </data>
+  <data name="Admin.Chart.Description" xml:space="preserve">
+    <value>Соңғы 14 күндегі студент тіркелулерінің бағаналы диаграммасы, барлығы: {0}.</value>
+  </data>
+  <data name="Admin.Chart.EmptyText" xml:space="preserve">
+    <value>Соңғы 14 күнде бірде-бір студент тіркелмеген.</value>
+  </data>
+  <data name="Admin.Chart.EmptyTitle" xml:space="preserve">
+    <value>Диаграмма үшін деректер жеткіліксіз</value>
+  </data>
+  <data name="Admin.Chart.Registrations" xml:space="preserve">
+    <value>Тіркелулер</value>
+  </data>
+  <data name="Admin.Chart.Subtitle" xml:space="preserve">
+    <value>{0} – {1}, күн бойынша</value>
+  </data>
+  <data name="Admin.Chart.Title" xml:space="preserve">
+    <value>Студенттердің тіркелуі</value>
+  </data>
+  <data name="Admin.Eyebrow" xml:space="preserve">
+    <value>Әкімшілік</value>
+  </data>
+  <data name="Admin.Greeting" xml:space="preserve">
+    <value>Сәлеметсіз бе, {0}!</value>
+  </data>
+  <data name="Admin.RecentStudents" xml:space="preserve">
+    <value>Соңғы тіркелген студенттер</value>
+  </data>
+  <data name="Admin.RecentStudentsText" xml:space="preserve">
+    <value>Ең соңғы бес студент аккаунты</value>
+  </data>
+  <data name="Admin.Shortcut.Roles" xml:space="preserve">
+    <value>Рұқсаттар матрицасы</value>
+  </data>
+  <data name="Admin.Shortcut.Students" xml:space="preserve">
+    <value>Іздеу, қарау және жою</value>
+  </data>
+  <data name="Admin.Stat.Admins" xml:space="preserve">
+    <value>Әкімшілер</value>
+  </data>
+  <data name="Admin.Stat.AdminsHint" xml:space="preserve">
+    <value>«Әкімші» рөліндегі аккаунттар</value>
+  </data>
+  <data name="Admin.Stat.Locked" xml:space="preserve">
+    <value>Бұғатталған аккаунттар</value>
+  </data>
+  <data name="Admin.Stat.LockedHint" xml:space="preserve">
+    <value>Сәтсіз кіру әрекеттерінен кейін</value>
+  </data>
+  <data name="Admin.Stat.Recent" xml:space="preserve">
+    <value>Жаңа тіркелулер</value>
+  </data>
+  <data name="Admin.Stat.Students" xml:space="preserve">
+    <value>Студенттер</value>
+  </data>
+  <data name="Admin.Stat.StudentsHint" xml:space="preserve">
+    <value>«Студент» рөліндегі аккаунттар</value>
+  </data>
+  <data name="Admin.Stat.TotalUsers" xml:space="preserve">
+    <value>Барлық пайдаланушылар</value>
+  </data>
+  <data name="Admin.Stat.TotalUsersHint" xml:space="preserve">
+    <value>Барлық рөлдер бойынша</value>
+  </data>
+  <data name="Admin.StatsLabel" xml:space="preserve">
+    <value>Негізгі көрсеткіштер</value>
+  </data>
+  <data name="Admin.Subtitle" xml:space="preserve">
+    <value>Пайдаланушылар мен рөлдер бойынша нақты статистика.</value>
+  </data>
+  <data name="Admin.Title" xml:space="preserve">
+    <value>Әкімші тақтасы</value>
+  </data>
+  <data name="App.Description" xml:space="preserve">
+    <value>ASP.NET Core Identity негізіндегі студенттерге қол жеткізуді басқару жүйесі</value>
+  </data>
+  <data name="App.Tagline" xml:space="preserve">
+    <value>Рөлдік қол жеткізу порталы</value>
+  </data>
+  <data name="Auth.Aside.Item1" xml:space="preserve">
+    <value>Құпиясөздер қауіпсіз хэштеледі</value>
+  </data>
+  <data name="Auth.Aside.Item2" xml:space="preserve">
+    <value>Рөлдер тек серверде тағайындалады</value>
+  </data>
+  <data name="Auth.Aside.Item3" xml:space="preserve">
+    <value>Әр форма CSRF шабуылынан қорғалған</value>
+  </data>
+  <data name="Binding.AttemptedValueIsInvalid" xml:space="preserve">
+    <value>«{0}» мәні «{1}» өрісі үшін жарамсыз.</value>
+  </data>
+  <data name="Binding.MissingKeyOrValue" xml:space="preserve">
+    <value>Мән міндетті.</value>
+  </data>
+  <data name="Binding.MissingValue" xml:space="preserve">
+    <value>«{0}» мәні берілмеген.</value>
+  </data>
+  <data name="Binding.NonPropertyUnknownValueIsInvalid" xml:space="preserve">
+    <value>Берілген мән жарамсыз.</value>
+  </data>
+  <data name="Binding.NonPropertyValueMustBeANumber" xml:space="preserve">
+    <value>Мән сан болуы керек.</value>
+  </data>
+  <data name="Binding.UnknownValueIsInvalid" xml:space="preserve">
+    <value>«{0}» өрісінің мәні жарамсыз.</value>
+  </data>
+  <data name="Binding.ValueIsInvalid" xml:space="preserve">
+    <value>«{0}» мәні жарамсыз.</value>
+  </data>
+  <data name="Binding.ValueMustBeANumber" xml:space="preserve">
+    <value>«{0}» өрісі сан болуы керек.</value>
+  </data>
+  <data name="Binding.ValueMustNotBeNull" xml:space="preserve">
+    <value>«{0}» мәні бос болмауы керек.</value>
+  </data>
+  <data name="ChangePassword.FormTitle" xml:space="preserve">
+    <value>Жаңа құпиясөз орнату</value>
+  </data>
+  <data name="ChangePassword.Submit" xml:space="preserve">
+    <value>Құпиясөзді жаңарту</value>
+  </data>
+  <data name="ChangePassword.Subtitle" xml:space="preserve">
+    <value>Қауіпсіздік үшін ағымдағы құпиясөзіңізді растаңыз.</value>
+  </data>
+  <data name="ChangePassword.Title" xml:space="preserve">
+    <value>Құпиясөзді өзгерту</value>
+  </data>
+  <data name="Common.Cancel" xml:space="preserve">
+    <value>Болдырмау</value>
+  </data>
+  <data name="Common.Date" xml:space="preserve">
+    <value>Күні</value>
+  </data>
+  <data name="Common.Delete" xml:space="preserve">
+    <value>Жою</value>
+  </data>
+  <data name="Common.Details" xml:space="preserve">
+    <value>Толығырақ</value>
+  </data>
+  <data name="Common.GoHome" xml:space="preserve">
+    <value>Басты бетке</value>
+  </data>
+  <data name="Common.GoToDashboard" xml:space="preserve">
+    <value>Басқару тақтасына</value>
+  </data>
+  <data name="Common.Never" xml:space="preserve">
+    <value>Әлі кірмеген</value>
+  </data>
+  <data name="Common.SaveChanges" xml:space="preserve">
+    <value>Өзгерістерді сақтау</value>
+  </data>
+  <data name="Common.ViewAll" xml:space="preserve">
+    <value>Барлығын көру</value>
+  </data>
+  <data name="Confirm.Action" xml:space="preserve">
+    <value>Иә, жою</value>
+  </data>
+  <data name="Confirm.Title" xml:space="preserve">
+    <value>Студентті жою керек пе?</value>
+  </data>
+  <data name="Count.LastDays.Few" xml:space="preserve">
+    <value>Соңғы {0} күн</value>
+  </data>
+  <data name="Count.LastDays.Many" xml:space="preserve">
+    <value>Соңғы {0} күн</value>
+  </data>
+  <data name="Count.LastDays.One" xml:space="preserve">
+    <value>Соңғы {0} күн</value>
+  </data>
+  <data name="Count.Registrations.Few" xml:space="preserve">
+    <value>{0} тіркелу</value>
+  </data>
+  <data name="Count.Registrations.Many" xml:space="preserve">
+    <value>{0} тіркелу</value>
+  </data>
+  <data name="Count.Registrations.One" xml:space="preserve">
+    <value>{0} тіркелу</value>
+  </data>
+  <data name="Count.StudentsRegistered.Few" xml:space="preserve">
+    <value>{0} студент тіркелген</value>
+  </data>
+  <data name="Count.StudentsRegistered.Many" xml:space="preserve">
+    <value>{0} студент тіркелген</value>
+  </data>
+  <data name="Count.StudentsRegistered.One" xml:space="preserve">
+    <value>{0} студент тіркелген</value>
+  </data>
+  <data name="Count.Users.Few" xml:space="preserve">
+    <value>пайдаланушы</value>
+  </data>
+  <data name="Count.Users.Many" xml:space="preserve">
+    <value>пайдаланушы</value>
+  </data>
+  <data name="Count.Users.One" xml:space="preserve">
+    <value>пайдаланушы</value>
+  </data>
+  <data name="Dashboard.Eyebrow" xml:space="preserve">
+    <value>Студент кабинеті</value>
+  </data>
+  <data name="Dashboard.Greeting" xml:space="preserve">
+    <value>Сәлеметсіз бе, {0}!</value>
+  </data>
+  <data name="Dashboard.LastLogin" xml:space="preserve">
+    <value>Соңғы кіру</value>
+  </data>
+  <data name="Dashboard.OpenDirectory" xml:space="preserve">
+    <value>Анықтамалықты ашу</value>
+  </data>
+  <data name="Dashboard.OpenProfile" xml:space="preserve">
+    <value>Профильді ашу</value>
+  </data>
+  <data name="Dashboard.Permissions" xml:space="preserve">
+    <value>Сіздің рұқсаттарыңыз</value>
+  </data>
+  <data name="Dashboard.PermissionsText" xml:space="preserve">
+    <value>«Студент» рөлінің мүмкіндіктері:</value>
+  </data>
+  <data name="Dashboard.Registered" xml:space="preserve">
+    <value>Тіркелген күні</value>
+  </data>
+  <data name="Dashboard.Shortcut.Directory" xml:space="preserve">
+    <value>Тіркелген студенттерді қарау</value>
+  </data>
+  <data name="Dashboard.Shortcut.Password" xml:space="preserve">
+    <value>Құпиясөзді қауіпсіз жаңарту</value>
+  </data>
+  <data name="Dashboard.Shortcut.Profile" xml:space="preserve">
+    <value>Аты-жөніңізді өңдеу</value>
+  </data>
+  <data name="Dashboard.Shortcuts" xml:space="preserve">
+    <value>Жылдам сілтемелер</value>
+  </data>
+  <data name="Dashboard.StudentCount" xml:space="preserve">
+    <value>Тіркелген студенттер</value>
+  </data>
+  <data name="Dashboard.Subtitle" xml:space="preserve">
+    <value>Бұл — сіздің жеке студенттік кабинетіңіз.</value>
+  </data>
+  <data name="Dashboard.Title" xml:space="preserve">
+    <value>Басқару тақтасы</value>
+  </data>
+  <data name="Error.400.Text" xml:space="preserve">
+    <value>Сұраныс өңделмеді. Форманың қауіпсіздік токені ескірген болуы мүмкін — бетті жаңартып, қайталап көріңіз.</value>
+  </data>
+  <data name="Error.400.Title" xml:space="preserve">
+    <value>Қате сұраныс</value>
+  </data>
+  <data name="Error.403.Text" xml:space="preserve">
+    <value>Бұл ресурсты ашуға рұқсатыңыз жоқ.</value>
+  </data>
+  <data name="Error.403.Title" xml:space="preserve">
+    <value>Қол жеткізу шектелген</value>
+  </data>
+  <data name="Error.404.Text" xml:space="preserve">
+    <value>Сұралған бет жоқ немесе басқа жерге көшірілген. Мекенжайды тексеріңіз.</value>
+  </data>
+  <data name="Error.404.Title" xml:space="preserve">
+    <value>Бет табылмады</value>
+  </data>
+  <data name="Error.405.Text" xml:space="preserve">
+    <value>Бұл әрекетті мұндай сұраныс әдісімен орындау мүмкін емес. Мысалы, жүйеден шығу тек форма батырмасы арқылы жасалады.</value>
+  </data>
+  <data name="Error.405.Title" xml:space="preserve">
+    <value>Әдіс рұқсат етілмеген</value>
+  </data>
+  <data name="Error.500.Text" xml:space="preserve">
+    <value>Күтпеген қате орын алды және ол журналға жазылды. Кейінірек қайталап көріңіз.</value>
+  </data>
+  <data name="Error.500.Title" xml:space="preserve">
+    <value>Сервер қатесі</value>
+  </data>
+  <data name="Error.Generic.Text" xml:space="preserve">
+    <value>Сұранысты өңдеу кезінде қате орын алды.</value>
+  </data>
+  <data name="Error.Generic.Title" xml:space="preserve">
+    <value>Қате</value>
+  </data>
+  <data name="Error.RequestId" xml:space="preserve">
+    <value>Сұраныс идентификаторы</value>
+  </data>
+  <data name="Field.ConfirmNewPassword" xml:space="preserve">
+    <value>Жаңа құпиясөзді растау</value>
+  </data>
+  <data name="Field.ConfirmPassword" xml:space="preserve">
+    <value>Құпиясөзді растау</value>
+  </data>
+  <data name="Field.CurrentPassword" xml:space="preserve">
+    <value>Ағымдағы құпиясөз</value>
+  </data>
+  <data name="Field.Email" xml:space="preserve">
+    <value>Электрондық пошта</value>
+  </data>
+  <data name="Field.FirstName" xml:space="preserve">
+    <value>Аты</value>
+  </data>
+  <data name="Field.LastName" xml:space="preserve">
+    <value>Тегі</value>
+  </data>
+  <data name="Field.NewPassword" xml:space="preserve">
+    <value>Жаңа құпиясөз</value>
+  </data>
+  <data name="Field.Password" xml:space="preserve">
+    <value>Құпиясөз</value>
+  </data>
+  <data name="Field.RememberMe" xml:space="preserve">
+    <value>Мені есте сақтау</value>
+  </data>
+  <data name="Footer.Course" xml:space="preserve">
+    <value>5-апта тапсырмасы</value>
+  </data>
+  <data name="Home.Author.Eyebrow" xml:space="preserve">
+    <value>Авторы</value>
+  </data>
+  <data name="Home.Author.Text" xml:space="preserve">
+    <value>Бұл жобаны Aida «ASP.NET Core Identity жүйесі арқылы тіркелу, кіру және рөлдік рұқсаттарды іске асыру» тақырыбындағы 5-апта тапсырмасы ретінде әзірледі.</value>
+  </data>
+  <data name="Home.CtaDashboard" xml:space="preserve">
+    <value>Басқару тақтасына өту</value>
+  </data>
+  <data name="Home.CtaLogin" xml:space="preserve">
+    <value>Жүйеге кіру</value>
+  </data>
+  <data name="Home.CtaRegister" xml:space="preserve">
+    <value>Тіркелу</value>
+  </data>
+  <data name="Home.Eyebrow" xml:space="preserve">
+    <value>5-апта · ASP.NET Core Identity</value>
+  </data>
+  <data name="Home.Feature.Auth.Item1" xml:space="preserve">
+    <value>Күрделі құпиясөз саясаты</value>
+  </data>
+  <data name="Home.Feature.Auth.Item2" xml:space="preserve">
+    <value>5 сәтсіз әрекеттен кейін бұғаттау</value>
+  </data>
+  <data name="Home.Feature.Auth.Item3" xml:space="preserve">
+    <value>CSRF қорғанысы бар POST арқылы шығу</value>
+  </data>
+  <data name="Home.Feature.Auth.Text" xml:space="preserve">
+    <value>Тіркелу, кіру және шығу UserManager мен SignInManager арқылы жүзеге асады.</value>
+  </data>
+  <data name="Home.Feature.Auth.Title" xml:space="preserve">
+    <value>Қауіпсіз аутентификация</value>
+  </data>
+  <data name="Home.Feature.Rbac.Item1" xml:space="preserve">
+    <value>Студент анықтамалықты көреді</value>
+  </data>
+  <data name="Home.Feature.Rbac.Item2" xml:space="preserve">
+    <value>Студентті тек әкімші жоя алады</value>
+  </data>
+  <data name="Home.Feature.Rbac.Item3" xml:space="preserve">
+    <value>Тікелей POST сұраныстары да тексеріледі</value>
+  </data>
+  <data name="Home.Feature.Rbac.Text" xml:space="preserve">
+    <value>«Әкімші» және «Студент» рөлдері іске қосылу кезінде RoleManager арқылы құрылады.</value>
+  </data>
+  <data name="Home.Feature.Rbac.Title" xml:space="preserve">
+    <value>Рөлдік авторизация</value>
+  </data>
+  <data name="Home.Feature.Students.Item1" xml:space="preserve">
+    <value>Тек қажетті деректер көрсетіледі</value>
+  </data>
+  <data name="Home.Feature.Students.Item2" xml:space="preserve">
+    <value>Аты-жөні бойынша іздеу</value>
+  </data>
+  <data name="Home.Feature.Students.Item3" xml:space="preserve">
+    <value>Жоюдан бұрын растау терезесі</value>
+  </data>
+  <data name="Home.Feature.Students.Text" xml:space="preserve">
+    <value>Студенттер анықтамалығында іздеу, сұрыптау және беттерге бөлу бар.</value>
+  </data>
+  <data name="Home.Feature.Students.Title" xml:space="preserve">
+    <value>Студенттерді басқару</value>
+  </data>
+  <data name="Home.Headline" xml:space="preserve">
+    <value>Студенттерге арналған қауіпсіз, рөлдік қол жеткізу</value>
+  </data>
+  <data name="Home.Lead" xml:space="preserve">
+    <value>StudentAccessManagement — ASP.NET Core Identity арқылы тіркелу, кіру және рөлдік рұқсаттарды іске асыратын оқу жобасы. Студенттер анықтамалықты көреді, ал студент аккаунттарын тек әкімші жоя алады.</value>
+  </data>
+  <data name="Home.Overview.Eyebrow" xml:space="preserve">
+    <value>Жоба туралы</value>
+  </data>
+  <data name="Home.Overview.Text" xml:space="preserve">
+    <value>Пайдаланушы алдымен өзінің кім екенін дәлелдейді (аутентификация), содан кейін жүйе оның рөліне қарай не істеуге болатынын шешеді (авторизация). Жаңа аккаунттар серверде әрқашан «Студент» рөлін алады.</value>
+  </data>
+  <data name="Home.Overview.Title" xml:space="preserve">
+    <value>Аутентификация мен авторизация бір жүйеде</value>
+  </data>
+  <data name="Home.Pass.Caption" xml:space="preserve">
+    <value>Цифрлық рұқсат картасы</value>
+  </data>
+  <data name="Home.Pass.Footer" xml:space="preserve">
+    <value>Рұқсаттар серверде тексеріледі</value>
+  </data>
+  <data name="Home.Point.Hashing" xml:space="preserve">
+    <value>Құпиясөздер Identity арқылы хэштеледі — ашық мәтін сақталмайды</value>
+  </data>
+  <data name="Home.Point.Languages" xml:space="preserve">
+    <value>Қазақ, орыс және ағылшын тілдері, жарық және қараңғы тақырып</value>
+  </data>
+  <data name="Home.Point.Roles" xml:space="preserve">
+    <value>Рұқсаттар серверде [Authorize] атрибуттарымен тексеріледі</value>
+  </data>
+  <data name="Home.Stack.Eyebrow" xml:space="preserve">
+    <value>Технологиялар</value>
+  </data>
+  <data name="Home.Stack.Localization" xml:space="preserve">
+    <value>Локализация: kk · ru · en</value>
+  </data>
+  <data name="Home.Stack.Text" xml:space="preserve">
+    <value>Жоба толығымен .NET экожүйесінде, бөлек SPA фреймворкісіз жасалған.</value>
+  </data>
+  <data name="Home.Stack.Title" xml:space="preserve">
+    <value>Жоба стегі</value>
+  </data>
+  <data name="Home.Title" xml:space="preserve">
+    <value>Басты бет</value>
+  </data>
+  <data name="Identity.ConcurrencyFailure" xml:space="preserve">
+    <value>Деректер басқа сұраныспен өзгертілді. Бетті жаңартып, қайталап көріңіз.</value>
+  </data>
+  <data name="Identity.DefaultError" xml:space="preserve">
+    <value>Белгісіз қате орын алды.</value>
+  </data>
+  <data name="Identity.DuplicateEmail" xml:space="preserve">
+    <value>«{0}» электрондық поштасы бұрыннан тіркелген.</value>
+  </data>
+  <data name="Identity.DuplicateRoleName" xml:space="preserve">
+    <value>«{0}» рөлі бұрыннан бар.</value>
+  </data>
+  <data name="Identity.DuplicateUserName" xml:space="preserve">
+    <value>«{0}» пайдаланушы аты бұрыннан тіркелген.</value>
+  </data>
+  <data name="Identity.InvalidEmail" xml:space="preserve">
+    <value>«{0}» электрондық пошта мекенжайы жарамсыз.</value>
+  </data>
+  <data name="Identity.InvalidRoleName" xml:space="preserve">
+    <value>«{0}» рөл атауы жарамсыз.</value>
+  </data>
+  <data name="Identity.InvalidToken" xml:space="preserve">
+    <value>Жарамсыз токен.</value>
+  </data>
+  <data name="Identity.InvalidUserName" xml:space="preserve">
+    <value>«{0}» пайдаланушы аты жарамсыз: тек латын әріптері, сандар және - . _ @ + таңбалары рұқсат етілген.</value>
+  </data>
+  <data name="Identity.LoginAlreadyAssociated" xml:space="preserve">
+    <value>Бұл сыртқы кіру басқа аккаунтқа байланыстырылған.</value>
+  </data>
+  <data name="Identity.PasswordMismatch" xml:space="preserve">
+    <value>Құпиясөз дұрыс емес.</value>
+  </data>
+  <data name="Identity.PasswordRequiresDigit" xml:space="preserve">
+    <value>Құпиясөзде кемінде бір сан (0–9) болуы керек.</value>
+  </data>
+  <data name="Identity.PasswordRequiresLower" xml:space="preserve">
+    <value>Құпиясөзде кемінде бір кіші әріп болуы керек.</value>
+  </data>
+  <data name="Identity.PasswordRequiresNonAlphanumeric" xml:space="preserve">
+    <value>Құпиясөзде кемінде бір арнайы таңба болуы керек (мысалы, ! @ # $).</value>
+  </data>
+  <data name="Identity.PasswordRequiresUniqueChars" xml:space="preserve">
+    <value>Құпиясөзде кемінде {0} түрлі таңба болуы керек.</value>
+  </data>
+  <data name="Identity.PasswordRequiresUpper" xml:space="preserve">
+    <value>Құпиясөзде кемінде бір бас әріп болуы керек.</value>
+  </data>
+  <data name="Identity.PasswordTooShort" xml:space="preserve">
+    <value>Құпиясөз кемінде {0} таңбадан тұруы керек.</value>
+  </data>
+  <data name="Identity.RecoveryCodeRedemptionFailed" xml:space="preserve">
+    <value>Қалпына келтіру кодын қолдану сәтсіз аяқталды.</value>
+  </data>
+  <data name="Identity.UserAlreadyHasPassword" xml:space="preserve">
+    <value>Пайдаланушының құпиясөзі бұрыннан орнатылған.</value>
+  </data>
+  <data name="Identity.UserAlreadyInRole" xml:space="preserve">
+    <value>Пайдаланушы «{0}» рөлінде бұрыннан бар.</value>
+  </data>
+  <data name="Identity.UserLockoutNotEnabled" xml:space="preserve">
+    <value>Бұл пайдаланушы үшін бұғаттау қосылмаған.</value>
+  </data>
+  <data name="Identity.UserNotInRole" xml:space="preserve">
+    <value>Пайдаланушы «{0}» рөлінде емес.</value>
+  </data>
+  <data name="Login.AsideText" xml:space="preserve">
+    <value>Студенттер анықтамалығы мен жеке профиліңізді ашу үшін жүйеге кіріңіз.</value>
+  </data>
+  <data name="Login.AsideTitle" xml:space="preserve">
+    <value>Қайта оралуыңызбен!</value>
+  </data>
+  <data name="Login.NoAccount" xml:space="preserve">
+    <value>Аккаунтыңыз жоқ па?</value>
+  </data>
+  <data name="Login.RequiredText" xml:space="preserve">
+    <value>Бұл бетті тек жүйеге кірген пайдаланушылар аша алады:</value>
+  </data>
+  <data name="Login.RequiredTitle" xml:space="preserve">
+    <value>Жалғастыру үшін жүйеге кіріңіз</value>
+  </data>
+  <data name="Login.Submit" xml:space="preserve">
+    <value>Кіру</value>
+  </data>
+  <data name="Login.Subtitle" xml:space="preserve">
+    <value>Электрондық пошта мен құпиясөзді енгізіңіз.</value>
+  </data>
+  <data name="Login.Title" xml:space="preserve">
+    <value>Жүйеге кіру</value>
+  </data>
+  <data name="Nav.AdminDashboard" xml:space="preserve">
+    <value>Әкімші тақтасы</value>
+  </data>
+  <data name="Nav.ChangePassword" xml:space="preserve">
+    <value>Құпиясөзді өзгерту</value>
+  </data>
+  <data name="Nav.Dashboard" xml:space="preserve">
+    <value>Басқару тақтасы</value>
+  </data>
+  <data name="Nav.Home" xml:space="preserve">
+    <value>Басты бет</value>
+  </data>
+  <data name="Nav.Login" xml:space="preserve">
+    <value>Кіру</value>
+  </data>
+  <data name="Nav.Logout" xml:space="preserve">
+    <value>Шығу</value>
+  </data>
+  <data name="Nav.Profile" xml:space="preserve">
+    <value>Профиль</value>
+  </data>
+  <data name="Nav.Register" xml:space="preserve">
+    <value>Тіркелу</value>
+  </data>
+  <data name="Nav.Roles" xml:space="preserve">
+    <value>Рөлдер мен рұқсаттар</value>
+  </data>
+  <data name="Nav.Section.Account" xml:space="preserve">
+    <value>Аккаунт</value>
+  </data>
+  <data name="Nav.Section.Administration" xml:space="preserve">
+    <value>Әкімшілік</value>
+  </data>
+  <data name="Nav.Section.Main" xml:space="preserve">
+    <value>Негізгі</value>
+  </data>
+  <data name="Nav.Students" xml:space="preserve">
+    <value>Студенттер анықтамалығы</value>
+  </data>
+  <data name="Nav.StudentsManagement" xml:space="preserve">
+    <value>Студенттерді басқару</value>
+  </data>
+  <data name="Pagination.Label" xml:space="preserve">
+    <value>Беттер навигациясы</value>
+  </data>
+  <data name="Pagination.Next" xml:space="preserve">
+    <value>Келесі</value>
+  </data>
+  <data name="Pagination.Page" xml:space="preserve">
+    <value>Бет</value>
+  </data>
+  <data name="Pagination.PageOf" xml:space="preserve">
+    <value>Бет {0} / {1}</value>
+  </data>
+  <data name="Pagination.Previous" xml:space="preserve">
+    <value>Алдыңғы</value>
+  </data>
+  <data name="Password.Hide" xml:space="preserve">
+    <value>Құпиясөзді жасыру</value>
+  </data>
+  <data name="Password.Rule.Digit" xml:space="preserve">
+    <value>Бір сан (0–9)</value>
+  </data>
+  <data name="Password.Rule.Length" xml:space="preserve">
+    <value>Кемінде 8 таңба</value>
+  </data>
+  <data name="Password.Rule.Lower" xml:space="preserve">
+    <value>Бір кіші әріп (a–z)</value>
+  </data>
+  <data name="Password.Rule.Special" xml:space="preserve">
+    <value>Бір арнайы таңба (! @ # $ …)</value>
+  </data>
+  <data name="Password.Rule.Upper" xml:space="preserve">
+    <value>Бір бас әріп (A–Z)</value>
+  </data>
+  <data name="Password.RuleMet" xml:space="preserve">
+    <value>орындалды</value>
+  </data>
+  <data name="Password.RuleNotMet" xml:space="preserve">
+    <value>орындалмады</value>
+  </data>
+  <data name="Password.RulesTitle" xml:space="preserve">
+    <value>Құпиясөз талаптары</value>
+  </data>
+  <data name="Password.Show" xml:space="preserve">
+    <value>Құпиясөзді көрсету</value>
+  </data>
+  <data name="Password.Strength.Medium" xml:space="preserve">
+    <value>Орташа</value>
+  </data>
+  <data name="Password.Strength.Strong" xml:space="preserve">
+    <value>Күшті</value>
+  </data>
+  <data name="Password.Strength.Weak" xml:space="preserve">
+    <value>Әлсіз</value>
+  </data>
+  <data name="Perm.AdminDashboard" xml:space="preserve">
+    <value>Әкімші тақтасы</value>
+  </data>
+  <data name="Perm.ChangePassword" xml:space="preserve">
+    <value>Құпиясөзді өзгерту</value>
+  </data>
+  <data name="Perm.Dashboard" xml:space="preserve">
+    <value>Басқару тақтасы</value>
+  </data>
+  <data name="Perm.DeleteStudent" xml:space="preserve">
+    <value>Студентті жою</value>
+  </data>
+  <data name="Perm.Details" xml:space="preserve">
+    <value>Студент туралы мәлімет</value>
+  </data>
+  <data name="Perm.Directory" xml:space="preserve">
+    <value>Студенттер анықтамалығын қарау</value>
+  </data>
+  <data name="Perm.Home" xml:space="preserve">
+    <value>Басты бет</value>
+  </data>
+  <data name="Perm.Login" xml:space="preserve">
+    <value>Жүйеге кіру</value>
+  </data>
+  <data name="Perm.Logout" xml:space="preserve">
+    <value>Жүйеден шығу</value>
+  </data>
+  <data name="Perm.Profile" xml:space="preserve">
+    <value>Өз профилі</value>
+  </data>
+  <data name="Perm.Register" xml:space="preserve">
+    <value>Тіркелу</value>
+  </data>
+  <data name="Perm.Roles" xml:space="preserve">
+    <value>Рөлдер мен рұқсаттар</value>
+  </data>
+  <data name="Placeholder.ConfirmPassword" xml:space="preserve">
+    <value>Құпиясөзді қайталаңыз</value>
+  </data>
+  <data name="Placeholder.CurrentPassword" xml:space="preserve">
+    <value>Қазіргі құпиясөзіңіз</value>
+  </data>
+  <data name="Placeholder.Email" xml:space="preserve">
+    <value>name@example.com</value>
+  </data>
+  <data name="Placeholder.FirstName" xml:space="preserve">
+    <value>Мысалы, Айгерім</value>
+  </data>
+  <data name="Placeholder.LastName" xml:space="preserve">
+    <value>Мысалы, Сейітқали</value>
+  </data>
+  <data name="Placeholder.LoginPassword" xml:space="preserve">
+    <value>Құпиясөзіңізді енгізіңіз</value>
+  </data>
+  <data name="Placeholder.Password" xml:space="preserve">
+    <value>Кемінде 8 таңба</value>
+  </data>
+  <data name="Profile.CurrentPasswordIncorrect" xml:space="preserve">
+    <value>Ағымдағы құпиясөз қате.</value>
+  </data>
+  <data name="Profile.EditText" xml:space="preserve">
+    <value>Тек аты мен тегін өзгертуге болады. Рөл мен электрондық пошта өзгертілмейді.</value>
+  </data>
+  <data name="Profile.EditTitle" xml:space="preserve">
+    <value>Профильді өңдеу</value>
+  </data>
+  <data name="Profile.EmailLocked" xml:space="preserve">
+    <value>Электрондық пошта кіру логині ретінде қолданылады және мұнда өзгертілмейді.</value>
+  </data>
+  <data name="Profile.Role" xml:space="preserve">
+    <value>Рөлі</value>
+  </data>
+  <data name="Profile.Subtitle" xml:space="preserve">
+    <value>Жеке деректеріңізді қарап, өңдеңіз.</value>
+  </data>
+  <data name="Profile.Title" xml:space="preserve">
+    <value>Менің профилім</value>
+  </data>
+  <data name="Register.AsideText" xml:space="preserve">
+    <value>Аккаунт жасаңыз — сізге автоматты түрде «Студент» рөлі беріледі.</value>
+  </data>
+  <data name="Register.AsideTitle" xml:space="preserve">
+    <value>Оқу порталына қош келдіңіз</value>
+  </data>
+  <data name="Register.HaveAccount" xml:space="preserve">
+    <value>Аккаунтыңыз бар ма?</value>
+  </data>
+  <data name="Register.RoleNote" xml:space="preserve">
+    <value>Жаңа аккаунттарға сервер автоматты түрде «Студент» рөлін береді. Рөлді формадан таңдау мүмкін емес.</value>
+  </data>
+  <data name="Register.Submit" xml:space="preserve">
+    <value>Аккаунт жасау</value>
+  </data>
+  <data name="Register.Subtitle" xml:space="preserve">
+    <value>Студент аккаунтын жасау үшін деректеріңізді енгізіңіз.</value>
+  </data>
+  <data name="Register.Title" xml:space="preserve">
+    <value>Тіркелу</value>
+  </data>
+  <data name="Role.Admin" xml:space="preserve">
+    <value>Әкімші</value>
+  </data>
+  <data name="Role.Guest" xml:space="preserve">
+    <value>Қонақ</value>
+  </data>
+  <data name="Role.None" xml:space="preserve">
+    <value>Рөлсіз</value>
+  </data>
+  <data name="Role.Student" xml:space="preserve">
+    <value>Студент</value>
+  </data>
+  <data name="Roles.Admin.Text" xml:space="preserve">
+    <value>Жүйені басқарады: статистиканы көреді және студент аккаунттарын жояды. Басқа әкімшіні немесе өзін жоя алмайды.</value>
+  </data>
+  <data name="Roles.Allowed" xml:space="preserve">
+    <value>Рұқсат етілген</value>
+  </data>
+  <data name="Roles.AssignmentNote" xml:space="preserve">
+    <value>Интерфейс арқылы рөлдерді еркін тағайындау әдейі қарастырылмаған: жаңа аккаунттар әрқашан «Студент» рөлін алады, ал алғашқы әкімші қауіпсіз конфигурациядан (User Secrets немесе орта айнымалылары) құрылады.</value>
+  </data>
+  <data name="Roles.Denied" xml:space="preserve">
+    <value>Тыйым салынған</value>
+  </data>
+  <data name="Roles.Matrix.Resource" xml:space="preserve">
+    <value>Ресурс</value>
+  </data>
+  <data name="Roles.Matrix.Text" xml:space="preserve">
+    <value>Әр рөлдің қандай ресурстарға қол жеткізе алатыны. Барлық тексерулер серверде орындалады.</value>
+  </data>
+  <data name="Roles.Matrix.Title" xml:space="preserve">
+    <value>Рұқсаттар матрицасы</value>
+  </data>
+  <data name="Roles.Student.Text" xml:space="preserve">
+    <value>Тіркелу кезінде автоматты түрде беріледі. Анықтамалықты қарап, өз профилін басқарады.</value>
+  </data>
+  <data name="Roles.Subtitle" xml:space="preserve">
+    <value>Жүйедегі рөлдер және олардың рұқсаттары.</value>
+  </data>
+  <data name="Roles.Title" xml:space="preserve">
+    <value>Рөлдер мен рұқсаттар</value>
+  </data>
+  <data name="Settings.Language" xml:space="preserve">
+    <value>Тіл</value>
+  </data>
+  <data name="Settings.Theme" xml:space="preserve">
+    <value>Тақырып</value>
+  </data>
+  <data name="Students.ClearSearch" xml:space="preserve">
+    <value>Іздеуді тазарту</value>
+  </data>
+  <data name="Students.Col.Actions" xml:space="preserve">
+    <value>Әрекеттер</value>
+  </data>
+  <data name="Students.Col.Email" xml:space="preserve">
+    <value>Электрондық пошта</value>
+  </data>
+  <data name="Students.Col.Joined" xml:space="preserve">
+    <value>Тіркелген күні</value>
+  </data>
+  <data name="Students.Col.LastLogin" xml:space="preserve">
+    <value>Соңғы кіру</value>
+  </data>
+  <data name="Students.Col.Role" xml:space="preserve">
+    <value>Рөлі</value>
+  </data>
+  <data name="Students.Col.Status" xml:space="preserve">
+    <value>Күйі</value>
+  </data>
+  <data name="Students.Col.Student" xml:space="preserve">
+    <value>Студент</value>
+  </data>
+  <data name="Students.DangerZone" xml:space="preserve">
+    <value>Қауіпті аймақ</value>
+  </data>
+  <data name="Students.DangerZoneText" xml:space="preserve">
+    <value>Аккаунтты жою оның барлық деректерін біржола өшіреді.</value>
+  </data>
+  <data name="Students.Delete.Confirm" xml:space="preserve">
+    <value>«{0}» студентінің аккаунты біржола жойылады. Бұл әрекетті болдырмау мүмкін емес.</value>
+  </data>
+  <data name="Students.Delete.Failed" xml:space="preserve">
+    <value>Студентті жою сәтсіз аяқталды. Кейінірек қайталап көріңіз.</value>
+  </data>
+  <data name="Students.Delete.NotFound" xml:space="preserve">
+    <value>Студент табылмады немесе бұрын жойылған.</value>
+  </data>
+  <data name="Students.Delete.OnlyStudents" xml:space="preserve">
+    <value>Тек «Студент» рөліндегі аккаунттарды жоюға болады. Әкімші аккаунттары қорғалған.</value>
+  </data>
+  <data name="Students.Delete.Self" xml:space="preserve">
+    <value>Өз аккаунтыңызды бұл жерден жою мүмкін емес.</value>
+  </data>
+  <data name="Students.Delete.Success" xml:space="preserve">
+    <value>«{0}» студенті жойылды.</value>
+  </data>
+  <data name="Students.DeleteButton" xml:space="preserve">
+    <value>Студентті жою</value>
+  </data>
+  <data name="Students.DeleteFor" xml:space="preserve">
+    <value>{0} студентін жою</value>
+  </data>
+  <data name="Students.DetailsFor" xml:space="preserve">
+    <value>{0} — толығырақ</value>
+  </data>
+  <data name="Students.Empty.Text" xml:space="preserve">
+    <value>Студенттер тіркелгеннен кейін осы жерде пайда болады.</value>
+  </data>
+  <data name="Students.Empty.Title" xml:space="preserve">
+    <value>Әзірге студенттер жоқ</value>
+  </data>
+  <data name="Students.Eyebrow" xml:space="preserve">
+    <value>Анықтамалық</value>
+  </data>
+  <data name="Students.EyebrowAdmin" xml:space="preserve">
+    <value>Әкімшілік</value>
+  </data>
+  <data name="Students.ForQuery" xml:space="preserve">
+    <value>«{0}» сұранысы бойынша</value>
+  </data>
+  <data name="Students.NoResults.Text" xml:space="preserve">
+    <value>«{0}» сұранысына сәйкес студент жоқ. Басқа сөзбен іздеп көріңіз.</value>
+  </data>
+  <data name="Students.NoResults.Title" xml:space="preserve">
+    <value>Ештеңе табылмады</value>
+  </data>
+  <data name="Students.PrivacyNote" xml:space="preserve">
+    <value>Құпиялылық үшін басқа студенттердің электрондық поштасы мен кіру тарихы көрсетілмейді.</value>
+  </data>
+  <data name="Students.SearchButton" xml:space="preserve">
+    <value>Іздеу</value>
+  </data>
+  <data name="Students.SearchLabel" xml:space="preserve">
+    <value>Студентті іздеу</value>
+  </data>
+  <data name="Students.SearchPlaceholder" xml:space="preserve">
+    <value>Аты немесе тегі бойынша іздеу…</value>
+  </data>
+  <data name="Students.SearchPlaceholderAdmin" xml:space="preserve">
+    <value>Аты, тегі немесе пошта бойынша іздеу…</value>
+  </data>
+  <data name="Students.Showing" xml:space="preserve">
+    <value>{2} студенттің {0}–{1} аралығы көрсетілген</value>
+  </data>
+  <data name="Students.Sort.JoinedAsc" xml:space="preserve">
+    <value>Алдымен ескілері</value>
+  </data>
+  <data name="Students.Sort.JoinedDesc" xml:space="preserve">
+    <value>Алдымен жаңалары</value>
+  </data>
+  <data name="Students.Sort.NameAsc" xml:space="preserve">
+    <value>Тегі: А → Я</value>
+  </data>
+  <data name="Students.Sort.NameDesc" xml:space="preserve">
+    <value>Тегі: Я → А</value>
+  </data>
+  <data name="Students.SortLabel" xml:space="preserve">
+    <value>Сұрыптау</value>
+  </data>
+  <data name="Students.Status.Active" xml:space="preserve">
+    <value>Белсенді</value>
+  </data>
+  <data name="Students.Status.Locked" xml:space="preserve">
+    <value>Бұғатталған</value>
+  </data>
+  <data name="Students.ThisIsYou" xml:space="preserve">
+    <value>Бұл — сіз</value>
+  </data>
+  <data name="Students.Title" xml:space="preserve">
+    <value>Студенттер анықтамалығы</value>
+  </data>
+  <data name="Students.TitleAdmin" xml:space="preserve">
+    <value>Студенттерді басқару</value>
+  </data>
+  <data name="Theme.Changed" xml:space="preserve">
+    <value>Тақырып өзгертілді: {0}</value>
+  </data>
+  <data name="Theme.Dark" xml:space="preserve">
+    <value>Қараңғы</value>
+  </data>
+  <data name="Theme.Light" xml:space="preserve">
+    <value>Жарық</value>
+  </data>
+  <data name="Theme.System" xml:space="preserve">
+    <value>Жүйелік</value>
+  </data>
+  <data name="Toast.Close" xml:space="preserve">
+    <value>Жабу</value>
+  </data>
+  <data name="Toast.PasswordChanged" xml:space="preserve">
+    <value>Құпиясөз сәтті өзгертілді.</value>
+  </data>
+  <data name="Toast.ProfileUpdated" xml:space="preserve">
+    <value>Профиль сақталды.</value>
+  </data>
+  <data name="Toast.Registered" xml:space="preserve">
+    <value>Қош келдіңіз, {0}! Аккаунтыңыз құрылды.</value>
+  </data>
+  <data name="Toast.SignedOut" xml:space="preserve">
+    <value>Сіз жүйеден шықтыңыз.</value>
+  </data>
+  <data name="Validation.Email" xml:space="preserve">
+    <value>Жарамды электрондық пошта мекенжайын енгізіңіз.</value>
+  </data>
+  <data name="Validation.PasswordsDoNotMatch" xml:space="preserve">
+    <value>Құпиясөздер сәйкес келмейді.</value>
+  </data>
+  <data name="Validation.Required" xml:space="preserve">
+    <value>«{0}» өрісін толтыру міндетті.</value>
+  </data>
+  <data name="Validation.StringLengthMax" xml:space="preserve">
+    <value>«{0}» өрісі {1} таңбадан аспауы керек.</value>
+  </data>
+  <data name="Validation.StringLengthRange" xml:space="preserve">
+    <value>«{0}» өрісі {2}–{1} таңбадан тұруы керек.</value>
+  </data>
+</root>

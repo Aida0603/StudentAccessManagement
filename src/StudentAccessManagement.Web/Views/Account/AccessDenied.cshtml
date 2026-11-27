@@ -1,0 +1,54 @@
+@model AccessDeniedViewModel
+@{
+    ViewData["Title"] = L["AccessDenied.Title"];
+    var roleText = Model.CurrentRoles.Count == 0
+        ? L["Role.None"].Value
+        : string.Join(", ", Model.CurrentRoles.Select(r => L.RoleLabel(r)));
+}
+<section class="state-page" data-status="403" data-testid="access-denied">
+    <div class="state-visual is-danger" aria-hidden="true">
+        <span class="state-code">403</span>
+        <span class="state-icon"><icon name="lock" /></span>
+    </div>
+    <h1 class="state-title">@L["AccessDenied.Title"]</h1>
+    <p class="state-text">@L["AccessDenied.Text", roleText]</p>
+
+    <dl class="state-details">
+        <div>
+            <dt>@L["AccessDenied.YourRole"]</dt>
+            <dd>
+                @if (Model.CurrentRoles.Count == 0)
+                {
+                    @L["Role.None"]
+                }
+                @foreach (var role in Model.CurrentRoles)
+                {
+                    <partial name="_RoleBadge" model="role" />
+                }
+            </dd>
+        </div>
+        @if (!string.IsNullOrEmpty(Model.RequestedPath))
+        {
+            <div>
+                <dt>@L["AccessDenied.Requested"]</dt>
+                <dd><code>@Model.RequestedPath</code></dd>
+            </div>
+        }
+        <div>
+            <dt>@L["AccessDenied.Required"]</dt>
+            <dd><partial name="_RoleBadge" model="RoleNames.Admin" /></dd>
+        </div>
+    </dl>
+
+    <div class="state-actions">
+        @if (User.Identity?.IsAuthenticated == true)
+        {
+            <a class="btn btn-primary" asp-controller="Dashboard" asp-action="Index"><icon name="grid" />@L["Common.GoToDashboard"]</a>
+        }
+        else
+        {
+            <a class="btn btn-primary" asp-controller="Account" asp-action="Login"><icon name="login" />@L["Nav.Login"]</a>
+        }
+        <a class="btn btn-secondary" asp-controller="Home" asp-action="Index"><icon name="home" />@L["Common.GoHome"]</a>
+    </div>
+</section>

@@ -1,0 +1,32 @@
+@{
+    var isAdmin = User.IsInRole(RoleNames.Admin);
+    var role = isAdmin ? RoleNames.Admin : RoleNames.Student;
+}
+<details class="menu user-menu" data-menu>
+    <summary class="user-chip" aria-label="@L["A11y.UserMenu"]">
+        <span class="avatar avatar-sm" aria-hidden="true">@User.Initials()</span>
+        <span class="user-chip-text">
+            <span class="user-chip-name">@User.FullName()</span>
+            <span class="user-chip-role">@L.RoleLabel(role)</span>
+        </span>
+        <icon name="chevron-down" class="chevron" />
+    </summary>
+    <div class="menu-panel menu-panel-wide">
+        <div class="menu-header">
+            <span class="avatar" aria-hidden="true">@User.Initials()</span>
+            <span class="menu-header-text">
+                <strong>@User.FullName()</strong>
+                <span class="text-muted text-sm">@User.Identity?.Name</span>
+                <partial name="_RoleBadge" model="role" />
+            </span>
+        </div>
+        <a class="menu-item" asp-controller="Profile" asp-action="Index"><icon name="user" /><span>@L["Nav.Profile"]</span></a>
+        <a class="menu-item" asp-controller="Profile" asp-action="ChangePassword"><icon name="key" /><span>@L["Nav.ChangePassword"]</span></a>
+        <div class="menu-divider" role="separator"></div>
+        <form method="post" asp-controller="Account" asp-action="Logout" class="menu-form">
+            <button type="submit" class="menu-item menu-item-danger" data-testid="logout-button">
+                <icon name="logout" /><span>@L["Nav.Logout"]</span>
+            </button>
+        </form>
+    </div>
+</details>

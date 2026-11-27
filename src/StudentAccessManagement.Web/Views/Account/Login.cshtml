@@ -1,0 +1,64 @@
+@model LoginViewModel
+@{
+    ViewData["Title"] = L["Login.Title"];
+    ViewData["BodyClass"] = "page-auth";
+}
+<div class="auth">
+    <partial name="_AuthAside" model="@("Login")" />
+
+    <section class="auth-card card" aria-labelledby="login-title">
+        <header class="auth-header">
+            <h1 class="page-title" id="login-title">@L["Login.Title"]</h1>
+            <p class="page-subtitle">@L["Login.Subtitle"]</p>
+        </header>
+
+        @if (!string.IsNullOrEmpty(Model.ReturnUrl))
+        {
+            <div class="alert alert-info" data-testid="login-required">
+                <icon name="lock" />
+                <div>
+                    <strong>@L["Login.RequiredTitle"]</strong>
+                    <p>@L["Login.RequiredText"] <code>@Model.ReturnUrl</code></p>
+                </div>
+            </div>
+        }
+
+        <form method="post" asp-controller="Account" asp-action="Login" class="form" novalidate data-testid="login-form">
+            <input type="hidden" asp-for="ReturnUrl" />
+            <div asp-validation-summary="ModelOnly" class="alert alert-danger" role="alert"></div>
+
+            <div class="field">
+                <label asp-for="Email" class="label"></label>
+                <div class="input-icon">
+                    <icon name="mail" />
+                    <input asp-for="Email" class="input" autocomplete="username" placeholder="@L["Placeholder.Email"]" autofocus />
+                </div>
+                <span asp-validation-for="Email" class="field-error"></span>
+            </div>
+
+            <div class="field">
+                <label asp-for="Password" class="label"></label>
+                <div class="password-field">
+                    <input asp-for="Password" class="input" autocomplete="current-password" placeholder="@L["Placeholder.LoginPassword"]" />
+                    <button type="button" class="password-toggle" data-password-toggle aria-label="@L["Password.Show"]" aria-pressed="false" title="@L["Password.Show"]">
+                        <icon name="eye" class="when-hidden" /><icon name="eye-off" class="when-shown" />
+                    </button>
+                </div>
+                <span asp-validation-for="Password" class="field-error"></span>
+            </div>
+
+            <label class="checkbox">
+                <input asp-for="RememberMe" type="checkbox" />
+                <span>@L["Field.RememberMe"]</span>
+            </label>
+
+            <button type="submit" class="btn btn-primary btn-block btn-lg"><icon name="login" />@L["Login.Submit"]</button>
+        </form>
+
+        <p class="auth-switch">@L["Login.NoAccount"] <a asp-controller="Account" asp-action="Register">@L["Nav.Register"]</a></p>
+    </section>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

@@ -1,0 +1,62 @@
+# .NET
+[Bb]in/
+[Oo]bj/
+artifacts/
+publish/
+*.nupkg
+*.snupkg
+
+# IDE
+.vs/
+.idea/
+*.user
+*.suo
+
+# Test artifacts
+TestResults/
+coverage/
+playwright-report/
+test-results/
+*.trx
+.playwright/
+
+# SQLite
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite-journal
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-shm
+*.sqlite3-wal
+
+# Secrets
+.env
+.env.*
+!.env.example
+secrets.json
+appsettings.Local.json
+appsettings.Secrets.json
+
+# Certificates and keys
+*.pfx
+*.p12
+*.pem
+*.key
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+*.temp
+
+# Dependencies
+node_modules/
+
+# Operating system
+.DS_Store
+Thumbs.db

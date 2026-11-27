@@ -1,0 +1,80 @@
+@model StudentDashboardViewModel
+@{
+    ViewData["Title"] = L["Dashboard.Title"];
+}
+<partial name="_PageHeader" model="@(new PageHeaderModel(L["Dashboard.Greeting", Model.FirstName], L["Dashboard.Subtitle"], L["Dashboard.Eyebrow"], Model.RoleName))" />
+
+<div class="grid grid-dashboard">
+    <article class="card profile-card" aria-labelledby="dash-profile-title">
+        <div class="profile-card-head">
+            <span class="avatar avatar-lg" aria-hidden="true">@Model.Initials</span>
+            <div>
+                <h2 class="card-title" id="dash-profile-title" data-testid="dashboard-name">@Model.FullName</h2>
+                <p class="text-muted">@Model.Email</p>
+                <partial name="_RoleBadge" model="Model.RoleName" />
+            </div>
+        </div>
+        <dl class="meta-list">
+            <div>
+                <dt><icon name="calendar" />@L["Dashboard.Registered"]</dt>
+                <dd><time datetime="@DateDisplay.Iso(Model.CreatedAt)">@DateDisplay.Date(Model.CreatedAt)</time></dd>
+            </div>
+            <div>
+                <dt><icon name="clock" />@L["Dashboard.LastLogin"]</dt>
+                <dd>
+                    @if (Model.LastLoginAt is { } lastLogin)
+                    {
+                        <time datetime="@DateDisplay.Iso(lastLogin)">@DateDisplay.DateTimeText(lastLogin)</time>
+                    }
+                    else
+                    {
+                        @L["Common.Never"]
+                    }
+                </dd>
+            </div>
+        </dl>
+        <a class="btn btn-secondary btn-block" asp-controller="Profile" asp-action="Index"><icon name="user" />@L["Dashboard.OpenProfile"]</a>
+    </article>
+
+    <article class="card stat-card stat-card-feature">
+        <span class="stat-icon"><icon name="users" /></span>
+        <p class="stat-label">@L["Dashboard.StudentCount"]</p>
+        <p class="stat-value" data-testid="student-count">@Model.StudentCount.ToString("N0")</p>
+        <p class="stat-hint">@L.Plural("Count.StudentsRegistered", Model.StudentCount)</p>
+        <a class="btn btn-primary" asp-controller="Students" asp-action="Index"><icon name="users" />@L["Dashboard.OpenDirectory"]</a>
+    </article>
+
+    <article class="card permissions-card" aria-labelledby="dash-perm-title">
+        <h2 class="card-title" id="dash-perm-title"><icon name="shield" />@L["Dashboard.Permissions"]</h2>
+        <p class="text-muted">@L["Dashboard.PermissionsText"]</p>
+        <ul class="perm-list">
+            <li class="is-yes"><icon name="check" /><span>@L["Perm.Directory"]</span></li>
+            <li class="is-yes"><icon name="check" /><span>@L["Perm.Details"]</span></li>
+            <li class="is-yes"><icon name="check" /><span>@L["Perm.Profile"]</span></li>
+            <li class="is-yes"><icon name="check" /><span>@L["Perm.ChangePassword"]</span></li>
+            <li class="is-no"><icon name="x" /><span>@L["Perm.DeleteStudent"]</span></li>
+            <li class="is-no"><icon name="x" /><span>@L["Perm.AdminDashboard"]</span></li>
+        </ul>
+    </article>
+
+    <article class="card shortcuts-card" aria-labelledby="dash-shortcuts-title">
+        <h2 class="card-title" id="dash-shortcuts-title"><icon name="arrow-right" />@L["Dashboard.Shortcuts"]</h2>
+        <div class="shortcut-list">
+            <a class="shortcut" asp-controller="Students" asp-action="Index">
+                <span class="shortcut-icon"><icon name="users" /></span>
+                <span><strong>@L["Nav.Students"]</strong><small>@L["Dashboard.Shortcut.Directory"]</small></span>
+                <icon name="chevron-right" class="shortcut-arrow" />
+            </a>
+            <a class="shortcut" asp-controller="Profile" asp-action="Index">
+                <span class="shortcut-icon"><icon name="user" /></span>
+                <span><strong>@L["Nav.Profile"]</strong><small>@L["Dashboard.Shortcut.Profile"]</small></span>
+                <icon name="chevron-right" class="shortcut-arrow" />
+            </a>
+            <a class="shortcut" asp-controller="Profile" asp-action="ChangePassword">
+                <span class="shortcut-icon"><icon name="key" /></span>
+                <span><strong>@L["Nav.ChangePassword"]</strong><small>@L["Dashboard.Shortcut.Password"]</small></span>
+                <icon name="chevron-right" class="shortcut-arrow" />
+            </a>
+        </div>
+    </article>
+</div>

@@ -1,0 +1,23 @@
+@{
+    var toasts = new (string Key, string Kind, string Icon)[]
+    {
+        (ToastExtensions.SuccessKey, "success", "check-circle"),
+        (ToastExtensions.ErrorKey, "error", "alert"),
+        (ToastExtensions.InfoKey, "info", "info")
+    };
+}
+<div class="toast-region" id="toast-region" aria-live="polite">
+    @foreach (var toast in toasts)
+    {
+        if (TempData[toast.Key] is string message && !string.IsNullOrWhiteSpace(message))
+        {
+            <div class="toast toast-@toast.Kind" role="@(toast.Kind == "error" ? "alert" : "status")" data-toast>
+                <icon name="@toast.Icon" class="toast-icon" />
+                <p class="toast-message">@message</p>
+                <button type="button" class="toast-close" data-toast-close aria-label="@L["Toast.Close"]" title="@L["Toast.Close"]">
+                    <icon name="x" />
+                </button>
+            </div>
+        }
+    }
+</div>

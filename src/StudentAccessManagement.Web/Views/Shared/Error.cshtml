@@ -1,0 +1,33 @@
+﻿@model ErrorViewModel
+@{
+    var code = Model.StatusCode;
+    var (titleKey, textKey, icon) = code switch
+    {
+        400 => ("Error.400.Title", "Error.400.Text", "alert"),
+        403 => ("Error.403.Title", "Error.403.Text", "lock"),
+        404 => ("Error.404.Title", "Error.404.Text", "compass"),
+        405 => ("Error.405.Title", "Error.405.Text", "alert"),
+        _ when code >= 500 => ("Error.500.Title", "Error.500.Text", "alert"),
+        _ => ("Error.Generic.Title", "Error.Generic.Text", "alert")
+    };
+    ViewData["Title"] = L[titleKey];
+}
+<section class="state-page" data-status="@code">
+    <div class="state-visual" aria-hidden="true">
+        <span class="state-code">@code</span>
+        <span class="state-icon"><icon name="@icon" /></span>
+    </div>
+    <h1 class="state-title">@L[titleKey]</h1>
+    <p class="state-text">@L[textKey]</p>
+    <div class="state-actions">
+        @if (User.Identity?.IsAuthenticated == true)
+        {
+            <a class="btn btn-primary" asp-controller="Dashboard" asp-action="Index"><icon name="grid" />@L["Common.GoToDashboard"]</a>
+        }
+        <a class="btn btn-secondary" asp-controller="Home" asp-action="Index"><icon name="home" />@L["Common.GoHome"]</a>
+    </div>
+    @if (Model.ShowRequestId && code >= 500)
+    {
+        <p class="state-meta">@L["Error.RequestId"]: <code>@Model.RequestId</code></p>
+    }
+</section>

@@ -1,0 +1,126 @@
+﻿@{
+    ViewData["Title"] = L["Home.Title"];
+    ViewData["BodyClass"] = "page-home";
+    var isAuthenticated = User.Identity?.IsAuthenticated == true;
+    var stack = new[] { ".NET 10", "ASP.NET Core MVC", "C#", "ASP.NET Core Identity", "Entity Framework Core", "SQLite", "Razor Views", "xUnit", "Playwright" };
+}
+
+<section class="hero">
+    <div class="hero-copy">
+        <p class="eyebrow"><icon name="leaf" />@L["Home.Eyebrow"]</p>
+        <h1 class="display">@L["Home.Headline"]</h1>
+        <p class="lead">@L["Home.Lead"]</p>
+        <div class="hero-actions">
+            @if (isAuthenticated)
+            {
+                <a class="btn btn-primary btn-lg" asp-controller="Dashboard" asp-action="Index"><icon name="grid" />@L["Home.CtaDashboard"]</a>
+                <a class="btn btn-secondary btn-lg" asp-controller="Students" asp-action="Index"><icon name="users" />@L["Nav.Students"]</a>
+            }
+            else
+            {
+                <a class="btn btn-primary btn-lg" asp-controller="Account" asp-action="Register"><icon name="user-plus" />@L["Home.CtaRegister"]</a>
+                <a class="btn btn-secondary btn-lg" asp-controller="Account" asp-action="Login"><icon name="login" />@L["Home.CtaLogin"]</a>
+            }
+        </div>
+        <ul class="check-list hero-points">
+            <li><icon name="check" />@L["Home.Point.Hashing"]</li>
+            <li><icon name="check" />@L["Home.Point.Roles"]</li>
+            <li><icon name="check" />@L["Home.Point.Languages"]</li>
+        </ul>
+    </div>
+
+    @* Illustration: a "digital access pass" summarising what each role may do (static, not statistics). *@
+    <div class="hero-visual" aria-hidden="true">
+        <div class="pass">
+            <div class="pass-head">
+                <span class="brand-mark"><icon name="crest" /></span>
+                <span class="pass-title">StudentAccess<small>@L["Home.Pass.Caption"]</small></span>
+            </div>
+            <div class="pass-row">
+                <span class="badge badge-student"><icon name="cap" />@L["Role.Student"]</span>
+                <span class="pass-perm is-yes"><icon name="check" />@L["Perm.Directory"]</span>
+                <span class="pass-perm is-no"><icon name="x" />@L["Perm.DeleteStudent"]</span>
+            </div>
+            <div class="pass-row">
+                <span class="badge badge-admin"><icon name="shield" />@L["Role.Admin"]</span>
+                <span class="pass-perm is-yes"><icon name="check" />@L["Perm.Directory"]</span>
+                <span class="pass-perm is-yes"><icon name="check" />@L["Perm.DeleteStudent"]</span>
+            </div>
+            <div class="pass-foot">
+                <span><icon name="lock" />@L["Home.Pass.Footer"]</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="section-head">
+        <p class="eyebrow">@L["Home.Overview.Eyebrow"]</p>
+        <h2 class="section-title">@L["Home.Overview.Title"]</h2>
+        <p class="section-text">@L["Home.Overview.Text"]</p>
+    </div>
+
+    <div class="feature-grid">
+        <article class="card feature">
+            <span class="feature-icon"><icon name="lock" /></span>
+            <h3>@L["Home.Feature.Auth.Title"]</h3>
+            <p>@L["Home.Feature.Auth.Text"]</p>
+            <ul class="check-list compact">
+                <li><icon name="check" />@L["Home.Feature.Auth.Item1"]</li>
+                <li><icon name="check" />@L["Home.Feature.Auth.Item2"]</li>
+                <li><icon name="check" />@L["Home.Feature.Auth.Item3"]</li>
+            </ul>
+        </article>
+        <article class="card feature">
+            <span class="feature-icon"><icon name="users" /></span>
+            <h3>@L["Home.Feature.Students.Title"]</h3>
+            <p>@L["Home.Feature.Students.Text"]</p>
+            <ul class="check-list compact">
+                <li><icon name="check" />@L["Home.Feature.Students.Item1"]</li>
+                <li><icon name="check" />@L["Home.Feature.Students.Item2"]</li>
+                <li><icon name="check" />@L["Home.Feature.Students.Item3"]</li>
+            </ul>
+        </article>
+        <article class="card feature">
+            <span class="feature-icon"><icon name="shield" /></span>
+            <h3>@L["Home.Feature.Rbac.Title"]</h3>
+            <p>@L["Home.Feature.Rbac.Text"]</p>
+            <ul class="check-list compact">
+                <li><icon name="check" />@L["Home.Feature.Rbac.Item1"]</li>
+                <li><icon name="check" />@L["Home.Feature.Rbac.Item2"]</li>
+                <li><icon name="check" />@L["Home.Feature.Rbac.Item3"]</li>
+            </ul>
+        </article>
+    </div>
+</section>
+
+<section class="section split">
+    <div class="card stack-card">
+        <p class="eyebrow">@L["Home.Stack.Eyebrow"]</p>
+        <h2 class="section-title">@L["Home.Stack.Title"]</h2>
+        <p class="section-text">@L["Home.Stack.Text"]</p>
+        <ul class="chip-list">
+            @foreach (var item in stack)
+            {
+                <li class="chip">@item</li>
+            }
+            <li class="chip">@L["Home.Stack.Localization"]</li>
+        </ul>
+    </div>
+
+    <div class="card author-card">
+        <span class="avatar avatar-xl" aria-hidden="true">A</span>
+        <div>
+            <p class="eyebrow">@L["Home.Author.Eyebrow"]</p>
+            <h2 class="section-title">Aida</h2>
+            <p class="section-text">@L["Home.Author.Text"]</p>
+            @if (!isAuthenticated)
+            {
+                <div class="hero-actions">
+                    <a class="btn btn-primary" asp-controller="Account" asp-action="Register">@L["Nav.Register"]</a>
+                    <a class="btn btn-ghost" asp-controller="Account" asp-action="Login">@L["Nav.Login"]</a>
+                </div>
+            }
+        </div>
+    </div>
+</section>

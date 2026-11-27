@@ -1,0 +1,67 @@
+@model StudentDetailsViewModel
+@{
+    var student = Model.Student;
+    ViewData["Title"] = student.FullName;
+}
+<nav class="breadcrumbs" aria-label="@L["A11y.Breadcrumbs"]">
+    <a asp-action="Index"><icon name="chevron-left" />@L[Model.IsAdmin ? "Students.TitleAdmin" : "Students.Title"]</a>
+</nav>
+
+<article class="card details-card" aria-labelledby="student-name">
+    <div class="details-head">
+        <span class="avatar avatar-xl" aria-hidden="true">@student.Initials</span>
+        <div>
+            <h1 class="page-title" id="student-name">@student.FullName</h1>
+            <partial name="_RoleBadge" model="RoleNames.Student" />
+            @if (Model.IsCurrentUser)
+            {
+                <span class="badge badge-muted">@L["Students.ThisIsYou"]</span>
+            }
+        </div>
+    </div>
+
+    <dl class="meta-list meta-grid">
+        <div>
+            <dt><icon name="calendar" />@L["Students.Col.Joined"]</dt>
+            <dd><time datetime="@DateDisplay.Iso(student.CreatedAt)">@DateDisplay.Date(student.CreatedAt)</time></dd>
+        </div>
+        <div>
+            <dt><icon name="cap" />@L["Students.Col.Role"]</dt>
+            <dd>@L.RoleLabel(RoleNames.Student)</dd>
+        </div>
+        @if (Model.IsAdmin)
+        {
+            <div>
+                <dt><icon name="mail" />@L["Students.Col.Email"]</dt>
+                <dd>@student.Email</dd>
+            </div>
+            <div>
+                <dt><icon name="clock" />@L["Students.Col.LastLogin"]</dt>
+                <dd>@(student.LastLoginAt is { } last ? DateDisplay.DateTimeText(last) : L["Common.Never"].Value)</dd>
+            </div>
+            <div>
+                <dt><icon name="lock" />@L["Students.Col.Status"]</dt>
+                <dd>@(student.IsLockedOut ? L["Students.Status.Locked"] : L["Students.Status.Active"])</dd>
+            </div>
+        }
+    </dl>
+
+    @if (!Model.IsAdmin)
+    {
+        <p class="form-note"><icon name="info" />@L["Students.PrivacyNote"]</p>
+    }
+
+    @if (Model.IsAdmin)
+    {
+        <div class="danger-zone">
+            <div>
+                <h2 class="card-title">@L["Students.DangerZone"]</h2>
+                <p class="text-muted text-sm">@L["Students.DangerZoneText"]</p>
+            </div>
+            <form method="post" asp-action="Delete" asp-route-id="@student.Id"
+                  data-confirm data-confirm-message="@L["Students.Delete.Confirm", student.FullName]">
+                <button type="submit" class="btn btn-danger" data-testid="delete-student"><icon name="trash" />@L["Students.DeleteButton"]</button>
+            </form>
+        </div>
+    }
+</article>

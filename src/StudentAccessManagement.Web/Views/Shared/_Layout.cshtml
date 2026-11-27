@@ -1,0 +1,105 @@
+﻿@{
+    var isAuthenticated = User.Identity?.IsAuthenticated == true;
+    var language = CultureConfig.Current;
+    // Views assign LocalizedString values, so convert with ToString() (an "as string" cast would drop them).
+    var pageTitle = ViewData["Title"]?.ToString();
+    var bodyClass = ViewData["BodyClass"]?.ToString();
+
+    // Strings used by site.js (confirmation dialog, password rules, theme menu, ...).
+    var i18n = new Dictionary<string, string>
+    {
+        ["passwordShow"] = L["Password.Show"],
+        ["passwordHide"] = L["Password.Hide"],
+        ["ruleMet"] = L["Password.RuleMet"],
+        ["ruleNotMet"] = L["Password.RuleNotMet"],
+        ["strengthWeak"] = L["Password.Strength.Weak"],
+        ["strengthMedium"] = L["Password.Strength.Medium"],
+        ["strengthStrong"] = L["Password.Strength.Strong"],
+        ["confirmTitle"] = L["Confirm.Title"],
+        ["confirmAction"] = L["Confirm.Action"],
+        ["sidebarCollapse"] = L["A11y.CollapseSidebar"],
+        ["sidebarExpand"] = L["A11y.ExpandSidebar"],
+        ["sidebarOpen"] = L["A11y.OpenSidebar"],
+        ["sidebarClose"] = L["A11y.CloseSidebar"],
+        ["themeLight"] = L["Theme.Light"],
+        ["themeDark"] = L["Theme.Dark"],
+        ["themeSystem"] = L["Theme.System"],
+        ["themeChanged"] = L["Theme.Changed"]
+    };
+}
+<!DOCTYPE html>
+<html lang="@language.HtmlLang" data-theme="light" data-theme-pref="system">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="@L["App.Description"]" />
+    <title>@(string.IsNullOrEmpty(pageTitle) ? "StudentAccess" : $"{pageTitle} · StudentAccess")</title>
+    @* Blocking script: applies the saved theme before the first paint (no flash). *@
+    <script src="~/js/theme-init.js" asp-append-version="true"></script>
+    <link rel="icon" href="~/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body class="@(isAuthenticated ? "layout-app" : "layout-public") @bodyClass">
+    <a class="skip-link" href="#main">@L["A11y.SkipToContent"]</a>
+
+    @if (isAuthenticated)
+    {
+        <partial name="_Sidebar" />
+        <div class="sidebar-backdrop" data-sidebar-close hidden></div>
+    }
+
+    <div class="shell">
+        <header class="topbar">
+            @if (isAuthenticated)
+            {
+                <button type="button" class="icon-btn sidebar-toggle" data-sidebar-toggle
+                        aria-controls="sidebar" aria-expanded="true"
+                        aria-label="@L["A11y.CollapseSidebar"]" title="@L["A11y.CollapseSidebar"]">
+                    <icon name="panel" />
+                </button>
+                <a class="brand brand-compact" asp-controller="Home" asp-action="Index" aria-label="StudentAccess — @L["Nav.Home"]">
+                    <span class="brand-mark"><icon name="crest" /></span>
+                </a>
+            }
+            else
+            {
+                <a class="brand" asp-controller="Home" asp-action="Index">
+                    <span class="brand-mark"><icon name="crest" /></span>
+                    <span class="brand-text">StudentAccess<small>@L["App.Tagline"]</small></span>
+                </a>
+            }
+
+            <div class="topbar-actions">
+                <partial name="_LanguageMenu" />
+                <partial name="_ThemeMenu" />
+                @if (isAuthenticated)
+                {
+                    <partial name="_UserMenu" />
+                }
+                else
+                {
+                    <a class="btn btn-ghost btn-sm hide-xs" asp-controller="Account" asp-action="Login">@L["Nav.Login"]</a>
+                    <a class="btn btn-primary btn-sm" asp-controller="Account" asp-action="Register">@L["Nav.Register"]</a>
+                }
+            </div>
+        </header>
+
+        <main id="main" class="content" tabindex="-1">
+            @RenderBody()
+        </main>
+
+        <footer class="footer">
+            <p class="footer-credit">Designed &amp; Developed by <strong>Aida</strong></p>
+            <p class="footer-meta">StudentAccessManagement · @L["Footer.Course"] · @DateTime.Now.Year</p>
+        </footer>
+    </div>
+
+    <partial name="_Toasts" />
+    <partial name="_ConfirmDialog" />
+
+    <script type="application/json" id="app-i18n">@Html.Raw(Json.Serialize(i18n))</script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

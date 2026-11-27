@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 10
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+
+      - name: Restore
+        run: |
+          dotnet restore
+          dotnet tool restore
+
+      - name: Build
+        run: dotnet build --no-restore --configuration Release
+
+      # Each test class creates its own temporary SQLite file; no secrets are needed
+      # (the tests generate a random administrator password at runtime).
+      - name: Integration tests (xUnit + WebApplicationFactory)
+        run: dotnet test tests/StudentAccessManagement.Tests --no-build --configuration Release --logger "trx;LogFileName=integration.trx" --results-directory TestResults
+
+      - name: Install Playwright Chromium
+        run: pwsh tests/StudentAccessManagement.E2ETests/bin/Release/net10.0/playwright.ps1 install --with-deps chromium
+
+      - name: Browser tests (Playwright, real Kestrel server, temporary database)
+        run: dotnet test tests/StudentAccessManagement.E2ETests --no-build --configuration Release --logger "trx;LogFileName=e2e.trx" --results-directory TestResults
+
+      - name: Upload test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-results
+          path: TestResults

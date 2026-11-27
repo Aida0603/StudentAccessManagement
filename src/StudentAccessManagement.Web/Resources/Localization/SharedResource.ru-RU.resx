@@ -1,0 +1,1012 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated translation file for culture ru-RU. Keys are shared by all three cultures. -->
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="A11y.Breadcrumbs" xml:space="preserve">
+    <value>Навигационная цепочка</value>
+  </data>
+  <data name="A11y.ChangeLanguage" xml:space="preserve">
+    <value>Сменить язык</value>
+  </data>
+  <data name="A11y.ChangeTheme" xml:space="preserve">
+    <value>Сменить тему</value>
+  </data>
+  <data name="A11y.CloseSidebar" xml:space="preserve">
+    <value>Закрыть меню</value>
+  </data>
+  <data name="A11y.CollapseSidebar" xml:space="preserve">
+    <value>Свернуть боковую панель</value>
+  </data>
+  <data name="A11y.ExpandSidebar" xml:space="preserve">
+    <value>Развернуть боковую панель</value>
+  </data>
+  <data name="A11y.OpenSidebar" xml:space="preserve">
+    <value>Открыть меню</value>
+  </data>
+  <data name="A11y.SidebarNavigation" xml:space="preserve">
+    <value>Основная навигация</value>
+  </data>
+  <data name="A11y.SkipToContent" xml:space="preserve">
+    <value>Перейти к содержимому</value>
+  </data>
+  <data name="A11y.UserMenu" xml:space="preserve">
+    <value>Меню пользователя</value>
+  </data>
+  <data name="AccessDenied.Requested" xml:space="preserve">
+    <value>Запрошенный адрес</value>
+  </data>
+  <data name="AccessDenied.Required" xml:space="preserve">
+    <value>Требуемая роль</value>
+  </data>
+  <data name="AccessDenied.Text" xml:space="preserve">
+    <value>Ваша текущая роль ({0}) не даёт права доступа к этому ресурсу. Запрос был проверен на сервере и отклонён.</value>
+  </data>
+  <data name="AccessDenied.Title" xml:space="preserve">
+    <value>Доступ запрещён</value>
+  </data>
+  <data name="AccessDenied.YourRole" xml:space="preserve">
+    <value>Ваша роль</value>
+  </data>
+  <data name="Account.Login.Invalid" xml:space="preserve">
+    <value>Неверная электронная почта или пароль.</value>
+  </data>
+  <data name="Account.Login.LockedOut" xml:space="preserve">
+    <value>Слишком много неудачных попыток: учётная запись временно заблокирована. Повторите попытку через 15 минут.</value>
+  </data>
+  <data name="Account.Register.EmailTaken" xml:space="preserve">
+    <value>Этот адрес электронной почты уже зарегистрирован.</value>
+  </data>
+  <data name="Account.Register.Failed" xml:space="preserve">
+    <value>Не удалось завершить регистрацию. Повторите попытку позже.</value>
+  </data>
+  <data name="Admin.Chart.Description" xml:space="preserve">
+    <value>Столбчатая диаграмма регистраций студентов за последние 14 дней, всего: {0}.</value>
+  </data>
+  <data name="Admin.Chart.EmptyText" xml:space="preserve">
+    <value>За последние 14 дней не зарегистрировался ни один студент.</value>
+  </data>
+  <data name="Admin.Chart.EmptyTitle" xml:space="preserve">
+    <value>Недостаточно данных для диаграммы</value>
+  </data>
+  <data name="Admin.Chart.Registrations" xml:space="preserve">
+    <value>Регистрации</value>
+  </data>
+  <data name="Admin.Chart.Subtitle" xml:space="preserve">
+    <value>С {0} по {1}, по дням</value>
+  </data>
+  <data name="Admin.Chart.Title" xml:space="preserve">
+    <value>Регистрации студентов</value>
+  </data>
+  <data name="Admin.Eyebrow" xml:space="preserve">
+    <value>Администрирование</value>
+  </data>
+  <data name="Admin.Greeting" xml:space="preserve">
+    <value>Здравствуйте, {0}!</value>
+  </data>
+  <data name="Admin.RecentStudents" xml:space="preserve">
+    <value>Недавно зарегистрированные студенты</value>
+  </data>
+  <data name="Admin.RecentStudentsText" xml:space="preserve">
+    <value>Пять последних учётных записей студентов</value>
+  </data>
+  <data name="Admin.Shortcut.Roles" xml:space="preserve">
+    <value>Матрица прав доступа</value>
+  </data>
+  <data name="Admin.Shortcut.Students" xml:space="preserve">
+    <value>Поиск, просмотр и удаление</value>
+  </data>
+  <data name="Admin.Stat.Admins" xml:space="preserve">
+    <value>Администраторы</value>
+  </data>
+  <data name="Admin.Stat.AdminsHint" xml:space="preserve">
+    <value>Учётные записи с ролью «Администратор»</value>
+  </data>
+  <data name="Admin.Stat.Locked" xml:space="preserve">
+    <value>Заблокированные учётные записи</value>
+  </data>
+  <data name="Admin.Stat.LockedHint" xml:space="preserve">
+    <value>После неудачных попыток входа</value>
+  </data>
+  <data name="Admin.Stat.Recent" xml:space="preserve">
+    <value>Новые регистрации</value>
+  </data>
+  <data name="Admin.Stat.Students" xml:space="preserve">
+    <value>Студенты</value>
+  </data>
+  <data name="Admin.Stat.StudentsHint" xml:space="preserve">
+    <value>Учётные записи с ролью «Студент»</value>
+  </data>
+  <data name="Admin.Stat.TotalUsers" xml:space="preserve">
+    <value>Всего пользователей</value>
+  </data>
+  <data name="Admin.Stat.TotalUsersHint" xml:space="preserve">
+    <value>Во всех ролях</value>
+  </data>
+  <data name="Admin.StatsLabel" xml:space="preserve">
+    <value>Основные показатели</value>
+  </data>
+  <data name="Admin.Subtitle" xml:space="preserve">
+    <value>Актуальная статистика по пользователям и ролям.</value>
+  </data>
+  <data name="Admin.Title" xml:space="preserve">
+    <value>Панель администратора</value>
+  </data>
+  <data name="App.Description" xml:space="preserve">
+    <value>Система управления доступом студентов на базе ASP.NET Core Identity</value>
+  </data>
+  <data name="App.Tagline" xml:space="preserve">
+    <value>Портал ролевого доступа</value>
+  </data>
+  <data name="Auth.Aside.Item1" xml:space="preserve">
+    <value>Пароли надёжно хэшируются</value>
+  </data>
+  <data name="Auth.Aside.Item2" xml:space="preserve">
+    <value>Роли назначаются только на сервере</value>
+  </data>
+  <data name="Auth.Aside.Item3" xml:space="preserve">
+    <value>Каждая форма защищена от CSRF</value>
+  </data>
+  <data name="Binding.AttemptedValueIsInvalid" xml:space="preserve">
+    <value>Значение «{0}» недопустимо для поля «{1}».</value>
+  </data>
+  <data name="Binding.MissingKeyOrValue" xml:space="preserve">
+    <value>Требуется значение.</value>
+  </data>
+  <data name="Binding.MissingValue" xml:space="preserve">
+    <value>Не указано значение «{0}».</value>
+  </data>
+  <data name="Binding.NonPropertyUnknownValueIsInvalid" xml:space="preserve">
+    <value>Указанное значение недопустимо.</value>
+  </data>
+  <data name="Binding.NonPropertyValueMustBeANumber" xml:space="preserve">
+    <value>Значение должно быть числом.</value>
+  </data>
+  <data name="Binding.UnknownValueIsInvalid" xml:space="preserve">
+    <value>Указано недопустимое значение для поля «{0}».</value>
+  </data>
+  <data name="Binding.ValueIsInvalid" xml:space="preserve">
+    <value>Значение «{0}» недопустимо.</value>
+  </data>
+  <data name="Binding.ValueMustBeANumber" xml:space="preserve">
+    <value>Поле «{0}» должно быть числом.</value>
+  </data>
+  <data name="Binding.ValueMustNotBeNull" xml:space="preserve">
+    <value>Значение «{0}» не может быть пустым.</value>
+  </data>
+  <data name="ChangePassword.FormTitle" xml:space="preserve">
+    <value>Установка нового пароля</value>
+  </data>
+  <data name="ChangePassword.Submit" xml:space="preserve">
+    <value>Обновить пароль</value>
+  </data>
+  <data name="ChangePassword.Subtitle" xml:space="preserve">
+    <value>Для безопасности подтвердите текущий пароль.</value>
+  </data>
+  <data name="ChangePassword.Title" xml:space="preserve">
+    <value>Смена пароля</value>
+  </data>
+  <data name="Common.Cancel" xml:space="preserve">
+    <value>Отмена</value>
+  </data>
+  <data name="Common.Date" xml:space="preserve">
+    <value>Дата</value>
+  </data>
+  <data name="Common.Delete" xml:space="preserve">
+    <value>Удалить</value>
+  </data>
+  <data name="Common.Details" xml:space="preserve">
+    <value>Подробнее</value>
+  </data>
+  <data name="Common.GoHome" xml:space="preserve">
+    <value>На главную</value>
+  </data>
+  <data name="Common.GoToDashboard" xml:space="preserve">
+    <value>В панель управления</value>
+  </data>
+  <data name="Common.Never" xml:space="preserve">
+    <value>Ещё не входил(а)</value>
+  </data>
+  <data name="Common.SaveChanges" xml:space="preserve">
+    <value>Сохранить изменения</value>
+  </data>
+  <data name="Common.ViewAll" xml:space="preserve">
+    <value>Смотреть все</value>
+  </data>
+  <data name="Confirm.Action" xml:space="preserve">
+    <value>Да, удалить</value>
+  </data>
+  <data name="Confirm.Title" xml:space="preserve">
+    <value>Удалить студента?</value>
+  </data>
+  <data name="Count.LastDays.Few" xml:space="preserve">
+    <value>За последние {0} дня</value>
+  </data>
+  <data name="Count.LastDays.Many" xml:space="preserve">
+    <value>За последние {0} дней</value>
+  </data>
+  <data name="Count.LastDays.One" xml:space="preserve">
+    <value>За последний {0} день</value>
+  </data>
+  <data name="Count.Registrations.Few" xml:space="preserve">
+    <value>{0} регистрации</value>
+  </data>
+  <data name="Count.Registrations.Many" xml:space="preserve">
+    <value>{0} регистраций</value>
+  </data>
+  <data name="Count.Registrations.One" xml:space="preserve">
+    <value>{0} регистрация</value>
+  </data>
+  <data name="Count.StudentsRegistered.Few" xml:space="preserve">
+    <value>{0} студента зарегистрировано</value>
+  </data>
+  <data name="Count.StudentsRegistered.Many" xml:space="preserve">
+    <value>{0} студентов зарегистрировано</value>
+  </data>
+  <data name="Count.StudentsRegistered.One" xml:space="preserve">
+    <value>{0} студент зарегистрирован</value>
+  </data>
+  <data name="Count.Users.Few" xml:space="preserve">
+    <value>пользователя</value>
+  </data>
+  <data name="Count.Users.Many" xml:space="preserve">
+    <value>пользователей</value>
+  </data>
+  <data name="Count.Users.One" xml:space="preserve">
+    <value>пользователь</value>
+  </data>
+  <data name="Dashboard.Eyebrow" xml:space="preserve">
+    <value>Кабинет студента</value>
+  </data>
+  <data name="Dashboard.Greeting" xml:space="preserve">
+    <value>Здравствуйте, {0}!</value>
+  </data>
+  <data name="Dashboard.LastLogin" xml:space="preserve">
+    <value>Последний вход</value>
+  </data>
+  <data name="Dashboard.OpenDirectory" xml:space="preserve">
+    <value>Открыть справочник</value>
+  </data>
+  <data name="Dashboard.OpenProfile" xml:space="preserve">
+    <value>Открыть профиль</value>
+  </data>
+  <data name="Dashboard.Permissions" xml:space="preserve">
+    <value>Ваши права доступа</value>
+  </data>
+  <data name="Dashboard.PermissionsText" xml:space="preserve">
+    <value>Возможности роли «Студент»:</value>
+  </data>
+  <data name="Dashboard.Registered" xml:space="preserve">
+    <value>Дата регистрации</value>
+  </data>
+  <data name="Dashboard.Shortcut.Directory" xml:space="preserve">
+    <value>Просмотр зарегистрированных студентов</value>
+  </data>
+  <data name="Dashboard.Shortcut.Password" xml:space="preserve">
+    <value>Безопасно обновить пароль</value>
+  </data>
+  <data name="Dashboard.Shortcut.Profile" xml:space="preserve">
+    <value>Изменить имя и фамилию</value>
+  </data>
+  <data name="Dashboard.Shortcuts" xml:space="preserve">
+    <value>Быстрые ссылки</value>
+  </data>
+  <data name="Dashboard.StudentCount" xml:space="preserve">
+    <value>Зарегистрированные студенты</value>
+  </data>
+  <data name="Dashboard.Subtitle" xml:space="preserve">
+    <value>Это ваш личный кабинет студента.</value>
+  </data>
+  <data name="Dashboard.Title" xml:space="preserve">
+    <value>Панель управления</value>
+  </data>
+  <data name="Error.400.Text" xml:space="preserve">
+    <value>Запрос не удалось обработать. Возможно, токен безопасности формы устарел — обновите страницу и повторите попытку.</value>
+  </data>
+  <data name="Error.400.Title" xml:space="preserve">
+    <value>Некорректный запрос</value>
+  </data>
+  <data name="Error.403.Text" xml:space="preserve">
+    <value>У вас нет прав для доступа к этому ресурсу.</value>
+  </data>
+  <data name="Error.403.Title" xml:space="preserve">
+    <value>Доступ запрещён</value>
+  </data>
+  <data name="Error.404.Text" xml:space="preserve">
+    <value>Запрошенная страница не существует или была перемещена. Проверьте адрес.</value>
+  </data>
+  <data name="Error.404.Title" xml:space="preserve">
+    <value>Страница не найдена</value>
+  </data>
+  <data name="Error.405.Text" xml:space="preserve">
+    <value>Это действие нельзя выполнить таким методом запроса. Например, выход из системы выполняется только кнопкой формы.</value>
+  </data>
+  <data name="Error.405.Title" xml:space="preserve">
+    <value>Метод не разрешён</value>
+  </data>
+  <data name="Error.500.Text" xml:space="preserve">
+    <value>Произошла непредвиденная ошибка, она записана в журнал. Повторите попытку позже.</value>
+  </data>
+  <data name="Error.500.Title" xml:space="preserve">
+    <value>Ошибка сервера</value>
+  </data>
+  <data name="Error.Generic.Text" xml:space="preserve">
+    <value>При обработке запроса произошла ошибка.</value>
+  </data>
+  <data name="Error.Generic.Title" xml:space="preserve">
+    <value>Ошибка</value>
+  </data>
+  <data name="Error.RequestId" xml:space="preserve">
+    <value>Идентификатор запроса</value>
+  </data>
+  <data name="Field.ConfirmNewPassword" xml:space="preserve">
+    <value>Подтверждение нового пароля</value>
+  </data>
+  <data name="Field.ConfirmPassword" xml:space="preserve">
+    <value>Подтверждение пароля</value>
+  </data>
+  <data name="Field.CurrentPassword" xml:space="preserve">
+    <value>Текущий пароль</value>
+  </data>
+  <data name="Field.Email" xml:space="preserve">
+    <value>Электронная почта</value>
+  </data>
+  <data name="Field.FirstName" xml:space="preserve">
+    <value>Имя</value>
+  </data>
+  <data name="Field.LastName" xml:space="preserve">
+    <value>Фамилия</value>
+  </data>
+  <data name="Field.NewPassword" xml:space="preserve">
+    <value>Новый пароль</value>
+  </data>
+  <data name="Field.Password" xml:space="preserve">
+    <value>Пароль</value>
+  </data>
+  <data name="Field.RememberMe" xml:space="preserve">
+    <value>Запомнить меня</value>
+  </data>
+  <data name="Footer.Course" xml:space="preserve">
+    <value>Задание 5-й недели</value>
+  </data>
+  <data name="Home.Author.Eyebrow" xml:space="preserve">
+    <value>Автор</value>
+  </data>
+  <data name="Home.Author.Text" xml:space="preserve">
+    <value>Проект разработан Aida как задание 5-й недели на тему «Регистрация, вход и ролевые права доступа с помощью ASP.NET Core Identity».</value>
+  </data>
+  <data name="Home.CtaDashboard" xml:space="preserve">
+    <value>Перейти в панель</value>
+  </data>
+  <data name="Home.CtaLogin" xml:space="preserve">
+    <value>Войти в систему</value>
+  </data>
+  <data name="Home.CtaRegister" xml:space="preserve">
+    <value>Зарегистрироваться</value>
+  </data>
+  <data name="Home.Eyebrow" xml:space="preserve">
+    <value>Неделя 5 · ASP.NET Core Identity</value>
+  </data>
+  <data name="Home.Feature.Auth.Item1" xml:space="preserve">
+    <value>Строгая политика паролей</value>
+  </data>
+  <data name="Home.Feature.Auth.Item2" xml:space="preserve">
+    <value>Блокировка после 5 неудачных попыток</value>
+  </data>
+  <data name="Home.Feature.Auth.Item3" xml:space="preserve">
+    <value>Выход только через POST с защитой от CSRF</value>
+  </data>
+  <data name="Home.Feature.Auth.Text" xml:space="preserve">
+    <value>Регистрация, вход и выход реализованы через UserManager и SignInManager.</value>
+  </data>
+  <data name="Home.Feature.Auth.Title" xml:space="preserve">
+    <value>Безопасная аутентификация</value>
+  </data>
+  <data name="Home.Feature.Rbac.Item1" xml:space="preserve">
+    <value>Студент видит справочник</value>
+  </data>
+  <data name="Home.Feature.Rbac.Item2" xml:space="preserve">
+    <value>Удалять студентов может только администратор</value>
+  </data>
+  <data name="Home.Feature.Rbac.Item3" xml:space="preserve">
+    <value>Прямые POST-запросы тоже проверяются</value>
+  </data>
+  <data name="Home.Feature.Rbac.Text" xml:space="preserve">
+    <value>Роли «Администратор» и «Студент» создаются при запуске через RoleManager.</value>
+  </data>
+  <data name="Home.Feature.Rbac.Title" xml:space="preserve">
+    <value>Ролевая авторизация</value>
+  </data>
+  <data name="Home.Feature.Students.Item1" xml:space="preserve">
+    <value>Показываются только необходимые данные</value>
+  </data>
+  <data name="Home.Feature.Students.Item2" xml:space="preserve">
+    <value>Поиск по имени и фамилии</value>
+  </data>
+  <data name="Home.Feature.Students.Item3" xml:space="preserve">
+    <value>Подтверждение перед удалением</value>
+  </data>
+  <data name="Home.Feature.Students.Text" xml:space="preserve">
+    <value>В справочнике студентов есть поиск, сортировка и постраничный вывод.</value>
+  </data>
+  <data name="Home.Feature.Students.Title" xml:space="preserve">
+    <value>Управление студентами</value>
+  </data>
+  <data name="Home.Headline" xml:space="preserve">
+    <value>Безопасный ролевой доступ для студентов</value>
+  </data>
+  <data name="Home.Lead" xml:space="preserve">
+    <value>StudentAccessManagement — учебный проект, в котором регистрация, вход и ролевые права доступа реализованы с помощью ASP.NET Core Identity. Студенты просматривают справочник, а удалять учётные записи студентов может только администратор.</value>
+  </data>
+  <data name="Home.Overview.Eyebrow" xml:space="preserve">
+    <value>О проекте</value>
+  </data>
+  <data name="Home.Overview.Text" xml:space="preserve">
+    <value>Сначала пользователь подтверждает, кто он (аутентификация), затем система по его роли решает, что ему разрешено (авторизация). Новые учётные записи всегда получают роль «Студент» на сервере.</value>
+  </data>
+  <data name="Home.Overview.Title" xml:space="preserve">
+    <value>Аутентификация и авторизация в одной системе</value>
+  </data>
+  <data name="Home.Pass.Caption" xml:space="preserve">
+    <value>Цифровой пропуск</value>
+  </data>
+  <data name="Home.Pass.Footer" xml:space="preserve">
+    <value>Права проверяются на сервере</value>
+  </data>
+  <data name="Home.Point.Hashing" xml:space="preserve">
+    <value>Пароли хэшируются Identity — открытый текст не хранится</value>
+  </data>
+  <data name="Home.Point.Languages" xml:space="preserve">
+    <value>Казахский, русский и английский языки, светлая и тёмная тема</value>
+  </data>
+  <data name="Home.Point.Roles" xml:space="preserve">
+    <value>Права проверяются на сервере атрибутами [Authorize]</value>
+  </data>
+  <data name="Home.Stack.Eyebrow" xml:space="preserve">
+    <value>Технологии</value>
+  </data>
+  <data name="Home.Stack.Localization" xml:space="preserve">
+    <value>Локализация: kk · ru · en</value>
+  </data>
+  <data name="Home.Stack.Text" xml:space="preserve">
+    <value>Проект целиком построен на экосистеме .NET, без отдельного SPA-фреймворка.</value>
+  </data>
+  <data name="Home.Stack.Title" xml:space="preserve">
+    <value>Стек проекта</value>
+  </data>
+  <data name="Home.Title" xml:space="preserve">
+    <value>Главная</value>
+  </data>
+  <data name="Identity.ConcurrencyFailure" xml:space="preserve">
+    <value>Данные были изменены другим запросом. Обновите страницу и повторите попытку.</value>
+  </data>
+  <data name="Identity.DefaultError" xml:space="preserve">
+    <value>Произошла неизвестная ошибка.</value>
+  </data>
+  <data name="Identity.DuplicateEmail" xml:space="preserve">
+    <value>Адрес «{0}» уже зарегистрирован.</value>
+  </data>
+  <data name="Identity.DuplicateRoleName" xml:space="preserve">
+    <value>Роль «{0}» уже существует.</value>
+  </data>
+  <data name="Identity.DuplicateUserName" xml:space="preserve">
+    <value>Имя пользователя «{0}» уже занято.</value>
+  </data>
+  <data name="Identity.InvalidEmail" xml:space="preserve">
+    <value>Адрес электронной почты «{0}» недопустим.</value>
+  </data>
+  <data name="Identity.InvalidRoleName" xml:space="preserve">
+    <value>Название роли «{0}» недопустимо.</value>
+  </data>
+  <data name="Identity.InvalidToken" xml:space="preserve">
+    <value>Недействительный токен.</value>
+  </data>
+  <data name="Identity.InvalidUserName" xml:space="preserve">
+    <value>Имя пользователя «{0}» недопустимо: разрешены только латинские буквы, цифры и символы - . _ @ +.</value>
+  </data>
+  <data name="Identity.LoginAlreadyAssociated" xml:space="preserve">
+    <value>Этот внешний вход уже связан с другой учётной записью.</value>
+  </data>
+  <data name="Identity.PasswordMismatch" xml:space="preserve">
+    <value>Неверный пароль.</value>
+  </data>
+  <data name="Identity.PasswordRequiresDigit" xml:space="preserve">
+    <value>Пароль должен содержать хотя бы одну цифру (0–9).</value>
+  </data>
+  <data name="Identity.PasswordRequiresLower" xml:space="preserve">
+    <value>Пароль должен содержать хотя бы одну строчную букву.</value>
+  </data>
+  <data name="Identity.PasswordRequiresNonAlphanumeric" xml:space="preserve">
+    <value>Пароль должен содержать хотя бы один специальный символ (например, ! @ # $).</value>
+  </data>
+  <data name="Identity.PasswordRequiresUniqueChars" xml:space="preserve">
+    <value>Пароль должен содержать не менее {0} различных символов.</value>
+  </data>
+  <data name="Identity.PasswordRequiresUpper" xml:space="preserve">
+    <value>Пароль должен содержать хотя бы одну заглавную букву.</value>
+  </data>
+  <data name="Identity.PasswordTooShort" xml:space="preserve">
+    <value>Пароль должен содержать не менее {0} символов.</value>
+  </data>
+  <data name="Identity.RecoveryCodeRedemptionFailed" xml:space="preserve">
+    <value>Не удалось использовать код восстановления.</value>
+  </data>
+  <data name="Identity.UserAlreadyHasPassword" xml:space="preserve">
+    <value>У пользователя уже установлен пароль.</value>
+  </data>
+  <data name="Identity.UserAlreadyInRole" xml:space="preserve">
+    <value>Пользователь уже имеет роль «{0}».</value>
+  </data>
+  <data name="Identity.UserLockoutNotEnabled" xml:space="preserve">
+    <value>Блокировка для этого пользователя не включена.</value>
+  </data>
+  <data name="Identity.UserNotInRole" xml:space="preserve">
+    <value>Пользователь не имеет роли «{0}».</value>
+  </data>
+  <data name="Login.AsideText" xml:space="preserve">
+    <value>Войдите, чтобы открыть справочник студентов и свой профиль.</value>
+  </data>
+  <data name="Login.AsideTitle" xml:space="preserve">
+    <value>С возвращением!</value>
+  </data>
+  <data name="Login.NoAccount" xml:space="preserve">
+    <value>Нет учётной записи?</value>
+  </data>
+  <data name="Login.RequiredText" xml:space="preserve">
+    <value>Эта страница доступна только вошедшим пользователям:</value>
+  </data>
+  <data name="Login.RequiredTitle" xml:space="preserve">
+    <value>Войдите, чтобы продолжить</value>
+  </data>
+  <data name="Login.Submit" xml:space="preserve">
+    <value>Войти</value>
+  </data>
+  <data name="Login.Subtitle" xml:space="preserve">
+    <value>Введите электронную почту и пароль.</value>
+  </data>
+  <data name="Login.Title" xml:space="preserve">
+    <value>Вход в систему</value>
+  </data>
+  <data name="Nav.AdminDashboard" xml:space="preserve">
+    <value>Панель администратора</value>
+  </data>
+  <data name="Nav.ChangePassword" xml:space="preserve">
+    <value>Смена пароля</value>
+  </data>
+  <data name="Nav.Dashboard" xml:space="preserve">
+    <value>Панель управления</value>
+  </data>
+  <data name="Nav.Home" xml:space="preserve">
+    <value>Главная</value>
+  </data>
+  <data name="Nav.Login" xml:space="preserve">
+    <value>Войти</value>
+  </data>
+  <data name="Nav.Logout" xml:space="preserve">
+    <value>Выйти</value>
+  </data>
+  <data name="Nav.Profile" xml:space="preserve">
+    <value>Профиль</value>
+  </data>
+  <data name="Nav.Register" xml:space="preserve">
+    <value>Регистрация</value>
+  </data>
+  <data name="Nav.Roles" xml:space="preserve">
+    <value>Роли и права доступа</value>
+  </data>
+  <data name="Nav.Section.Account" xml:space="preserve">
+    <value>Учётная запись</value>
+  </data>
+  <data name="Nav.Section.Administration" xml:space="preserve">
+    <value>Администрирование</value>
+  </data>
+  <data name="Nav.Section.Main" xml:space="preserve">
+    <value>Основное</value>
+  </data>
+  <data name="Nav.Students" xml:space="preserve">
+    <value>Справочник студентов</value>
+  </data>
+  <data name="Nav.StudentsManagement" xml:space="preserve">
+    <value>Управление студентами</value>
+  </data>
+  <data name="Pagination.Label" xml:space="preserve">
+    <value>Навигация по страницам</value>
+  </data>
+  <data name="Pagination.Next" xml:space="preserve">
+    <value>Далее</value>
+  </data>
+  <data name="Pagination.Page" xml:space="preserve">
+    <value>Страница</value>
+  </data>
+  <data name="Pagination.PageOf" xml:space="preserve">
+    <value>Страница {0} из {1}</value>
+  </data>
+  <data name="Pagination.Previous" xml:space="preserve">
+    <value>Назад</value>
+  </data>
+  <data name="Password.Hide" xml:space="preserve">
+    <value>Скрыть пароль</value>
+  </data>
+  <data name="Password.Rule.Digit" xml:space="preserve">
+    <value>Одна цифра (0–9)</value>
+  </data>
+  <data name="Password.Rule.Length" xml:space="preserve">
+    <value>Не менее 8 символов</value>
+  </data>
+  <data name="Password.Rule.Lower" xml:space="preserve">
+    <value>Одна строчная буква (a–z)</value>
+  </data>
+  <data name="Password.Rule.Special" xml:space="preserve">
+    <value>Один спецсимвол (! @ # $ …)</value>
+  </data>
+  <data name="Password.Rule.Upper" xml:space="preserve">
+    <value>Одна заглавная буква (A–Z)</value>
+  </data>
+  <data name="Password.RuleMet" xml:space="preserve">
+    <value>выполнено</value>
+  </data>
+  <data name="Password.RuleNotMet" xml:space="preserve">
+    <value>не выполнено</value>
+  </data>
+  <data name="Password.RulesTitle" xml:space="preserve">
+    <value>Требования к паролю</value>
+  </data>
+  <data name="Password.Show" xml:space="preserve">
+    <value>Показать пароль</value>
+  </data>
+  <data name="Password.Strength.Medium" xml:space="preserve">
+    <value>Средний</value>
+  </data>
+  <data name="Password.Strength.Strong" xml:space="preserve">
+    <value>Надёжный</value>
+  </data>
+  <data name="Password.Strength.Weak" xml:space="preserve">
+    <value>Слабый</value>
+  </data>
+  <data name="Perm.AdminDashboard" xml:space="preserve">
+    <value>Панель администратора</value>
+  </data>
+  <data name="Perm.ChangePassword" xml:space="preserve">
+    <value>Смена пароля</value>
+  </data>
+  <data name="Perm.Dashboard" xml:space="preserve">
+    <value>Панель управления</value>
+  </data>
+  <data name="Perm.DeleteStudent" xml:space="preserve">
+    <value>Удаление студента</value>
+  </data>
+  <data name="Perm.Details" xml:space="preserve">
+    <value>Сведения о студенте</value>
+  </data>
+  <data name="Perm.Directory" xml:space="preserve">
+    <value>Просмотр справочника студентов</value>
+  </data>
+  <data name="Perm.Home" xml:space="preserve">
+    <value>Главная страница</value>
+  </data>
+  <data name="Perm.Login" xml:space="preserve">
+    <value>Вход в систему</value>
+  </data>
+  <data name="Perm.Logout" xml:space="preserve">
+    <value>Выход из системы</value>
+  </data>
+  <data name="Perm.Profile" xml:space="preserve">
+    <value>Собственный профиль</value>
+  </data>
+  <data name="Perm.Register" xml:space="preserve">
+    <value>Регистрация</value>
+  </data>
+  <data name="Perm.Roles" xml:space="preserve">
+    <value>Роли и права доступа</value>
+  </data>
+  <data name="Placeholder.ConfirmPassword" xml:space="preserve">
+    <value>Повторите пароль</value>
+  </data>
+  <data name="Placeholder.CurrentPassword" xml:space="preserve">
+    <value>Ваш текущий пароль</value>
+  </data>
+  <data name="Placeholder.Email" xml:space="preserve">
+    <value>name@example.com</value>
+  </data>
+  <data name="Placeholder.FirstName" xml:space="preserve">
+    <value>Например, Айгерим</value>
+  </data>
+  <data name="Placeholder.LastName" xml:space="preserve">
+    <value>Например, Сейиткали</value>
+  </data>
+  <data name="Placeholder.LoginPassword" xml:space="preserve">
+    <value>Введите пароль</value>
+  </data>
+  <data name="Placeholder.Password" xml:space="preserve">
+    <value>Не менее 8 символов</value>
+  </data>
+  <data name="Profile.CurrentPasswordIncorrect" xml:space="preserve">
+    <value>Текущий пароль указан неверно.</value>
+  </data>
+  <data name="Profile.EditText" xml:space="preserve">
+    <value>Можно изменить только имя и фамилию. Роль и электронная почта не изменяются.</value>
+  </data>
+  <data name="Profile.EditTitle" xml:space="preserve">
+    <value>Редактирование профиля</value>
+  </data>
+  <data name="Profile.EmailLocked" xml:space="preserve">
+    <value>Электронная почта используется как логин и здесь не изменяется.</value>
+  </data>
+  <data name="Profile.Role" xml:space="preserve">
+    <value>Роль</value>
+  </data>
+  <data name="Profile.Subtitle" xml:space="preserve">
+    <value>Просматривайте и изменяйте свои данные.</value>
+  </data>
+  <data name="Profile.Title" xml:space="preserve">
+    <value>Мой профиль</value>
+  </data>
+  <data name="Register.AsideText" xml:space="preserve">
+    <value>Создайте учётную запись — вам автоматически будет назначена роль «Студент».</value>
+  </data>
+  <data name="Register.AsideTitle" xml:space="preserve">
+    <value>Добро пожаловать в учебный портал</value>
+  </data>
+  <data name="Register.HaveAccount" xml:space="preserve">
+    <value>Уже есть учётная запись?</value>
+  </data>
+  <data name="Register.RoleNote" xml:space="preserve">
+    <value>Сервер автоматически назначает новым учётным записям роль «Студент». Выбрать роль в форме нельзя.</value>
+  </data>
+  <data name="Register.Submit" xml:space="preserve">
+    <value>Создать учётную запись</value>
+  </data>
+  <data name="Register.Subtitle" xml:space="preserve">
+    <value>Заполните данные, чтобы создать учётную запись студента.</value>
+  </data>
+  <data name="Register.Title" xml:space="preserve">
+    <value>Регистрация</value>
+  </data>
+  <data name="Role.Admin" xml:space="preserve">
+    <value>Администратор</value>
+  </data>
+  <data name="Role.Guest" xml:space="preserve">
+    <value>Гость</value>
+  </data>
+  <data name="Role.None" xml:space="preserve">
+    <value>Без роли</value>
+  </data>
+  <data name="Role.Student" xml:space="preserve">
+    <value>Студент</value>
+  </data>
+  <data name="Roles.Admin.Text" xml:space="preserve">
+    <value>Управляет системой: видит статистику и удаляет учётные записи студентов. Не может удалить другого администратора или себя.</value>
+  </data>
+  <data name="Roles.Allowed" xml:space="preserve">
+    <value>Разрешено</value>
+  </data>
+  <data name="Roles.AssignmentNote" xml:space="preserve">
+    <value>Свободное назначение ролей через интерфейс намеренно отсутствует: новые учётные записи всегда получают роль «Студент», а первый администратор создаётся из защищённой конфигурации (User Secrets или переменные среды).</value>
+  </data>
+  <data name="Roles.Denied" xml:space="preserve">
+    <value>Запрещено</value>
+  </data>
+  <data name="Roles.Matrix.Resource" xml:space="preserve">
+    <value>Ресурс</value>
+  </data>
+  <data name="Roles.Matrix.Text" xml:space="preserve">
+    <value>К каким ресурсам имеет доступ каждая роль. Все проверки выполняются на сервере.</value>
+  </data>
+  <data name="Roles.Matrix.Title" xml:space="preserve">
+    <value>Матрица прав доступа</value>
+  </data>
+  <data name="Roles.Student.Text" xml:space="preserve">
+    <value>Назначается автоматически при регистрации. Просматривает справочник и управляет своим профилем.</value>
+  </data>
+  <data name="Roles.Subtitle" xml:space="preserve">
+    <value>Роли в системе и их права доступа.</value>
+  </data>
+  <data name="Roles.Title" xml:space="preserve">
+    <value>Роли и права доступа</value>
+  </data>
+  <data name="Settings.Language" xml:space="preserve">
+    <value>Язык</value>
+  </data>
+  <data name="Settings.Theme" xml:space="preserve">
+    <value>Тема</value>
+  </data>
+  <data name="Students.ClearSearch" xml:space="preserve">
+    <value>Сбросить поиск</value>
+  </data>
+  <data name="Students.Col.Actions" xml:space="preserve">
+    <value>Действия</value>
+  </data>
+  <data name="Students.Col.Email" xml:space="preserve">
+    <value>Электронная почта</value>
+  </data>
+  <data name="Students.Col.Joined" xml:space="preserve">
+    <value>Дата регистрации</value>
+  </data>
+  <data name="Students.Col.LastLogin" xml:space="preserve">
+    <value>Последний вход</value>
+  </data>
+  <data name="Students.Col.Role" xml:space="preserve">
+    <value>Роль</value>
+  </data>
+  <data name="Students.Col.Status" xml:space="preserve">
+    <value>Статус</value>
+  </data>
+  <data name="Students.Col.Student" xml:space="preserve">
+    <value>Студент</value>
+  </data>
+  <data name="Students.DangerZone" xml:space="preserve">
+    <value>Опасная зона</value>
+  </data>
+  <data name="Students.DangerZoneText" xml:space="preserve">
+    <value>Удаление учётной записи безвозвратно стирает все её данные.</value>
+  </data>
+  <data name="Students.Delete.Confirm" xml:space="preserve">
+    <value>Учётная запись студента «{0}» будет удалена безвозвратно. Это действие нельзя отменить.</value>
+  </data>
+  <data name="Students.Delete.Failed" xml:space="preserve">
+    <value>Не удалось удалить студента. Повторите попытку позже.</value>
+  </data>
+  <data name="Students.Delete.NotFound" xml:space="preserve">
+    <value>Студент не найден или уже удалён.</value>
+  </data>
+  <data name="Students.Delete.OnlyStudents" xml:space="preserve">
+    <value>Удалять можно только учётные записи с ролью «Студент». Учётные записи администраторов защищены.</value>
+  </data>
+  <data name="Students.Delete.Self" xml:space="preserve">
+    <value>Нельзя удалить собственную учётную запись здесь.</value>
+  </data>
+  <data name="Students.Delete.Success" xml:space="preserve">
+    <value>Студент «{0}» удалён.</value>
+  </data>
+  <data name="Students.DeleteButton" xml:space="preserve">
+    <value>Удалить студента</value>
+  </data>
+  <data name="Students.DeleteFor" xml:space="preserve">
+    <value>Удалить студента {0}</value>
+  </data>
+  <data name="Students.DetailsFor" xml:space="preserve">
+    <value>Подробнее: {0}</value>
+  </data>
+  <data name="Students.Empty.Text" xml:space="preserve">
+    <value>Студенты появятся здесь после регистрации.</value>
+  </data>
+  <data name="Students.Empty.Title" xml:space="preserve">
+    <value>Студентов пока нет</value>
+  </data>
+  <data name="Students.Eyebrow" xml:space="preserve">
+    <value>Справочник</value>
+  </data>
+  <data name="Students.EyebrowAdmin" xml:space="preserve">
+    <value>Администрирование</value>
+  </data>
+  <data name="Students.ForQuery" xml:space="preserve">
+    <value>по запросу «{0}»</value>
+  </data>
+  <data name="Students.NoResults.Text" xml:space="preserve">
+    <value>По запросу «{0}» студенты не найдены. Попробуйте другой запрос.</value>
+  </data>
+  <data name="Students.NoResults.Title" xml:space="preserve">
+    <value>Ничего не найдено</value>
+  </data>
+  <data name="Students.PrivacyNote" xml:space="preserve">
+    <value>В целях конфиденциальности почта и история входов других студентов не отображаются.</value>
+  </data>
+  <data name="Students.SearchButton" xml:space="preserve">
+    <value>Найти</value>
+  </data>
+  <data name="Students.SearchLabel" xml:space="preserve">
+    <value>Поиск студента</value>
+  </data>
+  <data name="Students.SearchPlaceholder" xml:space="preserve">
+    <value>Поиск по имени или фамилии…</value>
+  </data>
+  <data name="Students.SearchPlaceholderAdmin" xml:space="preserve">
+    <value>Поиск по имени, фамилии или почте…</value>
+  </data>
+  <data name="Students.Showing" xml:space="preserve">
+    <value>Показаны {0}–{1} из {2}</value>
+  </data>
+  <data name="Students.Sort.JoinedAsc" xml:space="preserve">
+    <value>Сначала старые</value>
+  </data>
+  <data name="Students.Sort.JoinedDesc" xml:space="preserve">
+    <value>Сначала новые</value>
+  </data>
+  <data name="Students.Sort.NameAsc" xml:space="preserve">
+    <value>Фамилия: А → Я</value>
+  </data>
+  <data name="Students.Sort.NameDesc" xml:space="preserve">
+    <value>Фамилия: Я → А</value>
+  </data>
+  <data name="Students.SortLabel" xml:space="preserve">
+    <value>Сортировка</value>
+  </data>
+  <data name="Students.Status.Active" xml:space="preserve">
+    <value>Активен</value>
+  </data>
+  <data name="Students.Status.Locked" xml:space="preserve">
+    <value>Заблокирован</value>
+  </data>
+  <data name="Students.ThisIsYou" xml:space="preserve">
+    <value>Это вы</value>
+  </data>
+  <data name="Students.Title" xml:space="preserve">
+    <value>Справочник студентов</value>
+  </data>
+  <data name="Students.TitleAdmin" xml:space="preserve">
+    <value>Управление студентами</value>
+  </data>
+  <data name="Theme.Changed" xml:space="preserve">
+    <value>Тема изменена: {0}</value>
+  </data>
+  <data name="Theme.Dark" xml:space="preserve">
+    <value>Тёмная</value>
+  </data>
+  <data name="Theme.Light" xml:space="preserve">
+    <value>Светлая</value>
+  </data>
+  <data name="Theme.System" xml:space="preserve">
+    <value>Системная</value>
+  </data>
+  <data name="Toast.Close" xml:space="preserve">
+    <value>Закрыть</value>
+  </data>
+  <data name="Toast.PasswordChanged" xml:space="preserve">
+    <value>Пароль успешно изменён.</value>
+  </data>
+  <data name="Toast.ProfileUpdated" xml:space="preserve">
+    <value>Профиль сохранён.</value>
+  </data>
+  <data name="Toast.Registered" xml:space="preserve">
+    <value>Добро пожаловать, {0}! Учётная запись создана.</value>
+  </data>
+  <data name="Toast.SignedOut" xml:space="preserve">
+    <value>Вы вышли из системы.</value>
+  </data>
+  <data name="Validation.Email" xml:space="preserve">
+    <value>Введите корректный адрес электронной почты.</value>
+  </data>
+  <data name="Validation.PasswordsDoNotMatch" xml:space="preserve">
+    <value>Пароли не совпадают.</value>
+  </data>
+  <data name="Validation.Required" xml:space="preserve">
+    <value>Поле «{0}» обязательно для заполнения.</value>
+  </data>
+  <data name="Validation.StringLengthMax" xml:space="preserve">
+    <value>Поле «{0}» не должно превышать {1} символов.</value>
+  </data>
+  <data name="Validation.StringLengthRange" xml:space="preserve">
+    <value>Поле «{0}» должно содержать от {2} до {1} символов.</value>
+  </data>
+</root>

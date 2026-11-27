@@ -1,0 +1,1012 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated translation file for culture en-US. Keys are shared by all three cultures. -->
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="A11y.Breadcrumbs" xml:space="preserve">
+    <value>Breadcrumbs</value>
+  </data>
+  <data name="A11y.ChangeLanguage" xml:space="preserve">
+    <value>Change language</value>
+  </data>
+  <data name="A11y.ChangeTheme" xml:space="preserve">
+    <value>Change theme</value>
+  </data>
+  <data name="A11y.CloseSidebar" xml:space="preserve">
+    <value>Close menu</value>
+  </data>
+  <data name="A11y.CollapseSidebar" xml:space="preserve">
+    <value>Collapse sidebar</value>
+  </data>
+  <data name="A11y.ExpandSidebar" xml:space="preserve">
+    <value>Expand sidebar</value>
+  </data>
+  <data name="A11y.OpenSidebar" xml:space="preserve">
+    <value>Open menu</value>
+  </data>
+  <data name="A11y.SidebarNavigation" xml:space="preserve">
+    <value>Main navigation</value>
+  </data>
+  <data name="A11y.SkipToContent" xml:space="preserve">
+    <value>Skip to content</value>
+  </data>
+  <data name="A11y.UserMenu" xml:space="preserve">
+    <value>User menu</value>
+  </data>
+  <data name="AccessDenied.Requested" xml:space="preserve">
+    <value>Requested address</value>
+  </data>
+  <data name="AccessDenied.Required" xml:space="preserve">
+    <value>Required role</value>
+  </data>
+  <data name="AccessDenied.Text" xml:space="preserve">
+    <value>Your current role ({0}) does not have permission to access this resource. The request was checked on the server and rejected.</value>
+  </data>
+  <data name="AccessDenied.Title" xml:space="preserve">
+    <value>Access denied</value>
+  </data>
+  <data name="AccessDenied.YourRole" xml:space="preserve">
+    <value>Your role</value>
+  </data>
+  <data name="Account.Login.Invalid" xml:space="preserve">
+    <value>Invalid email or password.</value>
+  </data>
+  <data name="Account.Login.LockedOut" xml:space="preserve">
+    <value>Too many failed attempts: the account is temporarily locked. Try again in 15 minutes.</value>
+  </data>
+  <data name="Account.Register.EmailTaken" xml:space="preserve">
+    <value>This email address is already registered.</value>
+  </data>
+  <data name="Account.Register.Failed" xml:space="preserve">
+    <value>Registration could not be completed. Please try again later.</value>
+  </data>
+  <data name="Admin.Chart.Description" xml:space="preserve">
+    <value>Bar chart of student registrations over the last 14 days, total: {0}.</value>
+  </data>
+  <data name="Admin.Chart.EmptyText" xml:space="preserve">
+    <value>No students have registered in the last 14 days.</value>
+  </data>
+  <data name="Admin.Chart.EmptyTitle" xml:space="preserve">
+    <value>Not enough data for the chart</value>
+  </data>
+  <data name="Admin.Chart.Registrations" xml:space="preserve">
+    <value>Registrations</value>
+  </data>
+  <data name="Admin.Chart.Subtitle" xml:space="preserve">
+    <value>{0} – {1}, per day</value>
+  </data>
+  <data name="Admin.Chart.Title" xml:space="preserve">
+    <value>Student registrations</value>
+  </data>
+  <data name="Admin.Eyebrow" xml:space="preserve">
+    <value>Administration</value>
+  </data>
+  <data name="Admin.Greeting" xml:space="preserve">
+    <value>Hello, {0}!</value>
+  </data>
+  <data name="Admin.RecentStudents" xml:space="preserve">
+    <value>Recently registered students</value>
+  </data>
+  <data name="Admin.RecentStudentsText" xml:space="preserve">
+    <value>The five most recent student accounts</value>
+  </data>
+  <data name="Admin.Shortcut.Roles" xml:space="preserve">
+    <value>Permission matrix</value>
+  </data>
+  <data name="Admin.Shortcut.Students" xml:space="preserve">
+    <value>Search, view and delete</value>
+  </data>
+  <data name="Admin.Stat.Admins" xml:space="preserve">
+    <value>Administrators</value>
+  </data>
+  <data name="Admin.Stat.AdminsHint" xml:space="preserve">
+    <value>Accounts with the Admin role</value>
+  </data>
+  <data name="Admin.Stat.Locked" xml:space="preserve">
+    <value>Locked accounts</value>
+  </data>
+  <data name="Admin.Stat.LockedHint" xml:space="preserve">
+    <value>After failed sign-in attempts</value>
+  </data>
+  <data name="Admin.Stat.Recent" xml:space="preserve">
+    <value>New registrations</value>
+  </data>
+  <data name="Admin.Stat.Students" xml:space="preserve">
+    <value>Students</value>
+  </data>
+  <data name="Admin.Stat.StudentsHint" xml:space="preserve">
+    <value>Accounts with the Student role</value>
+  </data>
+  <data name="Admin.Stat.TotalUsers" xml:space="preserve">
+    <value>Total users</value>
+  </data>
+  <data name="Admin.Stat.TotalUsersHint" xml:space="preserve">
+    <value>Across all roles</value>
+  </data>
+  <data name="Admin.StatsLabel" xml:space="preserve">
+    <value>Key figures</value>
+  </data>
+  <data name="Admin.Subtitle" xml:space="preserve">
+    <value>Live statistics about users and roles.</value>
+  </data>
+  <data name="Admin.Title" xml:space="preserve">
+    <value>Admin dashboard</value>
+  </data>
+  <data name="App.Description" xml:space="preserve">
+    <value>Student access management system built with ASP.NET Core Identity</value>
+  </data>
+  <data name="App.Tagline" xml:space="preserve">
+    <value>Role-based access portal</value>
+  </data>
+  <data name="Auth.Aside.Item1" xml:space="preserve">
+    <value>Passwords are securely hashed</value>
+  </data>
+  <data name="Auth.Aside.Item2" xml:space="preserve">
+    <value>Roles are assigned only on the server</value>
+  </data>
+  <data name="Auth.Aside.Item3" xml:space="preserve">
+    <value>Every form is protected against CSRF</value>
+  </data>
+  <data name="Binding.AttemptedValueIsInvalid" xml:space="preserve">
+    <value>The value '{0}' is not valid for {1}.</value>
+  </data>
+  <data name="Binding.MissingKeyOrValue" xml:space="preserve">
+    <value>A value is required.</value>
+  </data>
+  <data name="Binding.MissingValue" xml:space="preserve">
+    <value>A value for '{0}' was not provided.</value>
+  </data>
+  <data name="Binding.NonPropertyUnknownValueIsInvalid" xml:space="preserve">
+    <value>The supplied value is invalid.</value>
+  </data>
+  <data name="Binding.NonPropertyValueMustBeANumber" xml:space="preserve">
+    <value>The field must be a number.</value>
+  </data>
+  <data name="Binding.UnknownValueIsInvalid" xml:space="preserve">
+    <value>The supplied value is invalid for {0}.</value>
+  </data>
+  <data name="Binding.ValueIsInvalid" xml:space="preserve">
+    <value>The value '{0}' is invalid.</value>
+  </data>
+  <data name="Binding.ValueMustBeANumber" xml:space="preserve">
+    <value>The field {0} must be a number.</value>
+  </data>
+  <data name="Binding.ValueMustNotBeNull" xml:space="preserve">
+    <value>The value for {0} cannot be empty.</value>
+  </data>
+  <data name="ChangePassword.FormTitle" xml:space="preserve">
+    <value>Set a new password</value>
+  </data>
+  <data name="ChangePassword.Submit" xml:space="preserve">
+    <value>Update password</value>
+  </data>
+  <data name="ChangePassword.Subtitle" xml:space="preserve">
+    <value>For security, confirm your current password.</value>
+  </data>
+  <data name="ChangePassword.Title" xml:space="preserve">
+    <value>Change password</value>
+  </data>
+  <data name="Common.Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Common.Date" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="Common.Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Common.Details" xml:space="preserve">
+    <value>Details</value>
+  </data>
+  <data name="Common.GoHome" xml:space="preserve">
+    <value>Go home</value>
+  </data>
+  <data name="Common.GoToDashboard" xml:space="preserve">
+    <value>Go to dashboard</value>
+  </data>
+  <data name="Common.Never" xml:space="preserve">
+    <value>Never</value>
+  </data>
+  <data name="Common.SaveChanges" xml:space="preserve">
+    <value>Save changes</value>
+  </data>
+  <data name="Common.ViewAll" xml:space="preserve">
+    <value>View all</value>
+  </data>
+  <data name="Confirm.Action" xml:space="preserve">
+    <value>Yes, delete</value>
+  </data>
+  <data name="Confirm.Title" xml:space="preserve">
+    <value>Delete student?</value>
+  </data>
+  <data name="Count.LastDays.Few" xml:space="preserve">
+    <value>Last {0} days</value>
+  </data>
+  <data name="Count.LastDays.Many" xml:space="preserve">
+    <value>Last {0} days</value>
+  </data>
+  <data name="Count.LastDays.One" xml:space="preserve">
+    <value>Last {0} day</value>
+  </data>
+  <data name="Count.Registrations.Few" xml:space="preserve">
+    <value>{0} registrations</value>
+  </data>
+  <data name="Count.Registrations.Many" xml:space="preserve">
+    <value>{0} registrations</value>
+  </data>
+  <data name="Count.Registrations.One" xml:space="preserve">
+    <value>{0} registration</value>
+  </data>
+  <data name="Count.StudentsRegistered.Few" xml:space="preserve">
+    <value>{0} students registered</value>
+  </data>
+  <data name="Count.StudentsRegistered.Many" xml:space="preserve">
+    <value>{0} students registered</value>
+  </data>
+  <data name="Count.StudentsRegistered.One" xml:space="preserve">
+    <value>{0} student registered</value>
+  </data>
+  <data name="Count.Users.Few" xml:space="preserve">
+    <value>users</value>
+  </data>
+  <data name="Count.Users.Many" xml:space="preserve">
+    <value>users</value>
+  </data>
+  <data name="Count.Users.One" xml:space="preserve">
+    <value>user</value>
+  </data>
+  <data name="Dashboard.Eyebrow" xml:space="preserve">
+    <value>Student workspace</value>
+  </data>
+  <data name="Dashboard.Greeting" xml:space="preserve">
+    <value>Hello, {0}!</value>
+  </data>
+  <data name="Dashboard.LastLogin" xml:space="preserve">
+    <value>Last sign-in</value>
+  </data>
+  <data name="Dashboard.OpenDirectory" xml:space="preserve">
+    <value>Open directory</value>
+  </data>
+  <data name="Dashboard.OpenProfile" xml:space="preserve">
+    <value>Open profile</value>
+  </data>
+  <data name="Dashboard.Permissions" xml:space="preserve">
+    <value>Your permissions</value>
+  </data>
+  <data name="Dashboard.PermissionsText" xml:space="preserve">
+    <value>What the Student role allows:</value>
+  </data>
+  <data name="Dashboard.Registered" xml:space="preserve">
+    <value>Registered</value>
+  </data>
+  <data name="Dashboard.Shortcut.Directory" xml:space="preserve">
+    <value>Browse registered students</value>
+  </data>
+  <data name="Dashboard.Shortcut.Password" xml:space="preserve">
+    <value>Update your password securely</value>
+  </data>
+  <data name="Dashboard.Shortcut.Profile" xml:space="preserve">
+    <value>Edit your name</value>
+  </data>
+  <data name="Dashboard.Shortcuts" xml:space="preserve">
+    <value>Shortcuts</value>
+  </data>
+  <data name="Dashboard.StudentCount" xml:space="preserve">
+    <value>Registered students</value>
+  </data>
+  <data name="Dashboard.Subtitle" xml:space="preserve">
+    <value>This is your personal student workspace.</value>
+  </data>
+  <data name="Dashboard.Title" xml:space="preserve">
+    <value>Dashboard</value>
+  </data>
+  <data name="Error.400.Text" xml:space="preserve">
+    <value>The request could not be processed. The form's security token may have expired — refresh the page and try again.</value>
+  </data>
+  <data name="Error.400.Title" xml:space="preserve">
+    <value>Bad request</value>
+  </data>
+  <data name="Error.403.Text" xml:space="preserve">
+    <value>You do not have permission to access this resource.</value>
+  </data>
+  <data name="Error.403.Title" xml:space="preserve">
+    <value>Access denied</value>
+  </data>
+  <data name="Error.404.Text" xml:space="preserve">
+    <value>The page you requested does not exist or has been moved. Check the address.</value>
+  </data>
+  <data name="Error.404.Title" xml:space="preserve">
+    <value>Page not found</value>
+  </data>
+  <data name="Error.405.Text" xml:space="preserve">
+    <value>This action cannot be performed with this request method. For example, signing out only works through the form button.</value>
+  </data>
+  <data name="Error.405.Title" xml:space="preserve">
+    <value>Method not allowed</value>
+  </data>
+  <data name="Error.500.Text" xml:space="preserve">
+    <value>An unexpected error occurred and has been logged. Please try again later.</value>
+  </data>
+  <data name="Error.500.Title" xml:space="preserve">
+    <value>Server error</value>
+  </data>
+  <data name="Error.Generic.Text" xml:space="preserve">
+    <value>An error occurred while processing your request.</value>
+  </data>
+  <data name="Error.Generic.Title" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="Error.RequestId" xml:space="preserve">
+    <value>Request ID</value>
+  </data>
+  <data name="Field.ConfirmNewPassword" xml:space="preserve">
+    <value>Confirm new password</value>
+  </data>
+  <data name="Field.ConfirmPassword" xml:space="preserve">
+    <value>Confirm password</value>
+  </data>
+  <data name="Field.CurrentPassword" xml:space="preserve">
+    <value>Current password</value>
+  </data>
+  <data name="Field.Email" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="Field.FirstName" xml:space="preserve">
+    <value>First name</value>
+  </data>
+  <data name="Field.LastName" xml:space="preserve">
+    <value>Last name</value>
+  </data>
+  <data name="Field.NewPassword" xml:space="preserve">
+    <value>New password</value>
+  </data>
+  <data name="Field.Password" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="Field.RememberMe" xml:space="preserve">
+    <value>Remember me</value>
+  </data>
+  <data name="Footer.Course" xml:space="preserve">
+    <value>Week 5 assignment</value>
+  </data>
+  <data name="Home.Author.Eyebrow" xml:space="preserve">
+    <value>Author</value>
+  </data>
+  <data name="Home.Author.Text" xml:space="preserve">
+    <value>Aida developed this project as the Week 5 assignment on “Registration, sign-in and role-based permissions with ASP.NET Core Identity”.</value>
+  </data>
+  <data name="Home.CtaDashboard" xml:space="preserve">
+    <value>Go to dashboard</value>
+  </data>
+  <data name="Home.CtaLogin" xml:space="preserve">
+    <value>Sign in</value>
+  </data>
+  <data name="Home.CtaRegister" xml:space="preserve">
+    <value>Create an account</value>
+  </data>
+  <data name="Home.Eyebrow" xml:space="preserve">
+    <value>Week 5 · ASP.NET Core Identity</value>
+  </data>
+  <data name="Home.Feature.Auth.Item1" xml:space="preserve">
+    <value>Strong password policy</value>
+  </data>
+  <data name="Home.Feature.Auth.Item2" xml:space="preserve">
+    <value>Lockout after 5 failed attempts</value>
+  </data>
+  <data name="Home.Feature.Auth.Item3" xml:space="preserve">
+    <value>POST-only sign-out with CSRF protection</value>
+  </data>
+  <data name="Home.Feature.Auth.Text" xml:space="preserve">
+    <value>Registration, sign-in and sign-out are handled by UserManager and SignInManager.</value>
+  </data>
+  <data name="Home.Feature.Auth.Title" xml:space="preserve">
+    <value>Secure authentication</value>
+  </data>
+  <data name="Home.Feature.Rbac.Item1" xml:space="preserve">
+    <value>Students can view the directory</value>
+  </data>
+  <data name="Home.Feature.Rbac.Item2" xml:space="preserve">
+    <value>Only an administrator can delete students</value>
+  </data>
+  <data name="Home.Feature.Rbac.Item3" xml:space="preserve">
+    <value>Direct POST requests are checked too</value>
+  </data>
+  <data name="Home.Feature.Rbac.Text" xml:space="preserve">
+    <value>The Admin and Student roles are created at start-up with RoleManager.</value>
+  </data>
+  <data name="Home.Feature.Rbac.Title" xml:space="preserve">
+    <value>Role-based authorization</value>
+  </data>
+  <data name="Home.Feature.Students.Item1" xml:space="preserve">
+    <value>Only necessary data is shown</value>
+  </data>
+  <data name="Home.Feature.Students.Item2" xml:space="preserve">
+    <value>Search by first and last name</value>
+  </data>
+  <data name="Home.Feature.Students.Item3" xml:space="preserve">
+    <value>Confirmation before deletion</value>
+  </data>
+  <data name="Home.Feature.Students.Text" xml:space="preserve">
+    <value>The student directory supports search, sorting and pagination.</value>
+  </data>
+  <data name="Home.Feature.Students.Title" xml:space="preserve">
+    <value>Student management</value>
+  </data>
+  <data name="Home.Headline" xml:space="preserve">
+    <value>Secure, role-based access for students</value>
+  </data>
+  <data name="Home.Lead" xml:space="preserve">
+    <value>StudentAccessManagement is a course project that implements registration, sign-in and role-based permissions with ASP.NET Core Identity. Students can browse the directory, while only an administrator can remove student accounts.</value>
+  </data>
+  <data name="Home.Overview.Eyebrow" xml:space="preserve">
+    <value>About the project</value>
+  </data>
+  <data name="Home.Overview.Text" xml:space="preserve">
+    <value>First a user proves who they are (authentication); then the system decides what their role allows (authorization). New accounts always receive the Student role on the server.</value>
+  </data>
+  <data name="Home.Overview.Title" xml:space="preserve">
+    <value>Authentication and authorization in one system</value>
+  </data>
+  <data name="Home.Pass.Caption" xml:space="preserve">
+    <value>Digital access pass</value>
+  </data>
+  <data name="Home.Pass.Footer" xml:space="preserve">
+    <value>Permissions verified on the server</value>
+  </data>
+  <data name="Home.Point.Hashing" xml:space="preserve">
+    <value>Passwords are hashed by Identity — never stored as plain text</value>
+  </data>
+  <data name="Home.Point.Languages" xml:space="preserve">
+    <value>Kazakh, Russian and English, with light and dark themes</value>
+  </data>
+  <data name="Home.Point.Roles" xml:space="preserve">
+    <value>Permissions are enforced on the server with [Authorize] attributes</value>
+  </data>
+  <data name="Home.Stack.Eyebrow" xml:space="preserve">
+    <value>Technology</value>
+  </data>
+  <data name="Home.Stack.Localization" xml:space="preserve">
+    <value>Localization: kk · ru · en</value>
+  </data>
+  <data name="Home.Stack.Text" xml:space="preserve">
+    <value>The project is built entirely on the .NET ecosystem, without a separate SPA framework.</value>
+  </data>
+  <data name="Home.Stack.Title" xml:space="preserve">
+    <value>Project stack</value>
+  </data>
+  <data name="Home.Title" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <data name="Identity.ConcurrencyFailure" xml:space="preserve">
+    <value>The data was changed by another request. Refresh the page and try again.</value>
+  </data>
+  <data name="Identity.DefaultError" xml:space="preserve">
+    <value>An unknown error occurred.</value>
+  </data>
+  <data name="Identity.DuplicateEmail" xml:space="preserve">
+    <value>Email '{0}' is already registered.</value>
+  </data>
+  <data name="Identity.DuplicateRoleName" xml:space="preserve">
+    <value>Role name '{0}' is already taken.</value>
+  </data>
+  <data name="Identity.DuplicateUserName" xml:space="preserve">
+    <value>User name '{0}' is already taken.</value>
+  </data>
+  <data name="Identity.InvalidEmail" xml:space="preserve">
+    <value>Email '{0}' is invalid.</value>
+  </data>
+  <data name="Identity.InvalidRoleName" xml:space="preserve">
+    <value>Role name '{0}' is invalid.</value>
+  </data>
+  <data name="Identity.InvalidToken" xml:space="preserve">
+    <value>Invalid token.</value>
+  </data>
+  <data name="Identity.InvalidUserName" xml:space="preserve">
+    <value>User name '{0}' is invalid: only Latin letters, digits and - . _ @ + are allowed.</value>
+  </data>
+  <data name="Identity.LoginAlreadyAssociated" xml:space="preserve">
+    <value>A user with this login already exists.</value>
+  </data>
+  <data name="Identity.PasswordMismatch" xml:space="preserve">
+    <value>Incorrect password.</value>
+  </data>
+  <data name="Identity.PasswordRequiresDigit" xml:space="preserve">
+    <value>Passwords must have at least one digit (0–9).</value>
+  </data>
+  <data name="Identity.PasswordRequiresLower" xml:space="preserve">
+    <value>Passwords must have at least one lowercase letter.</value>
+  </data>
+  <data name="Identity.PasswordRequiresNonAlphanumeric" xml:space="preserve">
+    <value>Passwords must have at least one special character (for example ! @ # $).</value>
+  </data>
+  <data name="Identity.PasswordRequiresUniqueChars" xml:space="preserve">
+    <value>Passwords must use at least {0} different characters.</value>
+  </data>
+  <data name="Identity.PasswordRequiresUpper" xml:space="preserve">
+    <value>Passwords must have at least one uppercase letter.</value>
+  </data>
+  <data name="Identity.PasswordTooShort" xml:space="preserve">
+    <value>Passwords must be at least {0} characters.</value>
+  </data>
+  <data name="Identity.RecoveryCodeRedemptionFailed" xml:space="preserve">
+    <value>Recovery code redemption failed.</value>
+  </data>
+  <data name="Identity.UserAlreadyHasPassword" xml:space="preserve">
+    <value>User already has a password set.</value>
+  </data>
+  <data name="Identity.UserAlreadyInRole" xml:space="preserve">
+    <value>User already in role '{0}'.</value>
+  </data>
+  <data name="Identity.UserLockoutNotEnabled" xml:space="preserve">
+    <value>Lockout is not enabled for this user.</value>
+  </data>
+  <data name="Identity.UserNotInRole" xml:space="preserve">
+    <value>User is not in role '{0}'.</value>
+  </data>
+  <data name="Login.AsideText" xml:space="preserve">
+    <value>Sign in to open the student directory and your profile.</value>
+  </data>
+  <data name="Login.AsideTitle" xml:space="preserve">
+    <value>Welcome back!</value>
+  </data>
+  <data name="Login.NoAccount" xml:space="preserve">
+    <value>Don't have an account?</value>
+  </data>
+  <data name="Login.RequiredText" xml:space="preserve">
+    <value>This page is only available to signed-in users:</value>
+  </data>
+  <data name="Login.RequiredTitle" xml:space="preserve">
+    <value>Sign in to continue</value>
+  </data>
+  <data name="Login.Submit" xml:space="preserve">
+    <value>Sign in</value>
+  </data>
+  <data name="Login.Subtitle" xml:space="preserve">
+    <value>Enter your email and password.</value>
+  </data>
+  <data name="Login.Title" xml:space="preserve">
+    <value>Sign in</value>
+  </data>
+  <data name="Nav.AdminDashboard" xml:space="preserve">
+    <value>Admin dashboard</value>
+  </data>
+  <data name="Nav.ChangePassword" xml:space="preserve">
+    <value>Change password</value>
+  </data>
+  <data name="Nav.Dashboard" xml:space="preserve">
+    <value>Dashboard</value>
+  </data>
+  <data name="Nav.Home" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <data name="Nav.Login" xml:space="preserve">
+    <value>Sign in</value>
+  </data>
+  <data name="Nav.Logout" xml:space="preserve">
+    <value>Sign out</value>
+  </data>
+  <data name="Nav.Profile" xml:space="preserve">
+    <value>Profile</value>
+  </data>
+  <data name="Nav.Register" xml:space="preserve">
+    <value>Register</value>
+  </data>
+  <data name="Nav.Roles" xml:space="preserve">
+    <value>Roles and permissions</value>
+  </data>
+  <data name="Nav.Section.Account" xml:space="preserve">
+    <value>Account</value>
+  </data>
+  <data name="Nav.Section.Administration" xml:space="preserve">
+    <value>Administration</value>
+  </data>
+  <data name="Nav.Section.Main" xml:space="preserve">
+    <value>Main</value>
+  </data>
+  <data name="Nav.Students" xml:space="preserve">
+    <value>Student directory</value>
+  </data>
+  <data name="Nav.StudentsManagement" xml:space="preserve">
+    <value>Student management</value>
+  </data>
+  <data name="Pagination.Label" xml:space="preserve">
+    <value>Pagination</value>
+  </data>
+  <data name="Pagination.Next" xml:space="preserve">
+    <value>Next</value>
+  </data>
+  <data name="Pagination.Page" xml:space="preserve">
+    <value>Page</value>
+  </data>
+  <data name="Pagination.PageOf" xml:space="preserve">
+    <value>Page {0} of {1}</value>
+  </data>
+  <data name="Pagination.Previous" xml:space="preserve">
+    <value>Previous</value>
+  </data>
+  <data name="Password.Hide" xml:space="preserve">
+    <value>Hide password</value>
+  </data>
+  <data name="Password.Rule.Digit" xml:space="preserve">
+    <value>One digit (0–9)</value>
+  </data>
+  <data name="Password.Rule.Length" xml:space="preserve">
+    <value>At least 8 characters</value>
+  </data>
+  <data name="Password.Rule.Lower" xml:space="preserve">
+    <value>One lowercase letter (a–z)</value>
+  </data>
+  <data name="Password.Rule.Special" xml:space="preserve">
+    <value>One special character (! @ # $ …)</value>
+  </data>
+  <data name="Password.Rule.Upper" xml:space="preserve">
+    <value>One uppercase letter (A–Z)</value>
+  </data>
+  <data name="Password.RuleMet" xml:space="preserve">
+    <value>met</value>
+  </data>
+  <data name="Password.RuleNotMet" xml:space="preserve">
+    <value>not met</value>
+  </data>
+  <data name="Password.RulesTitle" xml:space="preserve">
+    <value>Password requirements</value>
+  </data>
+  <data name="Password.Show" xml:space="preserve">
+    <value>Show password</value>
+  </data>
+  <data name="Password.Strength.Medium" xml:space="preserve">
+    <value>Medium</value>
+  </data>
+  <data name="Password.Strength.Strong" xml:space="preserve">
+    <value>Strong</value>
+  </data>
+  <data name="Password.Strength.Weak" xml:space="preserve">
+    <value>Weak</value>
+  </data>
+  <data name="Perm.AdminDashboard" xml:space="preserve">
+    <value>Admin dashboard</value>
+  </data>
+  <data name="Perm.ChangePassword" xml:space="preserve">
+    <value>Change password</value>
+  </data>
+  <data name="Perm.Dashboard" xml:space="preserve">
+    <value>Dashboard</value>
+  </data>
+  <data name="Perm.DeleteStudent" xml:space="preserve">
+    <value>Delete students</value>
+  </data>
+  <data name="Perm.Details" xml:space="preserve">
+    <value>Student details</value>
+  </data>
+  <data name="Perm.Directory" xml:space="preserve">
+    <value>View student directory</value>
+  </data>
+  <data name="Perm.Home" xml:space="preserve">
+    <value>Home page</value>
+  </data>
+  <data name="Perm.Login" xml:space="preserve">
+    <value>Sign in</value>
+  </data>
+  <data name="Perm.Logout" xml:space="preserve">
+    <value>Sign out</value>
+  </data>
+  <data name="Perm.Profile" xml:space="preserve">
+    <value>Own profile</value>
+  </data>
+  <data name="Perm.Register" xml:space="preserve">
+    <value>Registration</value>
+  </data>
+  <data name="Perm.Roles" xml:space="preserve">
+    <value>Roles and permissions</value>
+  </data>
+  <data name="Placeholder.ConfirmPassword" xml:space="preserve">
+    <value>Repeat the password</value>
+  </data>
+  <data name="Placeholder.CurrentPassword" xml:space="preserve">
+    <value>Your current password</value>
+  </data>
+  <data name="Placeholder.Email" xml:space="preserve">
+    <value>name@example.com</value>
+  </data>
+  <data name="Placeholder.FirstName" xml:space="preserve">
+    <value>e.g. Aigerim</value>
+  </data>
+  <data name="Placeholder.LastName" xml:space="preserve">
+    <value>e.g. Seitkali</value>
+  </data>
+  <data name="Placeholder.LoginPassword" xml:space="preserve">
+    <value>Enter your password</value>
+  </data>
+  <data name="Placeholder.Password" xml:space="preserve">
+    <value>At least 8 characters</value>
+  </data>
+  <data name="Profile.CurrentPasswordIncorrect" xml:space="preserve">
+    <value>The current password is incorrect.</value>
+  </data>
+  <data name="Profile.EditText" xml:space="preserve">
+    <value>Only your first and last name can be changed. Your role and email cannot.</value>
+  </data>
+  <data name="Profile.EditTitle" xml:space="preserve">
+    <value>Edit profile</value>
+  </data>
+  <data name="Profile.EmailLocked" xml:space="preserve">
+    <value>Your email is used as your sign-in name and cannot be changed here.</value>
+  </data>
+  <data name="Profile.Role" xml:space="preserve">
+    <value>Role</value>
+  </data>
+  <data name="Profile.Subtitle" xml:space="preserve">
+    <value>View and edit your personal details.</value>
+  </data>
+  <data name="Profile.Title" xml:space="preserve">
+    <value>My profile</value>
+  </data>
+  <data name="Register.AsideText" xml:space="preserve">
+    <value>Create an account — you will automatically receive the Student role.</value>
+  </data>
+  <data name="Register.AsideTitle" xml:space="preserve">
+    <value>Welcome to the study portal</value>
+  </data>
+  <data name="Register.HaveAccount" xml:space="preserve">
+    <value>Already have an account?</value>
+  </data>
+  <data name="Register.RoleNote" xml:space="preserve">
+    <value>The server automatically gives new accounts the Student role. A role cannot be chosen in the form.</value>
+  </data>
+  <data name="Register.Submit" xml:space="preserve">
+    <value>Create account</value>
+  </data>
+  <data name="Register.Subtitle" xml:space="preserve">
+    <value>Fill in your details to create a student account.</value>
+  </data>
+  <data name="Register.Title" xml:space="preserve">
+    <value>Create account</value>
+  </data>
+  <data name="Role.Admin" xml:space="preserve">
+    <value>Administrator</value>
+  </data>
+  <data name="Role.Guest" xml:space="preserve">
+    <value>Guest</value>
+  </data>
+  <data name="Role.None" xml:space="preserve">
+    <value>No role</value>
+  </data>
+  <data name="Role.Student" xml:space="preserve">
+    <value>Student</value>
+  </data>
+  <data name="Roles.Admin.Text" xml:space="preserve">
+    <value>Manages the system: sees statistics and deletes student accounts. Cannot delete another administrator or themselves.</value>
+  </data>
+  <data name="Roles.Allowed" xml:space="preserve">
+    <value>Allowed</value>
+  </data>
+  <data name="Roles.AssignmentNote" xml:space="preserve">
+    <value>There is intentionally no unrestricted role assignment in the UI: new accounts always get the Student role, and the first administrator is created from secure configuration (User Secrets or environment variables).</value>
+  </data>
+  <data name="Roles.Denied" xml:space="preserve">
+    <value>Denied</value>
+  </data>
+  <data name="Roles.Matrix.Resource" xml:space="preserve">
+    <value>Resource</value>
+  </data>
+  <data name="Roles.Matrix.Text" xml:space="preserve">
+    <value>Which resources each role can access. Every check runs on the server.</value>
+  </data>
+  <data name="Roles.Matrix.Title" xml:space="preserve">
+    <value>Permission matrix</value>
+  </data>
+  <data name="Roles.Student.Text" xml:space="preserve">
+    <value>Assigned automatically at registration. Browses the directory and manages their own profile.</value>
+  </data>
+  <data name="Roles.Subtitle" xml:space="preserve">
+    <value>The roles in the system and what each one may do.</value>
+  </data>
+  <data name="Roles.Title" xml:space="preserve">
+    <value>Roles and permissions</value>
+  </data>
+  <data name="Settings.Language" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="Settings.Theme" xml:space="preserve">
+    <value>Theme</value>
+  </data>
+  <data name="Students.ClearSearch" xml:space="preserve">
+    <value>Clear search</value>
+  </data>
+  <data name="Students.Col.Actions" xml:space="preserve">
+    <value>Actions</value>
+  </data>
+  <data name="Students.Col.Email" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="Students.Col.Joined" xml:space="preserve">
+    <value>Joined</value>
+  </data>
+  <data name="Students.Col.LastLogin" xml:space="preserve">
+    <value>Last sign-in</value>
+  </data>
+  <data name="Students.Col.Role" xml:space="preserve">
+    <value>Role</value>
+  </data>
+  <data name="Students.Col.Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Students.Col.Student" xml:space="preserve">
+    <value>Student</value>
+  </data>
+  <data name="Students.DangerZone" xml:space="preserve">
+    <value>Danger zone</value>
+  </data>
+  <data name="Students.DangerZoneText" xml:space="preserve">
+    <value>Deleting the account permanently removes all of its data.</value>
+  </data>
+  <data name="Students.Delete.Confirm" xml:space="preserve">
+    <value>The student account “{0}” will be permanently deleted. This action cannot be undone.</value>
+  </data>
+  <data name="Students.Delete.Failed" xml:space="preserve">
+    <value>The student could not be deleted. Please try again later.</value>
+  </data>
+  <data name="Students.Delete.NotFound" xml:space="preserve">
+    <value>The student was not found or has already been deleted.</value>
+  </data>
+  <data name="Students.Delete.OnlyStudents" xml:space="preserve">
+    <value>Only accounts with the Student role can be deleted. Administrator accounts are protected.</value>
+  </data>
+  <data name="Students.Delete.Self" xml:space="preserve">
+    <value>You cannot delete your own account here.</value>
+  </data>
+  <data name="Students.Delete.Success" xml:space="preserve">
+    <value>Student “{0}” was deleted.</value>
+  </data>
+  <data name="Students.DeleteButton" xml:space="preserve">
+    <value>Delete student</value>
+  </data>
+  <data name="Students.DeleteFor" xml:space="preserve">
+    <value>Delete {0}</value>
+  </data>
+  <data name="Students.DetailsFor" xml:space="preserve">
+    <value>Details for {0}</value>
+  </data>
+  <data name="Students.Empty.Text" xml:space="preserve">
+    <value>Students will appear here after they register.</value>
+  </data>
+  <data name="Students.Empty.Title" xml:space="preserve">
+    <value>No students yet</value>
+  </data>
+  <data name="Students.Eyebrow" xml:space="preserve">
+    <value>Directory</value>
+  </data>
+  <data name="Students.EyebrowAdmin" xml:space="preserve">
+    <value>Administration</value>
+  </data>
+  <data name="Students.ForQuery" xml:space="preserve">
+    <value>for “{0}”</value>
+  </data>
+  <data name="Students.NoResults.Text" xml:space="preserve">
+    <value>No students match “{0}”. Try a different search.</value>
+  </data>
+  <data name="Students.NoResults.Title" xml:space="preserve">
+    <value>No matching students</value>
+  </data>
+  <data name="Students.PrivacyNote" xml:space="preserve">
+    <value>For privacy, other students' email addresses and sign-in history are not shown.</value>
+  </data>
+  <data name="Students.SearchButton" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="Students.SearchLabel" xml:space="preserve">
+    <value>Search students</value>
+  </data>
+  <data name="Students.SearchPlaceholder" xml:space="preserve">
+    <value>Search by first or last name…</value>
+  </data>
+  <data name="Students.SearchPlaceholderAdmin" xml:space="preserve">
+    <value>Search by name or email…</value>
+  </data>
+  <data name="Students.Showing" xml:space="preserve">
+    <value>Showing {0}–{1} of {2}</value>
+  </data>
+  <data name="Students.Sort.JoinedAsc" xml:space="preserve">
+    <value>Oldest first</value>
+  </data>
+  <data name="Students.Sort.JoinedDesc" xml:space="preserve">
+    <value>Newest first</value>
+  </data>
+  <data name="Students.Sort.NameAsc" xml:space="preserve">
+    <value>Last name: A → Z</value>
+  </data>
+  <data name="Students.Sort.NameDesc" xml:space="preserve">
+    <value>Last name: Z → A</value>
+  </data>
+  <data name="Students.SortLabel" xml:space="preserve">
+    <value>Sort by</value>
+  </data>
+  <data name="Students.Status.Active" xml:space="preserve">
+    <value>Active</value>
+  </data>
+  <data name="Students.Status.Locked" xml:space="preserve">
+    <value>Locked</value>
+  </data>
+  <data name="Students.ThisIsYou" xml:space="preserve">
+    <value>This is you</value>
+  </data>
+  <data name="Students.Title" xml:space="preserve">
+    <value>Student directory</value>
+  </data>
+  <data name="Students.TitleAdmin" xml:space="preserve">
+    <value>Student management</value>
+  </data>
+  <data name="Theme.Changed" xml:space="preserve">
+    <value>Theme changed: {0}</value>
+  </data>
+  <data name="Theme.Dark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="Theme.Light" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="Theme.System" xml:space="preserve">
+    <value>System</value>
+  </data>
+  <data name="Toast.Close" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="Toast.PasswordChanged" xml:space="preserve">
+    <value>Your password has been changed.</value>
+  </data>
+  <data name="Toast.ProfileUpdated" xml:space="preserve">
+    <value>Your profile has been saved.</value>
+  </data>
+  <data name="Toast.Registered" xml:space="preserve">
+    <value>Welcome, {0}! Your account has been created.</value>
+  </data>
+  <data name="Toast.SignedOut" xml:space="preserve">
+    <value>You have been signed out.</value>
+  </data>
+  <data name="Validation.Email" xml:space="preserve">
+    <value>Enter a valid email address.</value>
+  </data>
+  <data name="Validation.PasswordsDoNotMatch" xml:space="preserve">
+    <value>The passwords do not match.</value>
+  </data>
+  <data name="Validation.Required" xml:space="preserve">
+    <value>The {0} field is required.</value>
+  </data>
+  <data name="Validation.StringLengthMax" xml:space="preserve">
+    <value>{0} must be at most {1} characters long.</value>
+  </data>
+  <data name="Validation.StringLengthRange" xml:space="preserve">
+    <value>{0} must be between {2} and {1} characters long.</value>
+  </data>
+</root>

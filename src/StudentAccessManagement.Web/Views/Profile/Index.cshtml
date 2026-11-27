@@ -1,0 +1,75 @@
+@model ProfileViewModel
+@{
+    ViewData["Title"] = L["Profile.Title"];
+}
+<partial name="_PageHeader" model="@(new PageHeaderModel(L["Profile.Title"], L["Profile.Subtitle"], L["Nav.Section.Account"]))" />
+
+<div class="grid grid-profile">
+    <article class="card profile-card" aria-labelledby="profile-summary-title">
+        <div class="profile-card-head">
+            <span class="avatar avatar-lg" aria-hidden="true">@Model.Initials</span>
+            <div>
+                <h2 class="card-title" id="profile-summary-title" data-testid="profile-name">@Model.FullName</h2>
+                <p class="text-muted">@Model.Email</p>
+                <div class="badge-row">
+                    @foreach (var role in Model.Roles)
+                    {
+                        <partial name="_RoleBadge" model="role" />
+                    }
+                </div>
+            </div>
+        </div>
+        <dl class="meta-list">
+            <div>
+                <dt><icon name="mail" />@L["Field.Email"]</dt>
+                <dd>@Model.Email</dd>
+            </div>
+            <div>
+                <dt><icon name="shield" />@L["Profile.Role"]</dt>
+                <dd data-testid="profile-role">@string.Join(", ", Model.Roles.Select(r => L.RoleLabel(r)))</dd>
+            </div>
+            <div>
+                <dt><icon name="calendar" />@L["Dashboard.Registered"]</dt>
+                <dd><time datetime="@DateDisplay.Iso(Model.CreatedAt)">@DateDisplay.Date(Model.CreatedAt)</time></dd>
+            </div>
+            <div>
+                <dt><icon name="clock" />@L["Dashboard.LastLogin"]</dt>
+                <dd>@(Model.LastLoginAt is { } last ? DateDisplay.DateTimeText(last) : L["Common.Never"].Value)</dd>
+            </div>
+        </dl>
+    </article>
+
+    <article class="card" aria-labelledby="profile-edit-title">
+        <h2 class="card-title" id="profile-edit-title"><icon name="user" />@L["Profile.EditTitle"]</h2>
+        <p class="text-muted text-sm">@L["Profile.EditText"]</p>
+
+        <form method="post" asp-controller="Profile" asp-action="Edit" class="form" novalidate data-testid="profile-form">
+            <div asp-validation-summary="ModelOnly" class="alert alert-danger" role="alert"></div>
+            <div class="form-grid">
+                <div class="field">
+                    <label asp-for="FirstName" class="label"></label>
+                    <input asp-for="FirstName" class="input" autocomplete="given-name" placeholder="@L["Placeholder.FirstName"]" />
+                    <span asp-validation-for="FirstName" class="field-error"></span>
+                </div>
+                <div class="field">
+                    <label asp-for="LastName" class="label"></label>
+                    <input asp-for="LastName" class="input" autocomplete="family-name" placeholder="@L["Placeholder.LastName"]" />
+                    <span asp-validation-for="LastName" class="field-error"></span>
+                </div>
+            </div>
+            <div class="field">
+                <label for="email-readonly" class="label">@L["Field.Email"]</label>
+                <input id="email-readonly" class="input" value="@Model.Email" disabled />
+                <p class="field-hint">@L["Profile.EmailLocked"]</p>
+            </div>
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary"><icon name="check" />@L["Common.SaveChanges"]</button>
+                <a class="btn btn-secondary" asp-controller="Profile" asp-action="ChangePassword"><icon name="key" />@L["Nav.ChangePassword"]</a>
+            </div>
+        </form>
+    </article>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

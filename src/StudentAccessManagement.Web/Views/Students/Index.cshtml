@@ -1,0 +1,219 @@
+@model StudentDirectoryViewModel
+@{
+    var titleKey = Model.IsAdmin ? "Students.TitleAdmin" : "Students.Title";
+    ViewData["Title"] = L[titleKey];
+
+    string? NextSort(string column) => column switch
+    {
+        "name" => Model.Sort == StudentSort.NameAsc ? StudentSort.NameDesc : StudentSort.NameAsc,
+        _ => Model.Sort == StudentSort.JoinedDesc ? StudentSort.JoinedAsc : StudentSort.JoinedDesc
+    };
+
+    string? AriaSort(string column) => (column, Model.Sort) switch
+    {
+        ("name", StudentSort.NameAsc) or ("joined", StudentSort.JoinedAsc) => "ascending",
+        ("name", StudentSort.NameDesc) or ("joined", StudentSort.JoinedDesc) => "descending",
+        _ => null
+    };
+
+    var sortOptions = new (string Value, string Label)[]
+    {
+        (StudentSort.NameAsc, L["Students.Sort.NameAsc"]),
+        (StudentSort.NameDesc, L["Students.Sort.NameDesc"]),
+        (StudentSort.JoinedDesc, L["Students.Sort.JoinedDesc"]),
+        (StudentSort.JoinedAsc, L["Students.Sort.JoinedAsc"])
+    };
+
+    // After a deletion the admin returns to this exact list (search, sort and page are kept).
+    var directoryUrl = Url.Action("Index", new { search = Model.Search, sort = Model.Sort, page = Model.Page });
+
+    // Page numbers to show: first, last, current ±1.
+    var pages = Enumerable.Range(1, Model.TotalPages)
+        .Where(p => p == 1 || p == Model.TotalPages || Math.Abs(p - Model.Page) <= 1)
+        .ToList();
+}
+
+<partial name="_PageHeader" model="@(new PageHeaderModel(L[titleKey], L.Plural("Count.StudentsRegistered", Model.AllStudentsCount), L[Model.IsAdmin ? "Students.EyebrowAdmin" : "Students.Eyebrow"]))" />
+
+<section class="card directory" aria-labelledby="directory-heading">
+    <h2 class="sr-only" id="directory-heading">@L[titleKey]</h2>
+
+    <form method="get" asp-controller="Students" asp-action="Index" class="toolbar" role="search" data-testid="directory-search">
+        <div class="field field-inline grow">
+            <label for="search" class="sr-only">@L["Students.SearchLabel"]</label>
+            <div class="input-icon">
+                <icon name="search" />
+                <input type="search" id="search" name="search" class="input" value="@Model.Search" maxlength="100"
+                       placeholder="@L[Model.IsAdmin ? "Students.SearchPlaceholderAdmin" : "Students.SearchPlaceholder"]" />
+            </div>
+        </div>
+        <div class="field field-inline">
+            <label for="sort" class="label-inline">@L["Students.SortLabel"]</label>
+            <select id="sort" name="sort" class="input select">
+                @foreach (var option in sortOptions)
+                {
+                    <option value="@option.Value" selected="@(option.Value == Model.Sort)">@option.Label</option>
+                }
+            </select>
+        </div>
+        <button type="submit" class="btn btn-primary"><icon name="search" />@L["Students.SearchButton"]</button>
+        @if (!string.IsNullOrEmpty(Model.Search))
+        {
+            <a class="btn btn-ghost" asp-action="Index" asp-route-sort="@Model.Sort"><icon name="x" />@L["Students.ClearSearch"]</a>
+        }
+    </form>
+
+    @if (Model.AllStudentsCount == 0)
+    {
+        <div class="empty-state" data-testid="directory-empty">
+            <span class="empty-icon"><icon name="users" /></span>
+            <h3>@L["Students.Empty.Title"]</h3>
+            <p>@L["Students.Empty.Text"]</p>
+        </div>
+    }
+    else if (Model.TotalCount == 0)
+    {
+        <div class="empty-state" data-testid="directory-no-results">
+            <span class="empty-icon"><icon name="search" /></span>
+            <h3>@L["Students.NoResults.Title"]</h3>
+            <p>@L["Students.NoResults.Text", Model.Search ?? string.Empty]</p>
+            <a class="btn btn-secondary" asp-action="Index">@L["Students.ClearSearch"]</a>
+        </div>
+    }
+    else
+    {
+        <p class="result-summary" data-testid="result-summary">
+            @L["Students.Showing", Model.FirstItemNumber, Model.LastItemNumber, Model.TotalCount]
+            @if (!string.IsNullOrEmpty(Model.Search))
+            {
+                <span>@L["Students.ForQuery", Model.Search]</span>
+            }
+        </p>
+
+        <div class="table-wrap">
+            <table class="table table-stack" data-testid="students-table">
+                <thead>
+                    <tr>
+                        <th scope="col" aria-sort="@AriaSort("name")">
+                            <a class="sort-link" asp-action="Index" asp-route-search="@Model.Search" asp-route-sort="@NextSort("name")">
+                                @L["Students.Col.Student"]<icon name="sort" />
+                            </a>
+                        </th>
+                        <th scope="col">@L["Students.Col.Role"]</th>
+                        <th scope="col" aria-sort="@AriaSort("joined")">
+                            <a class="sort-link" asp-action="Index" asp-route-search="@Model.Search" asp-route-sort="@NextSort("joined")">
+                                @L["Students.Col.Joined"]<icon name="sort" />
+                            </a>
+                        </th>
+                        @if (Model.IsAdmin)
+                        {
+                            <th scope="col">@L["Students.Col.Email"]</th>
+                            <th scope="col" class="col-optional">@L["Students.Col.LastLogin"]</th>
+                            <th scope="col">@L["Students.Col.Status"]</th>
+                        }
+                        <th scope="col" class="cell-actions"><span class="sr-only">@L["Students.Col.Actions"]</span></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var student in Model.Students)
+                    {
+                        <tr data-student-id="@student.Id">
+                            <td data-label="@L["Students.Col.Student"]">
+                                <span class="person">
+                                    <span class="avatar avatar-sm" aria-hidden="true">@student.Initials</span>
+                                    <a class="person-name" asp-action="Details" asp-route-id="@student.Id">@student.FullName</a>
+                                </span>
+                            </td>
+                            <td data-label="@L["Students.Col.Role"]"><partial name="_RoleBadge" model="RoleNames.Student" /></td>
+                            <td data-label="@L["Students.Col.Joined"]" class="cell-nowrap"><time datetime="@DateDisplay.Iso(student.CreatedAt)">@DateDisplay.Date(student.CreatedAt)</time></td>
+                            @if (Model.IsAdmin)
+                            {
+                                <td data-label="@L["Students.Col.Email"]" class="cell-email">@student.Email</td>
+                                <td data-label="@L["Students.Col.LastLogin"]" class="col-optional">
+                                    @(student.LastLoginAt is { } last ? DateDisplay.DateTimeText(last) : L["Common.Never"].Value)
+                                </td>
+                                <td data-label="@L["Students.Col.Status"]">
+                                    @if (student.IsLockedOut)
+                                    {
+                                        <span class="status status-warning"><icon name="lock" />@L["Students.Status.Locked"]</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="status status-success"><icon name="check-circle" />@L["Students.Status.Active"]</span>
+                                    }
+                                </td>
+                            }
+                            <td class="cell-actions">
+                                <a class="btn btn-ghost btn-sm" asp-action="Details" asp-route-id="@student.Id" aria-label="@L["Students.DetailsFor", student.FullName]">
+                                    <icon name="eye" /><span>@L["Common.Details"]</span>
+                                </a>
+                                @if (Model.IsAdmin)
+                                {
+                                    <form method="post" asp-action="Delete" asp-route-id="@student.Id" class="inline-form"
+                                          data-confirm data-confirm-message="@L["Students.Delete.Confirm", student.FullName]">
+                                        <input type="hidden" name="returnUrl" value="@directoryUrl" />
+                                        <button type="submit" class="btn btn-danger-ghost btn-sm" data-testid="delete-student"
+                                                aria-label="@L["Students.DeleteFor", student.FullName]">
+                                            <icon name="trash" /><span>@L["Common.Delete"]</span>
+                                        </button>
+                                    </form>
+                                }
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+
+        @if (Model.TotalPages > 1)
+        {
+            <nav class="pagination" aria-label="@L["Pagination.Label"]" data-testid="pagination">
+                <p class="pagination-info">@L["Pagination.PageOf", Model.Page, Model.TotalPages]</p>
+                <ul>
+                    <li>
+                        @if (Model.HasPreviousPage)
+                        {
+                            <a class="page-link" asp-action="Index" asp-route-search="@Model.Search" asp-route-sort="@Model.Sort" asp-route-page="@(Model.Page - 1)" rel="prev">
+                                <icon name="chevron-left" /><span>@L["Pagination.Previous"]</span>
+                            </a>
+                        }
+                        else
+                        {
+                            <span class="page-link is-disabled" aria-disabled="true"><icon name="chevron-left" /><span>@L["Pagination.Previous"]</span></span>
+                        }
+                    </li>
+                    @for (var i = 0; i < pages.Count; i++)
+                    {
+                        var p = pages[i];
+                        if (i > 0 && p - pages[i - 1] > 1)
+                        {
+                            <li class="page-gap" aria-hidden="true">…</li>
+                        }
+                        <li>
+                            @if (p == Model.Page)
+                            {
+                                <span class="page-link is-current" aria-current="page"><span class="sr-only">@L["Pagination.Page"] </span>@p</span>
+                            }
+                            else
+                            {
+                                <a class="page-link" asp-action="Index" asp-route-search="@Model.Search" asp-route-sort="@Model.Sort" asp-route-page="@p"><span class="sr-only">@L["Pagination.Page"] </span>@p</a>
+                            }
+                        </li>
+                    }
+                    <li>
+                        @if (Model.HasNextPage)
+                        {
+                            <a class="page-link" asp-action="Index" asp-route-search="@Model.Search" asp-route-sort="@Model.Sort" asp-route-page="@(Model.Page + 1)" rel="next">
+                                <span>@L["Pagination.Next"]</span><icon name="chevron-right" />
+                            </a>
+                        }
+                        else
+                        {
+                            <span class="page-link is-disabled" aria-disabled="true"><span>@L["Pagination.Next"]</span><icon name="chevron-right" /></span>
+                        }
+                    </li>
+                </ul>
+            </nav>
+        }
+    }
+</section>

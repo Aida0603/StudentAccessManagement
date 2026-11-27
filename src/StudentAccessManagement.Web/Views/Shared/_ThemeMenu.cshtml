@@ -1,0 +1,18 @@
+<details class="menu" data-menu data-theme-menu>
+    <summary class="icon-btn menu-trigger" aria-label="@L["A11y.ChangeTheme"]" title="@L["A11y.ChangeTheme"]">
+        <icon name="sun" class="theme-icon-light" />
+        <icon name="moon" class="theme-icon-dark" />
+    </summary>
+    <div class="menu-panel">
+        <p class="menu-label">@L["Settings.Theme"]</p>
+        <button type="button" class="menu-item" data-theme-choice="light" aria-pressed="false">
+            <icon name="sun" /><span>@L["Theme.Light"]</span><icon name="check" class="menu-check" />
+        </button>
+        <button type="button" class="menu-item" data-theme-choice="dark" aria-pressed="false">
+            <icon name="moon" /><span>@L["Theme.Dark"]</span><icon name="check" class="menu-check" />
+        </button>
+        <button type="button" class="menu-item" data-theme-choice="system" aria-pressed="false">
+            <icon name="monitor" /><span>@L["Theme.System"]</span><icon name="check" class="menu-check" />
+        </button>
+    </div>
+</details>

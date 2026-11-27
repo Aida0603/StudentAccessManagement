@@ -1,0 +1,13 @@
+@model string
+@if (Model == RoleNames.Admin)
+{
+    <span class="badge badge-admin" data-role="Admin"><icon name="shield" />@L.RoleLabel(Model)</span>
+}
+else if (Model == RoleNames.Student)
+{
+    <span class="badge badge-student" data-role="Student"><icon name="cap" />@L.RoleLabel(Model)</span>
+}
+else
+{
+    <span class="badge">@L.RoleLabel(Model)</span>
+}

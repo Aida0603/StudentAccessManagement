@@ -1,0 +1,174 @@
+@model AdminDashboardViewModel
+@{
+    ViewData["Title"] = L["Admin.Title"];
+
+    // Bar chart geometry (pure SVG, rendered on the server from real database rows).
+    const int barSlot = 40, barWidth = 24, plotTop = 24, plotHeight = 140;
+    var chartWidth = Model.Chart.Count * barSlot;
+    var scaleMax = Math.Max(1, Model.ChartMax);
+    var firstDay = Model.Chart.Count > 0 ? DateDisplay.ShortDay(Model.Chart[0].Day) : string.Empty;
+    var lastDay = Model.Chart.Count > 0 ? DateDisplay.ShortDay(Model.Chart[^1].Day) : string.Empty;
+    // Razor reserves <text> in code blocks, so SVG text elements are emitted (HTML-encoded) here.
+    Microsoft.AspNetCore.Html.IHtmlContent SvgText(string cssClass, int x, int y, string value) =>
+        Html.Raw($"<text class=\"{cssClass}\" x=\"{x}\" y=\"{y}\" text-anchor=\"middle\">{System.Net.WebUtility.HtmlEncode(value)}</text>");
+
+    var stats = new (string Label, int Value, string Icon, string Hint, string TestId)[]
+    {
+        (L["Admin.Stat.TotalUsers"], Model.TotalUsers, "users", L["Admin.Stat.TotalUsersHint"], "stat-total-users"),
+        (L["Admin.Stat.Students"], Model.TotalStudents, "cap", L["Admin.Stat.StudentsHint"], "stat-students"),
+        (L["Admin.Stat.Admins"], Model.TotalAdmins, "shield", L["Admin.Stat.AdminsHint"], "stat-admins"),
+        (L["Admin.Stat.Recent"], Model.RecentRegistrations, "calendar", L.Plural("Count.LastDays", Model.RecentDays), "stat-recent"),
+        (L["Admin.Stat.Locked"], Model.LockedAccounts, "lock", L["Admin.Stat.LockedHint"], "stat-locked")
+    };
+}
+<partial name="_PageHeader" model="@(new PageHeaderModel(L["Admin.Greeting", Model.FirstName], L["Admin.Subtitle"], L["Admin.Eyebrow"], RoleNames.Admin))" />
+
+<section class="stat-grid" aria-label="@L["Admin.StatsLabel"]">
+    @foreach (var stat in stats)
+    {
+        <article class="card stat-card" data-testid="@stat.TestId">
+            <span class="stat-icon"><icon name="@stat.Icon" /></span>
+            <p class="stat-label">@stat.Label</p>
+            <p class="stat-value">@stat.Value.ToString("N0")</p>
+            <p class="stat-hint">@stat.Hint</p>
+        </article>
+    }
+</section>
+
+<div class="grid grid-admin">
+    <article class="card chart-card" aria-labelledby="chart-title">
+        <header class="card-header">
+            <div>
+                <h2 class="card-title" id="chart-title"><icon name="chart" />@L["Admin.Chart.Title"]</h2>
+                <p class="text-muted text-sm">@L["Admin.Chart.Subtitle", firstDay, lastDay]</p>
+            </div>
+        </header>
+
+        @if (Model.HasChartData)
+        {
+            <figure class="chart" data-testid="registration-chart">
+                <svg viewBox="0 0 @chartWidth 200" role="img" aria-labelledby="chart-title chart-desc" preserveAspectRatio="xMidYMid meet">
+                    <desc id="chart-desc">@L["Admin.Chart.Description", Model.Chart.Sum(p => p.Count)]</desc>
+                    @for (var g = 0; g <= 4; g++)
+                    {
+                        var y = plotTop + plotHeight - g * plotHeight / 4.0;
+                        <line class="chart-grid" x1="0" x2="@chartWidth" y1="@y.ToString(System.Globalization.CultureInfo.InvariantCulture)" y2="@y.ToString(System.Globalization.CultureInfo.InvariantCulture)" />
+                    }
+                    @for (var i = 0; i < Model.Chart.Count; i++)
+                    {
+                        var point = Model.Chart[i];
+                        var height = point.Count == 0 ? 2 : Math.Max(4, (int)Math.Round(point.Count * (double)plotHeight / scaleMax));
+                        var x = i * barSlot + (barSlot - barWidth) / 2;
+                        var y = plotTop + plotHeight - height;
+                        var label = DateDisplay.ShortDay(point.Day);
+                        <g class="chart-bar @(point.Count == 0 ? "is-empty" : null)">
+                            <title>@label — @L.Plural("Count.Registrations", point.Count)</title>
+                            <rect x="@x" y="@y" width="@barWidth" height="@height" rx="5" />
+                            @if (point.Count > 0)
+                            {
+                                @SvgText("chart-value", x + barWidth / 2, y - 6, point.Count.ToString())
+                            }
+                            @if (i % 2 == 1 || Model.Chart.Count <= 7)
+                            {
+                                @SvgText("chart-label", x + barWidth / 2, 190, label)
+                            }
+                        </g>
+                    }
+                </svg>
+                <figcaption class="sr-only">
+                    <table>
+                        <caption>@L["Admin.Chart.Title"]</caption>
+                        <thead><tr><th scope="col">@L["Common.Date"]</th><th scope="col">@L["Admin.Chart.Registrations"]</th></tr></thead>
+                        <tbody>
+                            @foreach (var point in Model.Chart)
+                            {
+                                <tr><td>@DateDisplay.ShortDay(point.Day)</td><td>@point.Count</td></tr>
+                            }
+                        </tbody>
+                    </table>
+                </figcaption>
+            </figure>
+        }
+        else
+        {
+            <div class="empty-state" data-testid="chart-empty">
+                <span class="empty-icon"><icon name="chart" /></span>
+                <h3>@L["Admin.Chart.EmptyTitle"]</h3>
+                <p>@L["Admin.Chart.EmptyText"]</p>
+            </div>
+        }
+    </article>
+
+    <article class="card quick-card" aria-labelledby="quick-title">
+        <h2 class="card-title" id="quick-title"><icon name="arrow-right" />@L["Dashboard.Shortcuts"]</h2>
+        <div class="shortcut-list">
+            <a class="shortcut" asp-controller="Students" asp-action="Index">
+                <span class="shortcut-icon"><icon name="users" /></span>
+                <span><strong>@L["Nav.StudentsManagement"]</strong><small>@L["Admin.Shortcut.Students"]</small></span>
+                <icon name="chevron-right" class="shortcut-arrow" />
+            </a>
+            <a class="shortcut" asp-controller="Admin" asp-action="Roles">
+                <span class="shortcut-icon"><icon name="shield" /></span>
+                <span><strong>@L["Nav.Roles"]</strong><small>@L["Admin.Shortcut.Roles"]</small></span>
+                <icon name="chevron-right" class="shortcut-arrow" />
+            </a>
+            <a class="shortcut" asp-controller="Profile" asp-action="Index">
+                <span class="shortcut-icon"><icon name="user" /></span>
+                <span><strong>@L["Nav.Profile"]</strong><small>@L["Dashboard.Shortcut.Profile"]</small></span>
+                <icon name="chevron-right" class="shortcut-arrow" />
+            </a>
+        </div>
+    </article>
+</div>
+
+<article class="card" aria-labelledby="recent-title">
+    <header class="card-header">
+        <div>
+            <h2 class="card-title" id="recent-title"><icon name="cap" />@L["Admin.RecentStudents"]</h2>
+            <p class="text-muted text-sm">@L["Admin.RecentStudentsText"]</p>
+        </div>
+        <a class="btn btn-secondary btn-sm" asp-controller="Students" asp-action="Index">@L["Common.ViewAll"]<icon name="arrow-right" /></a>
+    </header>
+
+    @if (Model.RecentStudents.Count == 0)
+    {
+        <div class="empty-state">
+            <span class="empty-icon"><icon name="users" /></span>
+            <h3>@L["Students.Empty.Title"]</h3>
+            <p>@L["Students.Empty.Text"]</p>
+        </div>
+    }
+    else
+    {
+        <div class="table-wrap">
+            <table class="table table-stack">
+                <thead>
+                    <tr>
+                        <th scope="col">@L["Students.Col.Student"]</th>
+                        <th scope="col">@L["Students.Col.Email"]</th>
+                        <th scope="col">@L["Students.Col.Joined"]</th>
+                        <th scope="col"><span class="sr-only">@L["Students.Col.Actions"]</span></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var student in Model.RecentStudents)
+                    {
+                        <tr>
+                            <td data-label="@L["Students.Col.Student"]">
+                                <span class="person">
+                                    <span class="avatar avatar-sm" aria-hidden="true">@student.Initials</span>
+                                    <span class="person-name">@student.FullName</span>
+                                </span>
+                            </td>
+                            <td data-label="@L["Students.Col.Email"]">@student.Email</td>
+                            <td data-label="@L["Students.Col.Joined"]"><time datetime="@DateDisplay.Iso(student.CreatedAt)">@DateDisplay.Date(student.CreatedAt)</time></td>
+                            <td class="cell-actions">
+                                <a class="btn btn-ghost btn-sm" asp-controller="Students" asp-action="Details" asp-route-id="@student.Id">@L["Common.Details"]</a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+</article>

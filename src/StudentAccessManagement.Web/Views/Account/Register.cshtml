@@ -1,0 +1,75 @@
+@model RegisterViewModel
+@{
+    ViewData["Title"] = L["Register.Title"];
+    ViewData["BodyClass"] = "page-auth";
+}
+<div class="auth">
+    <partial name="_AuthAside" model="@("Register")" />
+
+    <section class="auth-card card" aria-labelledby="register-title">
+        <header class="auth-header">
+            <h1 class="page-title" id="register-title">@L["Register.Title"]</h1>
+            <p class="page-subtitle">@L["Register.Subtitle"]</p>
+        </header>
+
+        <form method="post" asp-controller="Account" asp-action="Register" class="form" novalidate data-testid="register-form">
+            <div asp-validation-summary="ModelOnly" class="alert alert-danger" role="alert"></div>
+
+            <div class="form-grid">
+                <div class="field">
+                    <label asp-for="FirstName" class="label"></label>
+                    <input asp-for="FirstName" class="input" autocomplete="given-name" placeholder="@L["Placeholder.FirstName"]" />
+                    <span asp-validation-for="FirstName" class="field-error"></span>
+                </div>
+                <div class="field">
+                    <label asp-for="LastName" class="label"></label>
+                    <input asp-for="LastName" class="input" autocomplete="family-name" placeholder="@L["Placeholder.LastName"]" />
+                    <span asp-validation-for="LastName" class="field-error"></span>
+                </div>
+            </div>
+
+            <div class="field">
+                <label asp-for="Email" class="label"></label>
+                <div class="input-icon">
+                    <icon name="mail" />
+                    <input asp-for="Email" class="input" autocomplete="email" placeholder="@L["Placeholder.Email"]" />
+                </div>
+                <span asp-validation-for="Email" class="field-error"></span>
+            </div>
+
+            <div class="field">
+                <label asp-for="Password" class="label"></label>
+                <div class="password-field">
+                    <input asp-for="Password" class="input" autocomplete="new-password" placeholder="@L["Placeholder.Password"]"
+                           data-password-input data-password-rules-target="password-rules" aria-describedby="password-rules" />
+                    <button type="button" class="password-toggle" data-password-toggle aria-label="@L["Password.Show"]" aria-pressed="false" title="@L["Password.Show"]">
+                        <icon name="eye" class="when-hidden" /><icon name="eye-off" class="when-shown" />
+                    </button>
+                </div>
+                <span asp-validation-for="Password" class="field-error"></span>
+                <partial name="_PasswordRules" model="@("password-rules")" />
+            </div>
+
+            <div class="field">
+                <label asp-for="ConfirmPassword" class="label"></label>
+                <div class="password-field">
+                    <input asp-for="ConfirmPassword" class="input" autocomplete="new-password" placeholder="@L["Placeholder.ConfirmPassword"]" />
+                    <button type="button" class="password-toggle" data-password-toggle aria-label="@L["Password.Show"]" aria-pressed="false" title="@L["Password.Show"]">
+                        <icon name="eye" class="when-hidden" /><icon name="eye-off" class="when-shown" />
+                    </button>
+                </div>
+                <span asp-validation-for="ConfirmPassword" class="field-error"></span>
+            </div>
+
+            <p class="form-note"><icon name="info" />@L["Register.RoleNote"]</p>
+
+            <button type="submit" class="btn btn-primary btn-block btn-lg"><icon name="user-plus" />@L["Register.Submit"]</button>
+        </form>
+
+        <p class="auth-switch">@L["Register.HaveAccount"] <a asp-controller="Account" asp-action="Login">@L["Nav.Login"]</a></p>
+    </section>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
